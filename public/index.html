@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Penny - Video News AI</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #f0f4ff;
+    --surface: #ffffff;
+    --surface2: #f8fafc;
+    --border: #e2e8f0;
+    --primary: #6366f1;
+    --primary-dark: #4f46e5;
+    --primary-light: #eef2ff;
+    --success: #10b981;
+    --error: #ef4444;
+    --error-light: #fef2f2;
+    --text: #0f172a;
+    --text2: #475569;
+    --text3: #94a3b8;
+    --radius: 12px;
+    --shadow: 0 1px 3px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.06);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -1px rgba(0,0,0,.06);
+    --shadow-lg: 0 20px 40px rgba(0,0,0,.12);
+  }
+  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; background:var(--bg); color:var(--text); min-height:100vh; font-size:15px; line-height:1.5; }
+
+  /* Topbar */
+  .topbar { background:var(--surface); border-bottom:1px solid var(--border); padding:0 20px; height:60px; display:flex; align-items:center; justify-content:space-between; position:sticky; top:0; z-index:100; box-shadow:var(--shadow); }
+  .tb-brand { display:flex; align-items:center; gap:10px; }
+  .tb-avatar { width:36px; height:36px; border-radius:50%; background:var(--primary-light); border:2px solid var(--border); display:flex; align-items:center; justify-content:center; overflow:hidden; flex-shrink:0; font-size:18px; }
+  .tb-avatar img { width:100%; height:100%; object-fit:cover; }
+  .tb-name { font-weight:700; font-size:14px; line-height:1.2; }
+  .tb-handle { font-size:12px; color:var(--text3); }
+  .btn-icon { background:none; border:1px solid var(--border); border-radius:8px; padding:6px 12px; cursor:pointer; font-size:13px; color:var(--text2); display:flex; align-items:center; gap:5px; transition:all .15s; }
+  .btn-icon:hover { background:var(--surface2); color:var(--text); }
+
+  /* Layout */
+  .layout { display:flex; min-height:calc(100vh - 60px); max-width:1100px; margin:0 auto; }
+
+  /* Sidebar */
+  .sidebar { width:320px; flex-shrink:0; background:var(--surface); border-right:1px solid var(--border); padding:20px 16px; display:flex; flex-direction:column; gap:18px; }
+  .sec-label { font-size:11px; font-weight:700; letter-spacing:.08em; color:var(--text3); text-transform:uppercase; margin-bottom:10px; }
+
+  /* URL list */
+  .url-list { display:flex; flex-direction:column; gap:6px; }
+  .url-row { display:flex; align-items:flex-start; gap:6px; }
+  .url-num { width:20px; height:36px; display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:700; color:var(--text3); flex-shrink:0; }
+  .url-input { flex:1; border:1px solid var(--border); border-radius:8px; padding:8px 10px; font-size:13px; font-family:inherit; color:var(--text); background:var(--surface2); outline:none; transition:border-color .15s; min-height:36px; resize:none; line-height:1.4; overflow:hidden; }
+  .url-input:focus { border-color:var(--primary); background:#fff; }
+  .url-input::placeholder { color:var(--text3); }
+  .url-del { width:28px; height:36px; border:none; background:none; cursor:pointer; color:var(--text3); font-size:16px; display:flex; align-items:center; justify-content:center; border-radius:6px; flex-shrink:0; transition:all .15s; }
+  .url-del:hover { background:var(--error-light); color:var(--error); }
+  .btn-add { display:flex; align-items:center; gap:6px; background:none; border:1px dashed var(--border); border-radius:8px; padding:8px 12px; font-size:13px; color:var(--text2); cursor:pointer; width:100%; transition:all .15s; margin-top:2px; }
+  .btn-add:hover { border-color:var(--primary); color:var(--primary); background:var(--primary-light); }
+  .btn-create { background:var(--primary); color:#fff; border:none; border-radius:10px; padding:12px 16px; font-size:15px; font-weight:600; cursor:pointer; width:100%; display:flex; align-items:center; justify-content:center; gap:8px; transition:background .15s,transform .1s; box-shadow:0 2px 8px rgba(99,102,241,.35); }
+  .btn-create:hover { background:var(--primary-dark); }
+  .btn-create:active { transform:scale(.98); }
+  .btn-create:disabled { opacity:.55; cursor:not-allowed; transform:none; }
+
+  /* Queue */
+  .queue-list { display:flex; flex-direction:column; gap:5px; }
+  .q-item { display:flex; align-items:center; gap:9px; padding:9px 10px; border-radius:8px; cursor:pointer; border:1px solid transparent; transition:all .15s; background:var(--surface2); }
+  .q-item:hover { border-color:var(--border); }
+  .q-item.active { background:var(--primary-light); border-color:var(--primary); }
+  .q-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; background:#d1d5db; }
+  .q-dot.pending { background:#d1d5db; }
+  .q-dot.running { background:var(--primary); animation:blink 1.2s infinite; }
+  .q-dot.done { background:var(--success); }
+  .q-dot.error { background:var(--error); }
+  @keyframes blink { 0%,100%{opacity:1}50%{opacity:.3} }
+  .q-info { flex:1; min-width:0; }
+  .q-domain { font-size:11px; color:var(--text3); }
+  .q-url { font-size:12px; font-weight:500; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .q-time { font-size:11px; color:var(--text3); flex-shrink:0; }
+  .q-empty { text-align:center; color:var(--text3); font-size:13px; padding:16px 0; }
+
+  /* Main */
+  .main { flex:1; padding:28px 24px; display:flex; flex-direction:column; gap:20px; min-width:0; }
+
+  /* Empty */
+  .empty { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:40px; text-align:center; }
+  .empty-icon { font-size:54px; line-height:1; }
+  .empty-title { font-size:21px; font-weight:700; }
+  .empty-desc { font-size:14px; color:var(--text2); max-width:300px; line-height:1.6; }
+
+  /* Progress card */
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow); }
+  .card-url-label { font-size:11px; color:var(--text3); margin-bottom:3px; }
+  .card-url-text { font-size:14px; font-weight:700; word-break:break-all; margin-bottom:14px; }
+  .prog-bar-wrap { background:var(--surface2); border-radius:99px; height:5px; overflow:hidden; margin-bottom:18px; }
+  .prog-bar { height:100%; background:var(--primary); border-radius:99px; transition:width .5s ease; }
+  .steps { display:flex; flex-direction:column; }
+  .step { display:flex; align-items:flex-start; gap:12px; padding:11px 0; border-bottom:1px solid var(--border); }
+  .step:last-child { border-bottom:none; }
+  .step-ico { width:30px; height:30px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:13px; background:var(--surface2); border:1px solid var(--border); color:var(--text3); margin-top:1px; }
+  .step-ico.done { background:#ecfdf5; border-color:#a7f3d0; color:var(--success); }
+  .step-ico.running { background:var(--primary-light); border-color:#c7d2fe; color:var(--primary); animation:blink 1s infinite; }
+  .step-ico.error { background:var(--error-light); border-color:#fecaca; color:var(--error); }
+  .step-body { flex:1; min-width:0; }
+  .step-name { font-size:13px; font-weight:600; }
+  .step-desc { font-size:12px; color:var(--text2); margin-top:1px; }
+  .step-err { font-size:12px; color:var(--error); background:var(--error-light); border-radius:6px; padding:7px 10px; margin-top:7px; word-break:break-word; line-height:1.5; }
+
+  /* Video result */
+  .video-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow); }
+  .video-top { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; margin-bottom:16px; flex-wrap:wrap; }
+  .done-badge { display:inline-flex; align-items:center; gap:5px; background:#ecfdf5; color:var(--success); font-size:12px; font-weight:600; border-radius:99px; padding:4px 10px; border:1px solid #a7f3d0; white-space:nowrap; }
+  .btn-dl { background:var(--primary); color:#fff; border:none; border-radius:8px; padding:10px 16px; font-size:13px; font-weight:600; cursor:pointer; display:inline-flex; align-items:center; gap:6px; text-decoration:none; transition:background .15s; box-shadow:0 2px 6px rgba(99,102,241,.3); }
+  .btn-dl:hover { background:var(--primary-dark); }
+  .video-wrap { max-width:280px; margin:0 auto; }
+  video { width:100%; border-radius:8px; box-shadow:var(--shadow-md); display:block; background:#000; }
+  .video-meta { text-align:center; font-size:12px; color:var(--text3); margin-top:6px; }
+
+  /* Modal */
+  .overlay { position:fixed; inset:0; z-index:200; background:rgba(15,23,42,.45); backdrop-filter:blur(4px); display:flex; align-items:center; justify-content:center; padding:16px; }
+  .overlay.hidden { display:none; }
+  .modal { background:var(--surface); border-radius:16px; padding:24px; width:100%; max-width:400px; box-shadow:var(--shadow-lg); max-height:90vh; overflow-y:auto; }
+  .modal-title { font-size:19px; font-weight:800; margin-bottom:2px; }
+  .modal-sub { font-size:13px; color:var(--text2); margin-bottom:16px; }
+  .divider { height:1px; background:var(--border); margin:16px 0; }
+  .flabel { font-size:11px; font-weight:700; color:var(--text2); text-transform:uppercase; letter-spacing:.05em; margin-bottom:8px; display:block; }
+  .fsub { font-size:12px; font-weight:600; color:var(--text2); margin-bottom:5px; display:block; }
+  .finput { width:100%; border:1px solid var(--border); border-radius:8px; padding:9px 12px; font-size:14px; font-family:inherit; color:var(--text); background:var(--surface2); outline:none; transition:border-color .15s; }
+  .finput:focus { border-color:var(--primary); background:#fff; }
+  .finput.err { border-color:var(--error); }
+  .pw-wrap { position:relative; }
+  .pw-wrap .finput { padding-right:38px; }
+  .pw-eye { position:absolute; right:8px; top:50%; transform:translateY(-50%); background:none; border:none; cursor:pointer; color:var(--text3); font-size:15px; padding:4px; }
+  .fhint { font-size:12px; color:var(--text2); margin-top:5px; line-height:1.5; }
+  .fhint a { color:var(--primary); font-weight:600; text-decoration:none; }
+  .fhint a:hover { text-decoration:underline; }
+  .ferr { font-size:12px; color:var(--error); margin-top:3px; }
+  .av-row { display:flex; align-items:center; gap:12px; margin-bottom:10px; }
+  .av-circle { width:48px; height:48px; border-radius:50%; background:var(--primary-light); border:2px solid var(--border); display:flex; align-items:center; justify-content:center; overflow:hidden; flex-shrink:0; cursor:pointer; font-size:20px; }
+  .av-circle img { width:100%; height:100%; object-fit:cover; }
+  .av-btn { background:none; border:1px solid var(--border); border-radius:8px; padding:7px 12px; font-size:13px; color:var(--text2); cursor:pointer; transition:all .15s; }
+  .av-btn:hover { border-color:var(--primary); color:var(--primary); }
+  .privacy { background:var(--primary-light); border:1px solid #c7d2fe; border-radius:8px; padding:10px 12px; font-size:12px; color:#4338ca; line-height:1.6; margin-top:4px; }
+  .btn-save { background:var(--primary); color:#fff; border:none; border-radius:10px; padding:12px; font-size:15px; font-weight:700; cursor:pointer; width:100%; margin-top:8px; transition:background .15s; box-shadow:0 2px 8px rgba(99,102,241,.35); }
+  .btn-save:hover { background:var(--primary-dark); }
+  .btn-cancel { background:none; border:none; color:var(--text2); font-size:14px; cursor:pointer; width:100%; padding:9px; margin-top:2px; transition:color .15s; }
+  .btn-cancel:hover { color:var(--text); }
+  .req { color:var(--error); }
+
+  @media (max-width:720px) {
+    .layout { flex-direction:column; }
+    .sidebar { width:100%; border-right:none; border-bottom:1px solid var(--border); padding:14px; }
+    .main { padding:14px; }
+    .tb-handle { display:none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="tb-brand">
+    <div class="tb-avatar" id="tbAvatar"><span>📹</span></div>
+    <div>
+      <div class="tb-name" id="tbName">Penny - Video News AI</div>
+      <div class="tb-handle" id="tbHandle">@penny.videonews</div>
+    </div>
+  </div>
+  <button class="btn-icon" onclick="openModal()">⚙ Cài đặt</button>
+</div>
+
+<div class="layout">
+  <div class="sidebar">
+    <div>
+      <div class="sec-label">Tạo video mới</div>
+      <div class="url-list" id="urlList"></div>
+      <button class="btn-add" onclick="addRow()">＋ Thêm bài báo</button>
+    </div>
+    <button class="btn-create" id="createBtn" onclick="createAll()">✦ Tạo video</button>
+    <div>
+      <div class="sec-label">Hàng đợi</div>
+      <div class="queue-list" id="queueList"><div class="q-empty">Chưa có video nào</div></div>
+    </div>
+  </div>
+
+  <div class="main" id="main">
+    <div class="empty" id="emptyState">
+      <div class="empty-icon">🎬</div>
+      <div class="empty-title">Sẵn sàng bắt đầu</div>
+      <div class="empty-desc">Dán link bài báo vào bên trái — AI tự tạo kịch bản, giọng đọc và render video cho bạn.</div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="overlay hidden" id="overlay">
+  <div class="modal">
+    <div class="modal-title">⚙ Cài đặt</div>
+    <div class="modal-sub">Setup 1 lần, trình duyệt nhớ mãi</div>
+    <div class="divider"></div>
+
+    <div style="margin-bottom:14px">
+      <label class="flabel">API Key</label>
+      <label class="fsub">Kyma API Key <span class="req">* bắt buộc</span></label>
+      <div class="pw-wrap">
+        <input type="password" class="finput" id="iKey" placeholder="sk-kyma-..." autocomplete="off">
+        <button class="pw-eye" onclick="toggleKey()">👁</button>
+      </div>
+      <div class="ferr" id="keyErr" style="display:none"></div>
+      <div class="fhint">Chưa có? <a href="https://kymaapi.com?aff=offer" target="_blank" rel="noopener">Đăng ký Kyma API ↗</a> — được tặng $0.5 để test miễn phí. Muốn dùng thêm thì nạp tiền.</div>
+    </div>
+
+    <div class="divider"></div>
+    <label class="flabel">Thương hiệu</label>
+    <div class="av-row">
+      <div class="av-circle" id="avCircle" onclick="document.getElementById('avFile').click()">
+        <span id="avPh">📷</span>
+        <img id="avImg" src="" style="display:none" alt="">
+      </div>
+      <label class="av-btn" for="avFile">Chọn ảnh logo</label>
+      <input type="file" id="avFile" accept="image/*" style="display:none" onchange="handleAv(event)">
+    </div>
+    <div style="margin-bottom:10px">
+      <label class="fsub">Tên kênh</label>
+      <input type="text" class="finput" id="iName" placeholder="VD: TIN NHANH 24H" maxlength="40">
+    </div>
+    <div style="margin-bottom:10px">
+      <label class="fsub">@handle (watermark trên video)</label>
+      <input type="text" class="finput" id="iHandle" placeholder="VD: @tinnhanh24h" maxlength="30">
+    </div>
+    <div class="privacy">🔒 Key lưu trong trình duyệt — không gửi lên server. Mỗi người dùng key riêng, tự kiểm soát chi phí.</div>
+
+    <div class="divider"></div>
+    <button class="btn-save" onclick="saveModal()">Lưu và bắt đầu dùng</button>
+    <button class="btn-cancel" onclick="closeModal()">Huỷ</button>
+  </div>
+</div>
+
+<script>
+let jobs = {}, activeId = null, rowN = 0;
+
+/* ─── Storage ─── */
+const LS = k => localStorage.getItem(k)||'';
+function settings() { return { key:LS('nv_key'), name:LS('nv_name'), handle:LS('nv_handle'), avatar:LS('nv_avatar') }; }
+function saveSettings(s) { localStorage.setItem('nv_key',s.key); localStorage.setItem('nv_name',s.name); localStorage.setItem('nv_handle',s.handle); localStorage.setItem('nv_avatar',s.avatar); }
+
+/* ─── Topbar ─── */
+function refreshTopbar() {
+  const s = settings();
+  document.getElementById('tbName').textContent = s.name || 'Penny - Video News AI';
+  document.getElementById('tbHandle').textContent = s.handle || '@penny.videonews';
+  const av = document.getElementById('tbAvatar');
+  av.innerHTML = s.avatar ? `<img src="${s.avatar}" alt="">` : '<span>📹</span>';
+}
+
+/* ─── URL rows ─── */
+function addRow(val='') {
+  rowN++;
+  const list = document.getElementById('urlList');
+  const id = 'r'+rowN;
+  const div = document.createElement('div');
+  div.className='url-row'; div.id=id;
+  div.innerHTML=`<div class="url-num"></div>
+    <textarea class="url-input" rows="1" placeholder="https://..." oninput="autoH(this)">${val}</textarea>
+    <button class="url-del" onclick="delRow('${id}')" title="Xoá">×</button>`;
+  list.appendChild(div);
+  renum();
+  div.querySelector('textarea').focus();
+}
+function delRow(id) {
+  document.getElementById(id)?.remove();
+  renum();
+  if (!document.querySelectorAll('.url-row').length) addRow();
+}
+function renum() {
+  document.querySelectorAll('.url-row').forEach((r,i)=>r.querySelector('.url-num').textContent=i+1);
+}
+function getUrls() { return [...document.querySelectorAll('.url-input')].map(t=>t.value.trim()).filter(Boolean); }
+function autoH(ta) { ta.style.height='auto'; ta.style.height=ta.scrollHeight+'px'; }
+
+/* ─── Modal ─── */
+function openModal() {
+  const s = settings();
+  document.getElementById('iKey').value=s.key;
+  document.getElementById('iName').value=s.name;
+  document.getElementById('iHandle').value=s.handle;
+  setAvPreview(s.avatar);
+  document.getElementById('overlay').classList.remove('hidden');
+}
+function closeModal() { document.getElementById('overlay').classList.add('hidden'); }
+function toggleKey() { const e=document.getElementById('iKey'); e.type=e.type==='password'?'text':'password'; }
+function handleAv(ev) { const f=ev.target.files[0]; if(!f)return; const r=new FileReader(); r.onload=e=>setAvPreview(e.target.result); r.readAsDataURL(f); }
+function setAvPreview(src) {
+  const img=document.getElementById('avImg'), ph=document.getElementById('avPh');
+  if(src){img.src=src;img.style.display='';ph.style.display='none';}
+  else{img.style.display='none';ph.style.display='';}
+}
+function saveModal() {
+  const key=document.getElementById('iKey').value.trim();
+  if(!key){
+    document.getElementById('keyErr').textContent='Vui lòng nhập Kyma API Key';
+    document.getElementById('keyErr').style.display='';
+    document.getElementById('iKey').classList.add('err');
+    return;
+  }
+  document.getElementById('keyErr').style.display='none';
+  document.getElementById('iKey').classList.remove('err');
+  const avImg=document.getElementById('avImg');
+  const avatar=avImg.style.display!=='none'&&avImg.src?avImg.src:'';
+  saveSettings({key,name:document.getElementById('iName').value.trim(),handle:document.getElementById('iHandle').value.trim(),avatar});
+  closeModal(); refreshTopbar();
+}
+
+/* ─── Queue ─── */
+function renderQueue() {
+  const el=document.getElementById('queueList');
+  const arr=Object.values(jobs).reverse();
+  if(!arr.length){el.innerHTML='<div class="q-empty">Chưa có video nào</div>';return;}
+  el.innerHTML=arr.map(j=>{
+    const dot=j.status==='running'?'running':j.status==='done'?'done':j.status==='error'?'error':j.status==='pending'?'pending':'';
+    const domain=(()=>{try{return new URL(j.url).hostname;}catch{return j.url.slice(0,25);}})();
+    const short=j.url.length>40?j.url.slice(0,40)+'…':j.url;
+    return `<div class="q-item ${activeId===j.id?'active':''}" onclick="showJob('${j.id}')">
+      <div class="q-dot ${dot}"></div>
+      <div class="q-info"><div class="q-domain">${domain}</div><div class="q-url">${short}</div></div>
+      <div class="q-time">${j.time||''}</div>
+    </div>`;
+  }).join('');
+}
+function showJob(id){activeId=id;renderQueue();renderJobCard(jobs[id]);}
+
+/* ─── Steps config ─── */
+const STEPS=[
+  {name:'Đọc bài viết',        desc:'Fetch nội dung từ URL',           ico:'📄'},
+  {name:'Tạo kịch bản (AI)',   desc:'Gemini 2.5 Flash tạo cảnh quay',  ico:'🧠'},
+  {name:'Tổng hợp giọng đọc', desc:'ElevenLabs đa ngôn ngữ (Kyma)',   ico:'🎤'},
+  {name:'Căn chỉnh phụ đề',   desc:'Whisper v3 Turbo (Kyma)',          ico:'📝'},
+  {name:'Build props',         desc:'Lắp ráp dữ liệu cảnh',            ico:'⚙️'},
+  {name:'Render video',        desc:'Remotion xuất MP4',                ico:'🎬'},
+];
+
+function renderJobCard(job) {
+  if(!job)return;
+  const main=document.getElementById('main');
+  document.getElementById('emptyState')?.remove();
+  const domain=(()=>{try{return new URL(job.url).hostname;}catch{return'';}})();
+
+  if(job.status==='pending'){
+    main.innerHTML=`<div class="card">
+      <div class="card-url-label">${domain}</div>
+      <div class="card-url-text">${job.url.length>80?job.url.slice(0,80)+'…':job.url}</div>
+      <div style="margin-top:24px;text-align:center;color:var(--text2);font-size:14px;padding:20px 0">
+        ⏳ Đang chờ xử lý…
+      </div>
+    </div>`;
+    return;
+  }
+
+  if(job.status==='done'){
+    main.innerHTML=`<div class="video-card">
+      <div class="video-top">
+        <div><div style="font-size:11px;color:var(--text3);margin-bottom:2px">${domain}</div>
+        <div style="font-size:14px;font-weight:700;word-break:break-all">${job.url.length>70?job.url.slice(0,70)+'…':job.url}</div></div>
+        <span class="done-badge">✓ Hoàn thành</span>
+      </div>
+      ${job.videoUrl?`<div class="video-wrap"><video controls src="${job.videoUrl}"></video>
+      <div class="video-meta">${job.sizeMb?job.sizeMb+' MB':''}</div></div>
+      <div style="margin-top:14px;display:flex;justify-content:center">
+        <a class="btn-dl" href="${job.videoUrl}" download>⬇ Tải xuống MP4</a>
+      </div>`:''}
+    </div>`;
+    return;
+  }
+
+  const pct=Math.round(((Math.max(0,job.step-(job.status==='error'?1:0)))/STEPS.length)*100);
+  const stepsHtml=STEPS.map((s,i)=>{
+    const n=i+1;
+    let state='pending';
+    if(job.step>n) state='done';
+    else if(job.step===n) state=job.status==='error'?'error':'running';
+    const ico=state==='done'?'✓':state==='running'?'⟳':state==='error'?'✕':s.ico;
+    const errHtml=state==='error'&&job.error?`<div class="step-err">❌ ${job.error}</div>`:'';
+    return `<div class="step"><div class="step-ico ${state}">${ico}</div>
+      <div class="step-body"><div class="step-name">${s.name}</div>
+      <div class="step-desc">${s.desc}</div>${errHtml}</div></div>`;
+  }).join('');
+
+  main.innerHTML=`<div class="card">
+    <div class="card-url-label">${domain}</div>
+    <div class="card-url-text">${job.url.length>80?job.url.slice(0,80)+'…':job.url}</div>
+    <div class="prog-bar-wrap"><div class="prog-bar" style="width:${pct}%"></div></div>
+    <div class="steps">${stepsHtml}</div>
+    ${job.status==='error'?`<div style="margin-top:14px;display:flex;align-items:center;gap:12px">
+      <span style="font-size:13px;color:var(--text2)">Kiểm tra lại API key và thử lại.</span>
+      <button onclick="retryJob('${job.id}')" style="padding:7px 16px;background:var(--primary);color:#fff;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer">↻ Thử lại</button>
+    </div>`:''}
+  </div>`;
+}
+
+/* ─── Create ─── */
+async function createAll(){
+  const urls=getUrls();
+  if(!urls.length){alert('Vui lòng nhập ít nhất 1 link bài báo.');return;}
+  const s=settings();
+  if(!s.key){openModal();return;}
+  document.getElementById('createBtn').disabled=true;
+
+  // Pre-register ALL jobs as pending so queue shows them immediately
+  const ids=urls.map(url=>{
+    const id=makeSlug(url);
+    const now=new Date().toLocaleTimeString('vi',{hour:'2-digit',minute:'2-digit'});
+    jobs[id]={id,url,status:'pending',step:0,error:null,time:now,videoUrl:null,sizeMb:null};
+    return id;
+  });
+  activeId=ids[0]; renderQueue(); renderJobCard(jobs[ids[0]]);
+
+  // Process one by one
+  for(const id of ids) await runJob(id,s);
+  document.getElementById('createBtn').disabled=false;
+}
+
+function makeSlug(url){
+  try{const u=new URL(url);return(u.hostname+u.pathname).replace(/[^a-z0-9]/gi,'-').replace(/-+/g,'-').replace(/^-|-$/g,'').slice(0,55)+'-'+Date.now();}
+  catch{return 'video-'+Date.now();}
+}
+
+async function runJob(id,s){
+  const job=jobs[id];
+  job.status='running'; job.step=1;
+  activeId=id; renderQueue(); renderJobCard(job);
+
+  // Optimistic step ticker (~14s per step)
+  const tick=setInterval(()=>{
+    const j=jobs[id];
+    if(!j||j.status!=='running'){clearInterval(tick);return;}
+    if(j.step<STEPS.length){j.step++;if(activeId===id)renderJobCard(j);}
+  },14000);
+
+  try{
+    const r=await fetch('/render',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({url:job.url,slug:id,kymaApiKey:s.key,creatorName:s.name,handle:s.handle,avatarBase64:s.avatar||''})});
+    clearInterval(tick);
+    const d=await r.json();
+    if(!r.ok||!d.success){
+      jobs[id]={...jobs[id],status:'error',step:d.failedStep||jobs[id].step,error:d.error||'Có lỗi xảy ra'};
+    } else {
+      jobs[id]={...jobs[id],status:'done',step:STEPS.length,videoUrl:d.video_url,sizeMb:d.video_size_mb};
+    }
+  }catch(e){
+    clearInterval(tick);
+    jobs[id]={...jobs[id],status:'error',error:e.message};
+  }
+  if(activeId===id) renderJobCard(jobs[id]);
+  renderQueue();
+  // Auto-switch to next pending job
+  const next=Object.values(jobs).find(j=>j.status==='pending');
+  if(next){activeId=next.id;renderJobCard(next);renderQueue();}
+}
+
+async function retryJob(id){
+  const job=jobs[id];
+  if(!job) return;
+  const s=settings();
+  if(!s.key){openModal();return;}
+  job.status='pending'; job.step=0; job.error=null; job.videoUrl=null;
+  renderQueue(); renderJobCard(job);
+  await runJob(id,s);
+}
+
+/* ─── Init ─── */
+document.addEventListener('DOMContentLoaded',()=>{
+  refreshTopbar(); addRow();
+  if(!settings().key) openModal();
+});
+</script>
+</body>
+</html>

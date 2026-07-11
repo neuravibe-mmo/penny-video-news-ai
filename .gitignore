@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+remotion-studio/node_modules/
+
+# Build & cache
+remotion-studio/node_modules/.cache/
+*.log
+
+# Video output & generated media (per-render, chứa thông tin người dùng)
+output/
+*.mp4
+remotion-studio/public/media/*
+!remotion-studio/public/media/.gitkeep
+
+# Secrets & môi trường
+.env
+.env.local
+
+# Thông tin cá nhân / render tạm
+**/avatar-*.jpg
+**/avatar-*.png
+**/*.mp3
+
+# Hệ điều hành / editor
+.DS_Store
+.claude/
+.vscode/
+
+# Thư mục lồng nhau do lịch sử copy (không thuộc project)
+remotion-studio/remotion-studio/
+remotion-studio/genful-video-api/

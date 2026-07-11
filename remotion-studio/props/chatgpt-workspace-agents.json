@@ -1,0 +1,1366 @@
+{
+  "audioPath": "media/chatgpt-workspace-agents.mp3",
+  "durationSeconds": 60.96,
+  "breakingLabel": "BREAKING NEWS",
+  "dateLabel": "22.04.2026",
+  "brandName": "THE AI FIRST",
+  "brandTagline": "AI & Tech Watch",
+  "tickerItems": [
+    "OpenAI ra mắt Workspace Agents trong ChatGPT — đội bot 24/7",
+    "5 agent pre-built: Software Reviewer, Feedback Router, Metrics Reporter",
+    "Rippling: 1 sales rep tiết kiệm 5-6 tiếng mỗi tuần không cần engineer",
+    "Compliance API — admin log mọi config, update, và run của agent",
+    "Miễn phí đến 06/05/2026 cho Business, Enterprise, Edu, Teachers"
+  ],
+  "scenes": [
+    {
+      "type": "hero",
+      "startSec": 0.0,
+      "durationSec": 6.84,
+      "headline": "WORKSPACE AGENTS",
+      "subheadline": "OpenAI biến ChatGPT thành nơi build đội bot 24/7",
+      "dateChip": "22.04.2026 • SẢN PHẨM",
+      "emphasisWord": "AGENTS",
+      "logo": "openai"
+    },
+    {
+      "type": "question",
+      "startSec": 6.84,
+      "durationSec": 3.08,
+      "question": "Khác gì với\nGPTs ngày xưa?",
+      "kicker": "LAYER 1"
+    },
+    {
+      "type": "attackChain",
+      "startSec": 9.92,
+      "durationSec": 5.64,
+      "title": "Workspace Agent chạy kiểu nào",
+      "nodes": [
+        {
+          "icon": "agent",
+          "label": "Agent",
+          "sub": "Codex-powered"
+        },
+        {
+          "icon": "cloud",
+          "label": "Cloud",
+          "sub": "Chạy 24/7"
+        },
+        {
+          "icon": "oauth",
+          "label": "OAuth",
+          "sub": "Connect tools"
+        },
+        {
+          "icon": "openai",
+          "label": "ChatGPT",
+          "sub": "UI chính",
+          "highlight": true
+        },
+        {
+          "icon": "agent",
+          "label": "Slack",
+          "sub": "Trigger từ chat"
+        }
+      ]
+    },
+    {
+      "type": "leakList",
+      "startSec": 15.56,
+      "durationSec": 6.46,
+      "title": "5 agent OpenAI build sẵn",
+      "subtitle": "Ai cũng copy được hôm nay:",
+      "items": [
+        "Software Reviewer",
+        "Product Feedback Router",
+        "Weekly Metrics Reporter",
+        "Lead Outreach Agent",
+        "Third-Party Risk Manager"
+      ]
+    },
+    {
+      "type": "question",
+      "startSec": 22.02,
+      "durationSec": 8.2,
+      "question": "Agent tự chạy tool\n— thì lộ cái gì?",
+      "kicker": "LAYER 2"
+    },
+    {
+      "type": "stat",
+      "startSec": 30.22,
+      "durationSec": 5.92,
+      "value": "COMPLIANCE API",
+      "label": "Admin log mọi config, update, và run của agent",
+      "subLabel": "PROMPT INJECTION • ACCESS CONTROL",
+      "color": "red"
+    },
+    {
+      "type": "quote",
+      "startSec": 36.14,
+      "durationSec": 15.22,
+      "text": "Phần khó không phải model — mà là integration, memory, UX. Workspace Agents collapsed tất cả.",
+      "author": "Ankur Bhatt",
+      "role": "AI Engineering, Rippling",
+      "accent": "yellow"
+    },
+    {
+      "type": "marketListing",
+      "startSec": 51.36,
+      "durationSec": 6.0,
+      "source": "CHATGPT BUSINESS",
+      "actor": "Enterprise • Edu • Teachers",
+      "price": "MIỄN PHÍ đến 06/05/2026",
+      "disclaimer": "Sau đó: credit-based pricing"
+    },
+    {
+      "type": "cta",
+      "startSec": 57.36,
+      "durationSec": 3.6,
+      "prompt": "Bạn sẽ build agent đầu tiên làm gì?\nComment để mình gợi ý template.",
+      "brand": "THE AI FIRST",
+      "tagline": "Subscribe để xem thêm tin AI tiếp theo"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Open AI vừa thả một quả bom mà ít người để ý...Họ biến ChatGPT thành nơi bạn build nguyên đội nhân viên AI làm việc 24/7.",
+      "startSec": 0.0,
+      "endSec": 6.84,
+      "words": [
+        {
+          "word": "Open",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "word": "AI",
+          "start": 0.72,
+          "end": 1.18
+        },
+        {
+          "word": "vừa",
+          "start": 1.18,
+          "end": 1.34
+        },
+        {
+          "word": "thả",
+          "start": 1.34,
+          "end": 1.5
+        },
+        {
+          "word": "một",
+          "start": 1.5,
+          "end": 1.68
+        },
+        {
+          "word": "quả",
+          "start": 1.68,
+          "end": 1.84
+        },
+        {
+          "word": "bom",
+          "start": 1.84,
+          "end": 2.08
+        },
+        {
+          "word": "mà",
+          "start": 2.08,
+          "end": 2.22
+        },
+        {
+          "word": "ít",
+          "start": 2.22,
+          "end": 2.36
+        },
+        {
+          "word": "người",
+          "start": 2.36,
+          "end": 2.52
+        },
+        {
+          "word": "để",
+          "start": 2.52,
+          "end": 2.76
+        },
+        {
+          "word": "ý...Họ",
+          "start": 3.1,
+          "end": 3.18
+        },
+        {
+          "word": "biến",
+          "start": 3.18,
+          "end": 3.38
+        },
+        {
+          "word": "ChatGPT",
+          "start": 3.98,
+          "end": 4.2
+        },
+        {
+          "word": "thành",
+          "start": 4.2,
+          "end": 4.4
+        },
+        {
+          "word": "nơi",
+          "start": 4.4,
+          "end": 4.56
+        },
+        {
+          "word": "bạn",
+          "start": 4.56,
+          "end": 4.8
+        },
+        {
+          "word": "build",
+          "start": 4.8,
+          "end": 5.14
+        },
+        {
+          "word": "nguyên",
+          "start": 5.14,
+          "end": 5.34
+        },
+        {
+          "word": "đội",
+          "start": 5.34,
+          "end": 5.44
+        },
+        {
+          "word": "nhân",
+          "start": 5.44,
+          "end": 5.6
+        },
+        {
+          "word": "viên",
+          "start": 5.6,
+          "end": 5.88
+        },
+        {
+          "word": "AI",
+          "start": 5.88,
+          "end": 6.12
+        },
+        {
+          "word": "làm",
+          "start": 6.12,
+          "end": 6.28
+        },
+        {
+          "word": "việc",
+          "start": 6.28,
+          "end": 6.56
+        },
+        {
+          "word": "24/7.",
+          "start": 6.56,
+          "end": 6.84
+        }
+      ],
+      "highlights": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "text": "Nhưng khác gì với ChatGPT ngày xưa?",
+      "startSec": 6.84,
+      "endSec": 9.92,
+      "words": [
+        {
+          "word": "Nhưng",
+          "start": 6.84,
+          "end": 7.02
+        },
+        {
+          "word": "khác",
+          "start": 7.02,
+          "end": 7.24
+        },
+        {
+          "word": "gì",
+          "start": 7.5,
+          "end": 7.76
+        },
+        {
+          "word": "với",
+          "start": 7.76,
+          "end": 7.96
+        },
+        {
+          "word": "ChatGPT",
+          "start": 7.96,
+          "end": 8.8
+        },
+        {
+          "word": "ngày",
+          "start": 8.8,
+          "end": 8.96
+        },
+        {
+          "word": "xưa?",
+          "start": 8.96,
+          "end": 9.92
+        }
+      ],
+      "highlights": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "text": "Khác ở chỗ Workspace Agents chạy bằng Codex trong cloud, tự đọc email, chạy code, gọi tool, và không cần bạn online.",
+      "startSec": 9.92,
+      "endSec": 15.56,
+      "words": [
+        {
+          "word": "Khác",
+          "start": 9.92,
+          "end": 10.04
+        },
+        {
+          "word": "ở",
+          "start": 10.24,
+          "end": 10.54
+        },
+        {
+          "word": "chỗ",
+          "start": 10.54,
+          "end": 10.88
+        },
+        {
+          "word": "Workspace",
+          "start": 10.88,
+          "end": 11.08
+        },
+        {
+          "word": "Agents",
+          "start": 11.08,
+          "end": 11.32
+        },
+        {
+          "word": "chạy",
+          "start": 11.32,
+          "end": 11.44
+        },
+        {
+          "word": "bằng",
+          "start": 11.44,
+          "end": 11.66
+        },
+        {
+          "word": "Codex",
+          "start": 11.66,
+          "end": 11.8
+        },
+        {
+          "word": "trong",
+          "start": 11.8,
+          "end": 11.98
+        },
+        {
+          "word": "cloud,",
+          "start": 11.98,
+          "end": 12.22
+        },
+        {
+          "word": "tự",
+          "start": 12.22,
+          "end": 12.36
+        },
+        {
+          "word": "đọc",
+          "start": 12.66,
+          "end": 12.74
+        },
+        {
+          "word": "email,",
+          "start": 12.74,
+          "end": 12.96
+        },
+        {
+          "word": "chạy",
+          "start": 12.96,
+          "end": 13.22
+        },
+        {
+          "word": "code,",
+          "start": 13.68,
+          "end": 13.8
+        },
+        {
+          "word": "gọi",
+          "start": 13.8,
+          "end": 13.96
+        },
+        {
+          "word": "tool,",
+          "start": 14.26,
+          "end": 14.34
+        },
+        {
+          "word": "và",
+          "start": 14.34,
+          "end": 14.64
+        },
+        {
+          "word": "không",
+          "start": 14.96,
+          "end": 15.1
+        },
+        {
+          "word": "cần",
+          "start": 15.1,
+          "end": 15.22
+        },
+        {
+          "word": "bạn",
+          "start": 15.22,
+          "end": 15.36
+        },
+        {
+          "word": "online.",
+          "start": 15.36,
+          "end": 15.56
+        }
+      ],
+      "highlights": [
+        "Workspace",
+        "Codex",
+        "cloud"
+      ]
+    },
+    {
+      "text": "Team của Open AI đã ship sẵn 5 agent làm việc thật — review phần mềm, route feedback, báo cáo metric mỗi thứ Sáu.",
+      "startSec": 15.56,
+      "endSec": 22.02,
+      "words": [
+        {
+          "word": "Team",
+          "start": 15.56,
+          "end": 15.94
+        },
+        {
+          "word": "của",
+          "start": 16.42,
+          "end": 16.54
+        },
+        {
+          "word": "Open",
+          "start": 16.54,
+          "end": 16.72
+        },
+        {
+          "word": "AI",
+          "start": 17.28,
+          "end": 17.6
+        },
+        {
+          "word": "đã",
+          "start": 17.6,
+          "end": 17.74
+        },
+        {
+          "word": "ship",
+          "start": 17.74,
+          "end": 17.94
+        },
+        {
+          "word": "sẵn",
+          "start": 17.94,
+          "end": 18.1
+        },
+        {
+          "word": "5",
+          "start": 18.1,
+          "end": 18.34
+        },
+        {
+          "word": "agent",
+          "start": 18.34,
+          "end": 18.48
+        },
+        {
+          "word": "làm",
+          "start": 18.48,
+          "end": 18.76
+        },
+        {
+          "word": "việc",
+          "start": 18.76,
+          "end": 18.92
+        },
+        {
+          "word": "thật",
+          "start": 18.92,
+          "end": 19.14
+        },
+        {
+          "word": "—",
+          "start": 19.14,
+          "end": 19.5
+        },
+        {
+          "word": "review",
+          "start": 19.5,
+          "end": 19.78
+        },
+        {
+          "word": "phần",
+          "start": 19.78,
+          "end": 20.04
+        },
+        {
+          "word": "mềm,",
+          "start": 20.04,
+          "end": 20.42
+        },
+        {
+          "word": "route",
+          "start": 20.42,
+          "end": 20.62
+        },
+        {
+          "word": "feedback,",
+          "start": 20.62,
+          "end": 20.78
+        },
+        {
+          "word": "báo",
+          "start": 21.04,
+          "end": 21.18
+        },
+        {
+          "word": "cáo",
+          "start": 21.18,
+          "end": 21.36
+        },
+        {
+          "word": "metric",
+          "start": 21.36,
+          "end": 21.5
+        },
+        {
+          "word": "mỗi",
+          "start": 21.5,
+          "end": 21.7
+        },
+        {
+          "word": "thứ",
+          "start": 21.7,
+          "end": 21.9
+        },
+        {
+          "word": "Sáu.",
+          "start": 21.9,
+          "end": 22.02
+        }
+      ],
+      "highlights": [
+        "5",
+        "agent"
+      ]
+    },
+    {
+      "text": "...Nhưng agent tự chạy tool của công ty — thì lộ cái gì?",
+      "startSec": 22.02,
+      "endSec": 25.22,
+      "words": [
+        {
+          "word": "...Nhưng",
+          "start": 22.02,
+          "end": 22.26
+        },
+        {
+          "word": "agent",
+          "start": 22.76,
+          "end": 23.0
+        },
+        {
+          "word": "tự",
+          "start": 23.0,
+          "end": 23.14
+        },
+        {
+          "word": "chạy",
+          "start": 23.14,
+          "end": 23.34
+        },
+        {
+          "word": "tool",
+          "start": 23.54,
+          "end": 23.76
+        },
+        {
+          "word": "của",
+          "start": 23.76,
+          "end": 23.98
+        },
+        {
+          "word": "công",
+          "start": 23.98,
+          "end": 24.16
+        },
+        {
+          "word": "ty",
+          "start": 24.16,
+          "end": 24.34
+        },
+        {
+          "word": "—",
+          "start": 24.34,
+          "end": 24.48
+        },
+        {
+          "word": "thì",
+          "start": 24.48,
+          "end": 24.72
+        },
+        {
+          "word": "lộ",
+          "start": 24.72,
+          "end": 24.86
+        },
+        {
+          "word": "cái",
+          "start": 24.86,
+          "end": 25.02
+        },
+        {
+          "word": "gì?",
+          "start": 25.02,
+          "end": 25.22
+        }
+      ],
+      "highlights": [
+        "agent"
+      ]
+    },
+    {
+      "text": "Lộ quyền truy cập hệ thống.",
+      "startSec": 25.8,
+      "endSec": 26.94,
+      "words": [
+        {
+          "word": "Lộ",
+          "start": 25.8,
+          "end": 25.92
+        },
+        {
+          "word": "quyền",
+          "start": 25.92,
+          "end": 26.14
+        },
+        {
+          "word": "truy",
+          "start": 26.14,
+          "end": 26.32
+        },
+        {
+          "word": "cập",
+          "start": 26.32,
+          "end": 26.54
+        },
+        {
+          "word": "hệ",
+          "start": 26.54,
+          "end": 26.64
+        },
+        {
+          "word": "thống.",
+          "start": 26.64,
+          "end": 26.94
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Nên Open AI bắt admin kiểm soát từng connector, từng action.",
+      "startSec": 27.26,
+      "endSec": 30.22,
+      "words": [
+        {
+          "word": "Nên",
+          "start": 27.26,
+          "end": 27.34
+        },
+        {
+          "word": "Open",
+          "start": 27.34,
+          "end": 27.92
+        },
+        {
+          "word": "AI",
+          "start": 27.92,
+          "end": 28.24
+        },
+        {
+          "word": "bắt",
+          "start": 28.24,
+          "end": 28.44
+        },
+        {
+          "word": "admin",
+          "start": 28.44,
+          "end": 28.52
+        },
+        {
+          "word": "kiểm",
+          "start": 28.52,
+          "end": 28.76
+        },
+        {
+          "word": "soát",
+          "start": 28.76,
+          "end": 29.04
+        },
+        {
+          "word": "từng",
+          "start": 29.04,
+          "end": 29.24
+        },
+        {
+          "word": "connector,",
+          "start": 29.24,
+          "end": 29.34
+        },
+        {
+          "word": "từng",
+          "start": 29.52,
+          "end": 29.74
+        },
+        {
+          "word": "action.",
+          "start": 30.1,
+          "end": 30.22
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Có cả Compliance API log mọi bước agent làm.",
+      "startSec": 30.22,
+      "endSec": 32.8,
+      "words": [
+        {
+          "word": "Có",
+          "start": 30.22,
+          "end": 30.38
+        },
+        {
+          "word": "cả",
+          "start": 30.38,
+          "end": 30.56
+        },
+        {
+          "word": "Compliance",
+          "start": 30.88,
+          "end": 30.98
+        },
+        {
+          "word": "API",
+          "start": 30.98,
+          "end": 31.18
+        },
+        {
+          "word": "log",
+          "start": 31.18,
+          "end": 31.72
+        },
+        {
+          "word": "mọi",
+          "start": 31.72,
+          "end": 32.06
+        },
+        {
+          "word": "bước",
+          "start": 32.06,
+          "end": 32.42
+        },
+        {
+          "word": "agent",
+          "start": 32.42,
+          "end": 32.58
+        },
+        {
+          "word": "làm.",
+          "start": 32.58,
+          "end": 32.8
+        }
+      ],
+      "highlights": [
+        "Compliance",
+        "API",
+        "agent"
+      ]
+    },
+    {
+      "text": "Nhưng đây mới là phần đáng sợ.",
+      "startSec": 32.8,
+      "endSec": 34.5,
+      "words": [
+        {
+          "word": "Nhưng",
+          "start": 32.8,
+          "end": 33.04
+        },
+        {
+          "word": "đây",
+          "start": 33.04,
+          "end": 33.36
+        },
+        {
+          "word": "mới",
+          "start": 33.7,
+          "end": 33.8
+        },
+        {
+          "word": "là",
+          "start": 33.8,
+          "end": 33.94
+        },
+        {
+          "word": "phần",
+          "start": 33.94,
+          "end": 34.12
+        },
+        {
+          "word": "đáng",
+          "start": 34.12,
+          "end": 34.32
+        },
+        {
+          "word": "sợ.",
+          "start": 34.32,
+          "end": 34.5
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Rippling nói đúng một câu.",
+      "startSec": 34.5,
+      "endSec": 36.14,
+      "words": [
+        {
+          "word": "Rippling",
+          "start": 34.5,
+          "end": 34.68
+        },
+        {
+          "word": "nói",
+          "start": 34.68,
+          "end": 34.96
+        },
+        {
+          "word": "đúng",
+          "start": 35.42,
+          "end": 35.74
+        },
+        {
+          "word": "một",
+          "start": 35.74,
+          "end": 35.94
+        },
+        {
+          "word": "câu.",
+          "start": 35.94,
+          "end": 36.14
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "phần khó không phải Model, mà là integration và memory.",
+      "startSec": 36.14,
+      "endSec": 39.38,
+      "words": [
+        {
+          "word": "phần",
+          "start": 36.14,
+          "end": 36.3
+        },
+        {
+          "word": "khó",
+          "start": 36.78,
+          "end": 36.9
+        },
+        {
+          "word": "không",
+          "start": 36.9,
+          "end": 37.1
+        },
+        {
+          "word": "phải",
+          "start": 37.1,
+          "end": 37.3
+        },
+        {
+          "word": "Model,",
+          "start": 37.3,
+          "end": 37.46
+        },
+        {
+          "word": "mà",
+          "start": 37.46,
+          "end": 37.66
+        },
+        {
+          "word": "là",
+          "start": 37.66,
+          "end": 37.88
+        },
+        {
+          "word": "integration",
+          "start": 38.24,
+          "end": 38.38
+        },
+        {
+          "word": "và",
+          "start": 38.38,
+          "end": 38.52
+        },
+        {
+          "word": "memory.",
+          "start": 38.52,
+          "end": 39.38
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Và giờ Open AI đã giải xong phần khó đó.",
+      "startSec": 39.38,
+      "endSec": 42.32,
+      "words": [
+        {
+          "word": "Và",
+          "start": 39.38,
+          "end": 39.76
+        },
+        {
+          "word": "giờ",
+          "start": 40.18,
+          "end": 40.26
+        },
+        {
+          "word": "Open",
+          "start": 40.26,
+          "end": 40.48
+        },
+        {
+          "word": "AI",
+          "start": 40.48,
+          "end": 41.12
+        },
+        {
+          "word": "đã",
+          "start": 41.12,
+          "end": 41.42
+        },
+        {
+          "word": "giải",
+          "start": 41.42,
+          "end": 41.56
+        },
+        {
+          "word": "xong",
+          "start": 41.56,
+          "end": 41.74
+        },
+        {
+          "word": "phần",
+          "start": 41.74,
+          "end": 41.98
+        },
+        {
+          "word": "khó",
+          "start": 41.98,
+          "end": 42.14
+        },
+        {
+          "word": "đó.",
+          "start": 42.14,
+          "end": 42.32
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Một sales rep ở Rippling tự build agent không cần engineer, tiết kiệm 5-6 tiếng mỗi tuần.",
+      "startSec": 42.74,
+      "endSec": 47.18,
+      "words": [
+        {
+          "word": "Một",
+          "start": 42.74,
+          "end": 42.94
+        },
+        {
+          "word": "sales",
+          "start": 42.94,
+          "end": 43.1
+        },
+        {
+          "word": "rep",
+          "start": 43.1,
+          "end": 43.38
+        },
+        {
+          "word": "ở",
+          "start": 43.38,
+          "end": 43.48
+        },
+        {
+          "word": "Rippling",
+          "start": 43.48,
+          "end": 43.68
+        },
+        {
+          "word": "tự",
+          "start": 44.08,
+          "end": 44.28
+        },
+        {
+          "word": "build",
+          "start": 44.28,
+          "end": 44.52
+        },
+        {
+          "word": "agent",
+          "start": 44.52,
+          "end": 44.78
+        },
+        {
+          "word": "không",
+          "start": 44.78,
+          "end": 45.08
+        },
+        {
+          "word": "cần",
+          "start": 45.08,
+          "end": 45.24
+        },
+        {
+          "word": "engineer,",
+          "start": 45.24,
+          "end": 45.74
+        },
+        {
+          "word": "tiết",
+          "start": 45.74,
+          "end": 46.24
+        },
+        {
+          "word": "kiệm",
+          "start": 46.24,
+          "end": 46.4
+        },
+        {
+          "word": "5-6",
+          "start": 46.4,
+          "end": 46.54
+        },
+        {
+          "word": "tiếng",
+          "start": 46.54,
+          "end": 46.7
+        },
+        {
+          "word": "mỗi",
+          "start": 46.7,
+          "end": 46.9
+        },
+        {
+          "word": "tuần.",
+          "start": 46.9,
+          "end": 47.18
+        }
+      ],
+      "highlights": [
+        "agent"
+      ]
+    },
+    {
+      "text": "Nghĩa là từ hôm nay, một người có thể vận hành khối lượng công việc của cả team.",
+      "startSec": 47.18,
+      "endSec": 51.36,
+      "words": [
+        {
+          "word": "Nghĩa",
+          "start": 47.18,
+          "end": 47.32
+        },
+        {
+          "word": "là",
+          "start": 47.32,
+          "end": 47.54
+        },
+        {
+          "word": "từ",
+          "start": 48.04,
+          "end": 48.2
+        },
+        {
+          "word": "hôm",
+          "start": 48.2,
+          "end": 48.32
+        },
+        {
+          "word": "nay,",
+          "start": 48.32,
+          "end": 48.5
+        },
+        {
+          "word": "một",
+          "start": 48.5,
+          "end": 48.68
+        },
+        {
+          "word": "người",
+          "start": 48.68,
+          "end": 48.92
+        },
+        {
+          "word": "có",
+          "start": 49.24,
+          "end": 49.32
+        },
+        {
+          "word": "thể",
+          "start": 49.32,
+          "end": 49.52
+        },
+        {
+          "word": "vận",
+          "start": 49.52,
+          "end": 49.68
+        },
+        {
+          "word": "hành",
+          "start": 49.68,
+          "end": 49.82
+        },
+        {
+          "word": "khối",
+          "start": 49.82,
+          "end": 50.06
+        },
+        {
+          "word": "lượng",
+          "start": 50.22,
+          "end": 50.46
+        },
+        {
+          "word": "công",
+          "start": 50.46,
+          "end": 50.62
+        },
+        {
+          "word": "việc",
+          "start": 50.62,
+          "end": 50.78
+        },
+        {
+          "word": "của",
+          "start": 50.78,
+          "end": 50.96
+        },
+        {
+          "word": "cả",
+          "start": 50.96,
+          "end": 51.18
+        },
+        {
+          "word": "team.",
+          "start": 51.18,
+          "end": 51.36
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Miễn phí đến mùng 6 tháng 5 cho Business, Enterprise, Edu, Teachers — sau đó tính credit.",
+      "startSec": 51.36,
+      "endSec": 56.86,
+      "words": [
+        {
+          "word": "Miễn",
+          "start": 51.36,
+          "end": 51.58
+        },
+        {
+          "word": "phí",
+          "start": 51.94,
+          "end": 52.08
+        },
+        {
+          "word": "đến",
+          "start": 52.08,
+          "end": 52.24
+        },
+        {
+          "word": "mùng",
+          "start": 52.24,
+          "end": 52.4
+        },
+        {
+          "word": "6",
+          "start": 52.4,
+          "end": 52.58
+        },
+        {
+          "word": "tháng",
+          "start": 52.58,
+          "end": 52.74
+        },
+        {
+          "word": "5",
+          "start": 52.74,
+          "end": 53.0
+        },
+        {
+          "word": "cho",
+          "start": 53.0,
+          "end": 53.18
+        },
+        {
+          "word": "Business,",
+          "start": 53.18,
+          "end": 53.4
+        },
+        {
+          "word": "Enterprise,",
+          "start": 53.4,
+          "end": 53.9
+        },
+        {
+          "word": "Edu,",
+          "start": 53.9,
+          "end": 54.46
+        },
+        {
+          "word": "Teachers",
+          "start": 54.92,
+          "end": 55.06
+        },
+        {
+          "word": "—",
+          "start": 55.46,
+          "end": 55.56
+        },
+        {
+          "word": "sau",
+          "start": 55.98,
+          "end": 56.12
+        },
+        {
+          "word": "đó",
+          "start": 56.12,
+          "end": 56.26
+        },
+        {
+          "word": "tính",
+          "start": 56.44,
+          "end": 56.54
+        },
+        {
+          "word": "credit.",
+          "start": 56.54,
+          "end": 56.86
+        }
+      ],
+      "highlights": [
+        "6",
+        "5"
+      ]
+    },
+    {
+      "text": "Bạn sẽ build agent đầu tiên làm gì?",
+      "startSec": 57.36,
+      "endSec": 59.4,
+      "words": [
+        {
+          "word": "Bạn",
+          "start": 57.36,
+          "end": 57.56
+        },
+        {
+          "word": "sẽ",
+          "start": 57.72,
+          "end": 57.98
+        },
+        {
+          "word": "build",
+          "start": 57.98,
+          "end": 58.2
+        },
+        {
+          "word": "agent",
+          "start": 58.2,
+          "end": 58.4
+        },
+        {
+          "word": "đầu",
+          "start": 58.4,
+          "end": 58.6
+        },
+        {
+          "word": "tiên",
+          "start": 58.6,
+          "end": 58.76
+        },
+        {
+          "word": "làm",
+          "start": 58.76,
+          "end": 59.0
+        },
+        {
+          "word": "gì?",
+          "start": 59.3,
+          "end": 59.4
+        }
+      ],
+      "highlights": [
+        "agent"
+      ]
+    },
+    {
+      "text": "Comment để mình gợi ý template.",
+      "startSec": 59.4,
+      "endSec": 60.62,
+      "words": [
+        {
+          "word": "Comment",
+          "start": 59.4,
+          "end": 59.62
+        },
+        {
+          "word": "để",
+          "start": 59.62,
+          "end": 59.78
+        },
+        {
+          "word": "mình",
+          "start": 59.78,
+          "end": 59.92
+        },
+        {
+          "word": "gợi",
+          "start": 59.92,
+          "end": 60.2
+        },
+        {
+          "word": "ý",
+          "start": 60.2,
+          "end": 60.34
+        },
+        {
+          "word": "template.",
+          "start": 60.34,
+          "end": 60.62
+        }
+      ],
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,1699 @@
+{
+  "audioPath": "media/claude-platform-aws.mp3",
+  "durationSeconds": 68.808,
+  "breakingLabel": "BREAKING NEWS",
+  "dateLabel": "28.04.2026",
+  "brandName": "THE AI FIRST",
+  "brandTagline": "AI & Tech Watch",
+  "tickerItems": [
+    "Anthropic cam kết 100 tỷ đô với AWS trong 10 năm",
+    "Claude Platform on AWS chạy song song cùng Bedrock",
+    "IAM, billing, CloudTrail tích hợp tài khoản AWS sẵn có",
+    "Dữ liệu đi qua hạ tầng Anthropic — không có data residency",
+    "EU và GDPR — Bedrock vẫn là lựa chọn duy nhất"
+  ],
+  "scenes": [
+    {
+      "type": "hero",
+      "startSec": 0.0,
+      "durationSec": 7.78,
+      "headline": "CLAUDE PLATFORM ON AWS",
+      "subheadline": "Anthropic và AWS vừa mở cửa thứ hai",
+      "dateChip": "28.04.2026",
+      "emphasisWord": "AWS",
+      "logo": "anthropic"
+    },
+    {
+      "type": "stat",
+      "startSec": 7.78,
+      "durationSec": 5.6,
+      "value": "$100B",
+      "label": "Anthropic cam kết với AWS",
+      "subLabel": "trong 10 năm tới",
+      "color": "yellow"
+    },
+    {
+      "type": "attackChain",
+      "startSec": 13.38,
+      "durationSec": 7.44,
+      "title": "ĐƯỜNG ĐI MỚI: AWS → CLAUDE GỐC",
+      "nodes": [
+        {
+          "icon": "key",
+          "label": "AWS IAM",
+          "sub": "Role sẵn có"
+        },
+        {
+          "icon": "cloud",
+          "label": "AWS Billing",
+          "sub": "Gộp procurement"
+        },
+        {
+          "icon": "database",
+          "label": "CloudTrail",
+          "sub": "Audit liền mạch"
+        },
+        {
+          "icon": "anthropic",
+          "label": "Claude gốc",
+          "sub": "API + Console",
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "startSec": 20.82,
+      "durationSec": 2.4,
+      "question": "Vậy tại sao\nphải mở đường mới?",
+      "kicker": "CÂU HỎI ĐẦU TIÊN"
+    },
+    {
+      "type": "leakList",
+      "startSec": 23.22,
+      "durationSec": 12.34,
+      "title": "CÁI GIÁ CỦA BEDROCK",
+      "subtitle": "Vì sao AWS phải mở lối đi song song",
+      "items": [
+        "Tính năng mới về Bedrock luôn chậm hơn Claude gốc",
+        "Đôi khi trễ vài tuần, có lúc tới vài tháng",
+        "Enterprise trả tiền cho phiên bản phía sau",
+        "Procurement cycle dài, ký hợp đồng riêng",
+        "Lớp trừu tượng đóng gói, mất feature parity"
+      ]
+    },
+    {
+      "type": "quote",
+      "startSec": 35.56,
+      "durationSec": 6.64,
+      "text": "Dữ liệu của bạn đi qua hạ tầng Anthropic — không phải hạ tầng AWS.",
+      "author": "Claude Platform on AWS",
+      "role": "Tài liệu chính thức",
+      "accent": "red"
+    },
+    {
+      "type": "marketListing",
+      "startSec": 42.2,
+      "durationSec": 5.2,
+      "source": "EU & GDPR",
+      "actor": "Yêu cầu data residency theo vùng",
+      "price": "BEDROCK ONLY",
+      "disclaimer": "Đường mới xử lý ngoài ranh giới AWS — không có lưu trú vùng"
+    },
+    {
+      "type": "steps",
+      "startSec": 47.4,
+      "durationSec": 13.72,
+      "title": "CHỌN ĐƯỜNG NÀO?",
+      "steps": [
+        {
+          "label": "Đầu tư sâu AWS, ngán Bedrock chậm",
+          "detail": "→ Claude Platform on AWS"
+        },
+        {
+          "label": "EU, cần GDPR + data residency",
+          "detail": "→ Bedrock vẫn là lựa chọn duy nhất"
+        },
+        {
+          "label": "Cần Claude gốc + enterprise controls",
+          "detail": "→ Đường mới gọn hơn"
+        }
+      ]
+    },
+    {
+      "type": "paper",
+      "startSec": 61.12,
+      "durationSec": 2.02,
+      "imagePath": "media/claude-aws-coming-soon.png",
+      "animMode": "zoom",
+      "zoomFrom": 1.02,
+      "zoomTo": 1.12,
+      "imageFitMode": "contain"
+    },
+    {
+      "type": "cta",
+      "startSec": 63.14,
+      "durationSec": 5.67,
+      "prompt": "Follow để biết\nngày bảng giá ra",
+      "brand": "AI FREEDOM BUILDERS",
+      "tagline": "Không bỏ lỡ tin AI quan trọng"
+    }
+  ],
+  "captions": [
+    {
+      "text": "100 tỷ đô — đó là số tiền Anthropic vừa cam kết với AWS trong 10 năm tới.",
+      "startSec": 0.0,
+      "endSec": 4.36,
+      "words": [
+        {
+          "word": "100",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "tỷ",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "word": "đô",
+          "start": 0.48,
+          "end": 0.64
+        },
+        {
+          "word": "—",
+          "start": 0.64,
+          "end": 0.86
+        },
+        {
+          "word": "đó",
+          "start": 0.86,
+          "end": 1.14
+        },
+        {
+          "word": "là",
+          "start": 1.14,
+          "end": 1.32
+        },
+        {
+          "word": "số",
+          "start": 1.32,
+          "end": 1.46
+        },
+        {
+          "word": "tiền",
+          "start": 1.46,
+          "end": 1.68
+        },
+        {
+          "word": "Anthropic",
+          "start": 1.68,
+          "end": 2.28
+        },
+        {
+          "word": "vừa",
+          "start": 2.5,
+          "end": 2.68
+        },
+        {
+          "word": "cam",
+          "start": 2.68,
+          "end": 2.8
+        },
+        {
+          "word": "kết",
+          "start": 2.8,
+          "end": 2.98
+        },
+        {
+          "word": "với",
+          "start": 2.98,
+          "end": 3.16
+        },
+        {
+          "word": "AWS",
+          "start": 3.16,
+          "end": 3.3
+        },
+        {
+          "word": "trong",
+          "start": 3.3,
+          "end": 3.5
+        },
+        {
+          "word": "10",
+          "start": 3.5,
+          "end": 3.76
+        },
+        {
+          "word": "năm",
+          "start": 3.76,
+          "end": 4.12
+        },
+        {
+          "word": "tới.",
+          "start": 4.12,
+          "end": 4.36
+        }
+      ],
+      "highlights": [
+        "100",
+        "Anthropic",
+        "AWS",
+        "10"
+      ]
+    },
+    {
+      "text": "Nhưng tại sao AWS lại lặng lẽ mở thêm một cửa thứ hai để dùng Claude?",
+      "startSec": 4.76,
+      "endSec": 7.78,
+      "words": [
+        {
+          "word": "Nhưng",
+          "start": 4.76,
+          "end": 4.84
+        },
+        {
+          "word": "tại",
+          "start": 4.84,
+          "end": 5.04
+        },
+        {
+          "word": "sao",
+          "start": 5.04,
+          "end": 5.24
+        },
+        {
+          "word": "AWS",
+          "start": 5.24,
+          "end": 5.46
+        },
+        {
+          "word": "lại",
+          "start": 5.46,
+          "end": 5.6
+        },
+        {
+          "word": "lặng",
+          "start": 5.6,
+          "end": 5.8
+        },
+        {
+          "word": "lẽ",
+          "start": 5.8,
+          "end": 5.9
+        },
+        {
+          "word": "mở",
+          "start": 5.9,
+          "end": 6.0
+        },
+        {
+          "word": "thêm",
+          "start": 6.0,
+          "end": 6.24
+        },
+        {
+          "word": "một",
+          "start": 6.36,
+          "end": 6.64
+        },
+        {
+          "word": "cửa",
+          "start": 6.64,
+          "end": 6.82
+        },
+        {
+          "word": "thứ",
+          "start": 6.82,
+          "end": 6.98
+        },
+        {
+          "word": "hai",
+          "start": 6.98,
+          "end": 7.22
+        },
+        {
+          "word": "để",
+          "start": 7.22,
+          "end": 7.32
+        },
+        {
+          "word": "dùng",
+          "start": 7.32,
+          "end": 7.56
+        },
+        {
+          "word": "Claude?",
+          "start": 7.56,
+          "end": 7.78
+        }
+      ],
+      "highlights": [
+        "AWS",
+        "Claude"
+      ]
+    },
+    {
+      "text": "Tên chính thức là Claude Platform on AWS.",
+      "startSec": 7.78,
+      "endSec": 9.7,
+      "words": [
+        {
+          "word": "Tên",
+          "start": 7.78,
+          "end": 8.0
+        },
+        {
+          "word": "chính",
+          "start": 8.0,
+          "end": 8.2
+        },
+        {
+          "word": "thức",
+          "start": 8.2,
+          "end": 8.36
+        },
+        {
+          "word": "là",
+          "start": 8.82,
+          "end": 8.96
+        },
+        {
+          "word": "Claude",
+          "start": 8.96,
+          "end": 9.1
+        },
+        {
+          "word": "Platform",
+          "start": 9.1,
+          "end": 9.34
+        },
+        {
+          "word": "on",
+          "start": 9.34,
+          "end": 9.5
+        },
+        {
+          "word": "AWS.",
+          "start": 9.5,
+          "end": 9.7
+        }
+      ],
+      "highlights": [
+        "Claude",
+        "AWS"
+      ]
+    },
+    {
+      "text": "Đây không phải bản thay thế Bedrock — mà là một lối đi song song.",
+      "startSec": 9.7,
+      "endSec": 13.38,
+      "words": [
+        {
+          "word": "Đây",
+          "start": 9.7,
+          "end": 9.84
+        },
+        {
+          "word": "không",
+          "start": 9.84,
+          "end": 10.14
+        },
+        {
+          "word": "phải",
+          "start": 10.14,
+          "end": 10.66
+        },
+        {
+          "word": "bản",
+          "start": 10.82,
+          "end": 11.04
+        },
+        {
+          "word": "thay",
+          "start": 11.04,
+          "end": 11.24
+        },
+        {
+          "word": "thế",
+          "start": 11.44,
+          "end": 11.56
+        },
+        {
+          "word": "Bedrock",
+          "start": 11.56,
+          "end": 11.72
+        },
+        {
+          "word": "—",
+          "start": 11.72,
+          "end": 11.9
+        },
+        {
+          "word": "mà",
+          "start": 11.9,
+          "end": 12.12
+        },
+        {
+          "word": "là",
+          "start": 12.12,
+          "end": 12.34
+        },
+        {
+          "word": "một",
+          "start": 12.34,
+          "end": 12.46
+        },
+        {
+          "word": "lối",
+          "start": 12.46,
+          "end": 12.72
+        },
+        {
+          "word": "đi",
+          "start": 12.72,
+          "end": 12.92
+        },
+        {
+          "word": "song",
+          "start": 13.12,
+          "end": 13.24
+        },
+        {
+          "word": "song.",
+          "start": 13.24,
+          "end": 13.38
+        }
+      ],
+      "highlights": [
+        "Bedrock"
+      ]
+    },
+    {
+      "text": "Bạn vẫn dùng Claude gốc của Anthropic, cùng API, cùng console, nhưng login, IAM và billing chạy qua tài khoản AWS sẵn có.",
+      "startSec": 13.38,
+      "endSec": 19.74,
+      "words": [
+        {
+          "word": "Bạn",
+          "start": 13.38,
+          "end": 13.54
+        },
+        {
+          "word": "vẫn",
+          "start": 13.54,
+          "end": 13.76
+        },
+        {
+          "word": "dùng",
+          "start": 13.76,
+          "end": 13.9
+        },
+        {
+          "word": "Claude",
+          "start": 13.9,
+          "end": 14.08
+        },
+        {
+          "word": "gốc",
+          "start": 14.08,
+          "end": 14.34
+        },
+        {
+          "word": "của",
+          "start": 14.76,
+          "end": 14.9
+        },
+        {
+          "word": "Anthropic,",
+          "start": 15.04,
+          "end": 15.28
+        },
+        {
+          "word": "cùng",
+          "start": 15.28,
+          "end": 15.48
+        },
+        {
+          "word": "API,",
+          "start": 15.48,
+          "end": 15.56
+        },
+        {
+          "word": "cùng",
+          "start": 15.56,
+          "end": 15.7
+        },
+        {
+          "word": "console,",
+          "start": 15.7,
+          "end": 15.9
+        },
+        {
+          "word": "nhưng",
+          "start": 15.9,
+          "end": 16.38
+        },
+        {
+          "word": "login,",
+          "start": 16.62,
+          "end": 16.72
+        },
+        {
+          "word": "IAM",
+          "start": 16.72,
+          "end": 17.1
+        },
+        {
+          "word": "và",
+          "start": 17.56,
+          "end": 17.7
+        },
+        {
+          "word": "billing",
+          "start": 17.7,
+          "end": 17.8
+        },
+        {
+          "word": "chạy",
+          "start": 17.8,
+          "end": 18.08
+        },
+        {
+          "word": "qua",
+          "start": 18.4,
+          "end": 18.5
+        },
+        {
+          "word": "tài",
+          "start": 18.5,
+          "end": 18.72
+        },
+        {
+          "word": "khoản",
+          "start": 18.72,
+          "end": 18.88
+        },
+        {
+          "word": "AWS",
+          "start": 19.28,
+          "end": 19.42
+        },
+        {
+          "word": "sẵn",
+          "start": 19.42,
+          "end": 19.56
+        },
+        {
+          "word": "có.",
+          "start": 19.56,
+          "end": 19.74
+        }
+      ],
+      "highlights": [
+        "Claude",
+        "Anthropic",
+        "API",
+        "console",
+        "IAM",
+        "billing",
+        "AWS"
+      ]
+    },
+    {
+      "text": "Nghe gọn quá đúng không?",
+      "startSec": 19.74,
+      "endSec": 20.82,
+      "words": [
+        {
+          "word": "Nghe",
+          "start": 19.74,
+          "end": 19.86
+        },
+        {
+          "word": "gọn",
+          "start": 20.04,
+          "end": 20.22
+        },
+        {
+          "word": "quá",
+          "start": 20.22,
+          "end": 20.44
+        },
+        {
+          "word": "đúng",
+          "start": 20.44,
+          "end": 20.62
+        },
+        {
+          "word": "không?",
+          "start": 20.62,
+          "end": 20.82
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Vậy tại sao họ phải mở đường mới làm gì?",
+      "startSec": 20.82,
+      "endSec": 22.98,
+      "words": [
+        {
+          "word": "Vậy",
+          "start": 20.82,
+          "end": 21.02
+        },
+        {
+          "word": "tại",
+          "start": 21.02,
+          "end": 21.16
+        },
+        {
+          "word": "sao",
+          "start": 21.16,
+          "end": 21.4
+        },
+        {
+          "word": "họ",
+          "start": 21.4,
+          "end": 21.58
+        },
+        {
+          "word": "phải",
+          "start": 21.58,
+          "end": 21.86
+        },
+        {
+          "word": "mở",
+          "start": 21.86,
+          "end": 22.16
+        },
+        {
+          "word": "đường",
+          "start": 22.16,
+          "end": 22.3
+        },
+        {
+          "word": "mới",
+          "start": 22.3,
+          "end": 22.54
+        },
+        {
+          "word": "làm",
+          "start": 22.54,
+          "end": 22.76
+        },
+        {
+          "word": "gì?",
+          "start": 22.76,
+          "end": 22.98
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Vì Bedrock có một cái giá ít ai nói ra.",
+      "startSec": 23.22,
+      "endSec": 25.84,
+      "words": [
+        {
+          "word": "Vì",
+          "start": 23.22,
+          "end": 23.32
+        },
+        {
+          "word": "Bedrock",
+          "start": 23.32,
+          "end": 23.52
+        },
+        {
+          "word": "có",
+          "start": 23.52,
+          "end": 23.8
+        },
+        {
+          "word": "một",
+          "start": 23.8,
+          "end": 24.0
+        },
+        {
+          "word": "cái",
+          "start": 24.22,
+          "end": 24.36
+        },
+        {
+          "word": "giá",
+          "start": 24.36,
+          "end": 24.58
+        },
+        {
+          "word": "ít",
+          "start": 24.58,
+          "end": 24.74
+        },
+        {
+          "word": "ai",
+          "start": 24.74,
+          "end": 24.94
+        },
+        {
+          "word": "nói",
+          "start": 24.94,
+          "end": 25.16
+        },
+        {
+          "word": "ra.",
+          "start": 25.16,
+          "end": 25.84
+        }
+      ],
+      "highlights": [
+        "Bedrock"
+      ]
+    },
+    {
+      "text": "Tính năng mới của Claude luôn về Bedrock chậm — đôi khi vài tuần, có lúc trễ tới vài tháng.",
+      "startSec": 25.84,
+      "endSec": 29.84,
+      "words": [
+        {
+          "word": "Tính",
+          "start": 25.84,
+          "end": 26.04
+        },
+        {
+          "word": "năng",
+          "start": 26.04,
+          "end": 26.18
+        },
+        {
+          "word": "mới",
+          "start": 26.18,
+          "end": 26.32
+        },
+        {
+          "word": "của",
+          "start": 26.32,
+          "end": 26.48
+        },
+        {
+          "word": "Claude",
+          "start": 26.48,
+          "end": 26.62
+        },
+        {
+          "word": "luôn",
+          "start": 26.62,
+          "end": 26.86
+        },
+        {
+          "word": "về",
+          "start": 26.86,
+          "end": 27.0
+        },
+        {
+          "word": "Bedrock",
+          "start": 27.0,
+          "end": 27.14
+        },
+        {
+          "word": "chậm",
+          "start": 27.14,
+          "end": 27.3
+        },
+        {
+          "word": "—",
+          "start": 27.3,
+          "end": 27.54
+        },
+        {
+          "word": "đôi",
+          "start": 27.9,
+          "end": 27.98
+        },
+        {
+          "word": "khi",
+          "start": 27.98,
+          "end": 28.12
+        },
+        {
+          "word": "vài",
+          "start": 28.26,
+          "end": 28.48
+        },
+        {
+          "word": "tuần,",
+          "start": 28.48,
+          "end": 28.66
+        },
+        {
+          "word": "có",
+          "start": 28.66,
+          "end": 28.82
+        },
+        {
+          "word": "lúc",
+          "start": 28.82,
+          "end": 29.02
+        },
+        {
+          "word": "trễ",
+          "start": 29.02,
+          "end": 29.24
+        },
+        {
+          "word": "tới",
+          "start": 29.24,
+          "end": 29.48
+        },
+        {
+          "word": "vài",
+          "start": 29.48,
+          "end": 29.56
+        },
+        {
+          "word": "tháng.",
+          "start": 29.56,
+          "end": 29.84
+        }
+      ],
+      "highlights": [
+        "Claude",
+        "Bedrock"
+      ]
+    },
+    {
+      "text": "Đội enterprise đang trả tiền cho phiên bản phía sau.",
+      "startSec": 29.84,
+      "endSec": 32.58,
+      "words": [
+        {
+          "word": "Đội",
+          "start": 29.84,
+          "end": 30.02
+        },
+        {
+          "word": "enterprise",
+          "start": 30.02,
+          "end": 30.18
+        },
+        {
+          "word": "đang",
+          "start": 30.18,
+          "end": 30.46
+        },
+        {
+          "word": "trả",
+          "start": 30.46,
+          "end": 30.66
+        },
+        {
+          "word": "tiền",
+          "start": 30.96,
+          "end": 31.04
+        },
+        {
+          "word": "cho",
+          "start": 31.04,
+          "end": 31.24
+        },
+        {
+          "word": "phiên",
+          "start": 31.24,
+          "end": 31.44
+        },
+        {
+          "word": "bản",
+          "start": 31.44,
+          "end": 31.6
+        },
+        {
+          "word": "phía",
+          "start": 31.6,
+          "end": 31.86
+        },
+        {
+          "word": "sau.",
+          "start": 32.48,
+          "end": 32.58
+        }
+      ],
+      "highlights": [
+        "enterprise"
+      ]
+    },
+    {
+      "text": "Nhưng nếu đường mới nhanh hơn, vậy nó đánh đổi cái gì?",
+      "startSec": 32.58,
+      "endSec": 35.56,
+      "words": [
+        {
+          "word": "Nhưng",
+          "start": 32.58,
+          "end": 32.98
+        },
+        {
+          "word": "nếu",
+          "start": 32.98,
+          "end": 33.32
+        },
+        {
+          "word": "đường",
+          "start": 33.32,
+          "end": 33.52
+        },
+        {
+          "word": "mới",
+          "start": 33.52,
+          "end": 33.74
+        },
+        {
+          "word": "nhanh",
+          "start": 33.74,
+          "end": 33.94
+        },
+        {
+          "word": "hơn,",
+          "start": 33.94,
+          "end": 34.1
+        },
+        {
+          "word": "vậy",
+          "start": 34.1,
+          "end": 34.3
+        },
+        {
+          "word": "nó",
+          "start": 34.3,
+          "end": 34.52
+        },
+        {
+          "word": "đánh",
+          "start": 34.52,
+          "end": 34.76
+        },
+        {
+          "word": "đổi",
+          "start": 35.1,
+          "end": 35.24
+        },
+        {
+          "word": "cái",
+          "start": 35.24,
+          "end": 35.4
+        },
+        {
+          "word": "gì?",
+          "start": 35.4,
+          "end": 35.56
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Đây là dòng phải đọc kỹ — dữ liệu của bạn đi qua hạ tầng Anthropic, không phải hạ tầng AWS.",
+      "startSec": 35.56,
+      "endSec": 40.34,
+      "words": [
+        {
+          "word": "Đây",
+          "start": 35.56,
+          "end": 35.72
+        },
+        {
+          "word": "là",
+          "start": 35.72,
+          "end": 35.9
+        },
+        {
+          "word": "dòng",
+          "start": 35.9,
+          "end": 36.12
+        },
+        {
+          "word": "phải",
+          "start": 36.48,
+          "end": 36.62
+        },
+        {
+          "word": "đọc",
+          "start": 36.62,
+          "end": 36.76
+        },
+        {
+          "word": "kỹ",
+          "start": 36.9,
+          "end": 37.1
+        },
+        {
+          "word": "—",
+          "start": 37.1,
+          "end": 37.26
+        },
+        {
+          "word": "dữ",
+          "start": 37.26,
+          "end": 37.44
+        },
+        {
+          "word": "liệu",
+          "start": 38.04,
+          "end": 38.14
+        },
+        {
+          "word": "của",
+          "start": 38.14,
+          "end": 38.32
+        },
+        {
+          "word": "bạn",
+          "start": 38.32,
+          "end": 38.54
+        },
+        {
+          "word": "đi",
+          "start": 38.54,
+          "end": 38.72
+        },
+        {
+          "word": "qua",
+          "start": 38.72,
+          "end": 38.9
+        },
+        {
+          "word": "hạ",
+          "start": 38.9,
+          "end": 39.1
+        },
+        {
+          "word": "tầng",
+          "start": 39.1,
+          "end": 39.3
+        },
+        {
+          "word": "Anthropic,",
+          "start": 39.3,
+          "end": 39.44
+        },
+        {
+          "word": "không",
+          "start": 39.44,
+          "end": 39.6
+        },
+        {
+          "word": "phải",
+          "start": 39.6,
+          "end": 39.84
+        },
+        {
+          "word": "hạ",
+          "start": 39.84,
+          "end": 40.0
+        },
+        {
+          "word": "tầng",
+          "start": 40.0,
+          "end": 40.2
+        },
+        {
+          "word": "AWS.",
+          "start": 40.2,
+          "end": 40.34
+        }
+      ],
+      "highlights": [
+        "Anthropic",
+        "AWS"
+      ]
+    },
+    {
+      "text": "Không có data residency theo vùng.",
+      "startSec": 40.34,
+      "endSec": 42.2,
+      "words": [
+        {
+          "word": "Không",
+          "start": 40.34,
+          "end": 40.54
+        },
+        {
+          "word": "có",
+          "start": 40.54,
+          "end": 41.14
+        },
+        {
+          "word": "data",
+          "start": 41.44,
+          "end": 41.62
+        },
+        {
+          "word": "residency",
+          "start": 41.62,
+          "end": 41.78
+        },
+        {
+          "word": "theo",
+          "start": 41.78,
+          "end": 42.02
+        },
+        {
+          "word": "vùng.",
+          "start": 42.02,
+          "end": 42.2
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Với đội ở EU phải tuân thủ GDPR, đây không phải chi tiết kỹ thuật nhỏ — đây là deal breaker.",
+      "startSec": 42.2,
+      "endSec": 47.4,
+      "words": [
+        {
+          "word": "Với",
+          "start": 42.2,
+          "end": 42.36
+        },
+        {
+          "word": "đội",
+          "start": 42.36,
+          "end": 42.56
+        },
+        {
+          "word": "ở",
+          "start": 42.56,
+          "end": 42.72
+        },
+        {
+          "word": "EU",
+          "start": 42.96,
+          "end": 43.08
+        },
+        {
+          "word": "phải",
+          "start": 43.08,
+          "end": 43.26
+        },
+        {
+          "word": "tuân",
+          "start": 43.26,
+          "end": 43.44
+        },
+        {
+          "word": "thủ",
+          "start": 43.44,
+          "end": 43.92
+        },
+        {
+          "word": "GDPR,",
+          "start": 43.92,
+          "end": 44.2
+        },
+        {
+          "word": "đây",
+          "start": 44.2,
+          "end": 44.4
+        },
+        {
+          "word": "không",
+          "start": 44.4,
+          "end": 44.52
+        },
+        {
+          "word": "phải",
+          "start": 44.52,
+          "end": 44.8
+        },
+        {
+          "word": "chi",
+          "start": 45.02,
+          "end": 45.1
+        },
+        {
+          "word": "tiết",
+          "start": 45.1,
+          "end": 45.22
+        },
+        {
+          "word": "kỹ",
+          "start": 45.22,
+          "end": 45.44
+        },
+        {
+          "word": "thuật",
+          "start": 45.7,
+          "end": 45.96
+        },
+        {
+          "word": "nhỏ",
+          "start": 45.96,
+          "end": 46.16
+        },
+        {
+          "word": "—",
+          "start": 46.16,
+          "end": 46.36
+        },
+        {
+          "word": "đây",
+          "start": 46.36,
+          "end": 46.58
+        },
+        {
+          "word": "là",
+          "start": 46.58,
+          "end": 46.7
+        },
+        {
+          "word": "deal",
+          "start": 46.7,
+          "end": 46.84
+        },
+        {
+          "word": "breaker.",
+          "start": 47.1,
+          "end": 47.4
+        }
+      ],
+      "highlights": [
+        "GDPR"
+      ]
+    },
+    {
+      "text": "Vậy chốt lại — AWS không thay thế Bedrock.",
+      "startSec": 47.4,
+      "endSec": 49.12,
+      "words": [
+        {
+          "word": "Vậy",
+          "start": 47.4,
+          "end": 47.58
+        },
+        {
+          "word": "chốt",
+          "start": 47.58,
+          "end": 47.78
+        },
+        {
+          "word": "lại",
+          "start": 47.78,
+          "end": 48.0
+        },
+        {
+          "word": "—",
+          "start": 48.0,
+          "end": 48.18
+        },
+        {
+          "word": "AWS",
+          "start": 48.18,
+          "end": 48.34
+        },
+        {
+          "word": "không",
+          "start": 48.34,
+          "end": 48.52
+        },
+        {
+          "word": "thay",
+          "start": 48.52,
+          "end": 48.74
+        },
+        {
+          "word": "thế",
+          "start": 48.74,
+          "end": 48.92
+        },
+        {
+          "word": "Bedrock.",
+          "start": 48.92,
+          "end": 49.12
+        }
+      ],
+      "highlights": [
+        "AWS",
+        "Bedrock"
+      ]
+    },
+    {
+      "text": "Họ đang khâu lại khoảng cách.",
+      "startSec": 49.12,
+      "endSec": 51.3,
+      "words": [
+        {
+          "word": "Họ",
+          "start": 49.12,
+          "end": 49.6
+        },
+        {
+          "word": "đang",
+          "start": 50.24,
+          "end": 50.42
+        },
+        {
+          "word": "khâu",
+          "start": 50.64,
+          "end": 50.8
+        },
+        {
+          "word": "lại",
+          "start": 50.8,
+          "end": 50.98
+        },
+        {
+          "word": "khoảng",
+          "start": 50.98,
+          "end": 51.14
+        },
+        {
+          "word": "cách.",
+          "start": 51.14,
+          "end": 51.3
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Đầu tư sâu vào AWS và ngán Bedrock chậm — đường mới là cho bạn.",
+      "startSec": 51.3,
+      "endSec": 57.34,
+      "words": [
+        {
+          "word": "Đầu",
+          "start": 51.3,
+          "end": 51.54
+        },
+        {
+          "word": "tư",
+          "start": 51.54,
+          "end": 51.64
+        },
+        {
+          "word": "sâu",
+          "start": 51.64,
+          "end": 51.82
+        },
+        {
+          "word": "vào",
+          "start": 51.82,
+          "end": 51.98
+        },
+        {
+          "word": "AWS",
+          "start": 51.98,
+          "end": 52.26
+        },
+        {
+          "word": "và",
+          "start": 52.26,
+          "end": 52.44
+        },
+        {
+          "word": "ngán",
+          "start": 55.24,
+          "end": 55.64
+        },
+        {
+          "word": "Bedrock",
+          "start": 55.64,
+          "end": 55.9
+        },
+        {
+          "word": "chậm",
+          "start": 55.9,
+          "end": 56.04
+        },
+        {
+          "word": "—",
+          "start": 56.04,
+          "end": 56.18
+        },
+        {
+          "word": "đường",
+          "start": 56.18,
+          "end": 56.42
+        },
+        {
+          "word": "mới",
+          "start": 56.42,
+          "end": 56.6
+        },
+        {
+          "word": "là",
+          "start": 56.6,
+          "end": 56.78
+        },
+        {
+          "word": "cho",
+          "start": 56.78,
+          "end": 57.0
+        },
+        {
+          "word": "bạn.",
+          "start": 57.16,
+          "end": 57.34
+        }
+      ],
+      "highlights": [
+        "AWS",
+        "Bedrock"
+      ]
+    },
+    {
+      "text": "Ở EU và cần GDPR — Bedrock vẫn là nơi dữ liệu của bạn nên ở.",
+      "startSec": 57.7,
+      "endSec": 61.12,
+      "words": [
+        {
+          "word": "Ở",
+          "start": 57.7,
+          "end": 57.8
+        },
+        {
+          "word": "EU",
+          "start": 57.8,
+          "end": 58.1
+        },
+        {
+          "word": "và",
+          "start": 58.5,
+          "end": 58.64
+        },
+        {
+          "word": "cần",
+          "start": 58.64,
+          "end": 58.72
+        },
+        {
+          "word": "GDPR",
+          "start": 58.72,
+          "end": 58.92
+        },
+        {
+          "word": "—",
+          "start": 58.92,
+          "end": 59.14
+        },
+        {
+          "word": "Bedrock",
+          "start": 59.14,
+          "end": 59.24
+        },
+        {
+          "word": "vẫn",
+          "start": 59.24,
+          "end": 59.64
+        },
+        {
+          "word": "là",
+          "start": 59.64,
+          "end": 59.88
+        },
+        {
+          "word": "nơi",
+          "start": 59.88,
+          "end": 60.06
+        },
+        {
+          "word": "dữ",
+          "start": 60.06,
+          "end": 60.26
+        },
+        {
+          "word": "liệu",
+          "start": 60.26,
+          "end": 60.42
+        },
+        {
+          "word": "của",
+          "start": 60.42,
+          "end": 60.58
+        },
+        {
+          "word": "bạn",
+          "start": 60.58,
+          "end": 60.72
+        },
+        {
+          "word": "nên",
+          "start": 60.72,
+          "end": 60.94
+        },
+        {
+          "word": "ở.",
+          "start": 60.94,
+          "end": 61.12
+        }
+      ],
+      "highlights": [
+        "GDPR",
+        "Bedrock"
+      ]
+    },
+    {
+      "text": "Trang chính thức vẫn để Coming Soon.",
+      "startSec": 61.12,
+      "endSec": 63.14,
+      "words": [
+        {
+          "word": "Trang",
+          "start": 61.12,
+          "end": 61.32
+        },
+        {
+          "word": "chính",
+          "start": 62.0,
+          "end": 62.14
+        },
+        {
+          "word": "thức",
+          "start": 62.14,
+          "end": 62.4
+        },
+        {
+          "word": "vẫn",
+          "start": 62.4,
+          "end": 62.54
+        },
+        {
+          "word": "để",
+          "start": 62.54,
+          "end": 62.7
+        },
+        {
+          "word": "Coming",
+          "start": 62.7,
+          "end": 62.92
+        },
+        {
+          "word": "Soon.",
+          "start": 62.92,
+          "end": 63.14
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Follow mình để biết ngày bảng giá ra.",
+      "startSec": 63.14,
+      "endSec": 64.98,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 63.14,
+          "end": 63.36
+        },
+        {
+          "word": "mình",
+          "start": 63.6,
+          "end": 63.76
+        },
+        {
+          "word": "để",
+          "start": 63.76,
+          "end": 64.02
+        },
+        {
+          "word": "biết",
+          "start": 64.02,
+          "end": 64.26
+        },
+        {
+          "word": "ngày",
+          "start": 64.26,
+          "end": 64.42
+        },
+        {
+          "word": "bảng",
+          "start": 64.42,
+          "end": 64.6
+        },
+        {
+          "word": "giá",
+          "start": 64.6,
+          "end": 64.78
+        },
+        {
+          "word": "ra.",
+          "start": 64.78,
+          "end": 64.98
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Tham gia AI Freedom Builders để không bỏ lỡ tin AI quan trọng.",
+      "startSec": 64.98,
+      "endSec": 68.66,
+      "words": [
+        {
+          "word": "Tham",
+          "start": 64.98,
+          "end": 65.22
+        },
+        {
+          "word": "gia",
+          "start": 65.48,
+          "end": 65.6
+        },
+        {
+          "word": "AI",
+          "start": 65.6,
+          "end": 65.74
+        },
+        {
+          "word": "Freedom",
+          "start": 65.74,
+          "end": 66.04
+        },
+        {
+          "word": "Builders",
+          "start": 66.38,
+          "end": 66.96
+        },
+        {
+          "word": "để",
+          "start": 66.96,
+          "end": 67.14
+        },
+        {
+          "word": "không",
+          "start": 67.14,
+          "end": 67.32
+        },
+        {
+          "word": "bỏ",
+          "start": 67.32,
+          "end": 67.48
+        },
+        {
+          "word": "lỡ",
+          "start": 67.48,
+          "end": 67.68
+        },
+        {
+          "word": "tin",
+          "start": 67.68,
+          "end": 67.92
+        },
+        {
+          "word": "AI",
+          "start": 67.92,
+          "end": 68.16
+        },
+        {
+          "word": "quan",
+          "start": 68.16,
+          "end": 68.38
+        },
+        {
+          "word": "trọng.",
+          "start": 68.38,
+          "end": 68.66
+        }
+      ],
+      "highlights": []
+    }
+  ]
+}

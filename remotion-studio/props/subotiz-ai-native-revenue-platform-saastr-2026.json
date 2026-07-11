@@ -1,0 +1,1740 @@
+{
+  "audioPath": "media/subotiz-ai-native-revenue-platform-saastr-2026.mp3",
+  "durationSeconds": 78.288,
+  "breakingLabel": "BREAKING NEWS",
+  "dateLabel": "18.06.2026",
+  "brandName": "THE AI FIRST",
+  "brandTagline": "AI & Tech Watch",
+  "tickerItems": [
+    "Subotiz ra mắt AI-native Payment Platform tại SaaStr AI Annual 2026",
+    "Hơn 10,000 SaaS founder tham dự SaaStr 2026 tại San Mateo, California",
+    "Subotiz hợp nhất Billing, Tax, Fraud và Payout vào một Platform",
+    "CRO Adam Mawdesley: Payment và Billing không thể hoạt động trong silo",
+    "AI-native business cần hạ tầng Revenue thống nhất để scale global"
+  ],
+  "scenes": [
+    {
+      "type": "hero",
+      "startSec": 0.0,
+      "durationSec": 5.88,
+      "headline": "SUBOTIZ TẠI SAASTR 2026",
+      "subheadline": "AI-native Revenue Platform chiếm spotlight",
+      "dateChip": "15.05.2026 • FINTECH AI",
+      "emphasisWord": "SAASTR"
+    },
+    {
+      "type": "stat",
+      "startSec": 5.88,
+      "durationSec": 0.68,
+      "value": "10,000+",
+      "label": "SaaS founders & AI leaders tại SaaStr AI Annual 2026",
+      "subLabel": "San Mateo, California — 15.05.2026",
+      "color": "yellow"
+    },
+    {
+      "type": "question",
+      "startSec": 6.56,
+      "durationSec": 2.78,
+      "question": "AI company của bạn\nđang chạy trên hạ tầng\nbị vá víu?",
+      "kicker": "LAYER 1"
+    },
+    {
+      "type": "attackChain",
+      "startSec": 9.34,
+      "durationSec": 12.12,
+      "title": "Hạ tầng Payment rời rạc — Vấn đề cốt lõi",
+      "nodes": [
+        {
+          "icon": "database",
+          "label": "Billing",
+          "sub": "Subscription",
+          "highlight": true
+        },
+        {
+          "icon": "key",
+          "label": "Tax",
+          "sub": "Compliance"
+        },
+        {
+          "icon": "warning",
+          "label": "Fraud",
+          "sub": "Prevention",
+          "highlight": true
+        },
+        {
+          "icon": "cloud",
+          "label": "Payout",
+          "sub": "Global scale"
+        },
+        {
+          "icon": "oauth",
+          "label": "4 Silos",
+          "sub": "1 Business"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "startSec": 21.46,
+      "durationSec": 3.68,
+      "question": "Chi phí thực sự\nkhông phải tiền —\nmà là tốc độ?",
+      "kicker": "LAYER 2"
+    },
+    {
+      "type": "leakList",
+      "startSec": 25.14,
+      "durationSec": 14.3,
+      "title": "Mỗi lần scale = thêm một API",
+      "subtitle": "Hệ thống rời rạc gây ra:",
+      "items": [
+        "Thêm API mỗi lần mở thị trường mới",
+        "Rebuild Billing khi đổi Pricing Model",
+        "Chậm hơn đối thủ khi ship tính năng",
+        "Không thể tối ưu Revenue theo real-time",
+        "Rủi ro Compliance khi scale global"
+      ]
+    },
+    {
+      "type": "quote",
+      "startSec": 39.44,
+      "durationSec": 18.4,
+      "text": "Payments, billing, compliance, và payouts không thể hoạt động trong các silo riêng biệt nữa.",
+      "author": "Adam Mawdesley",
+      "role": "CRO, Subotiz",
+      "accent": "yellow"
+    },
+    {
+      "type": "marketListing",
+      "startSec": 57.84,
+      "durationSec": 9.34,
+      "source": "SAASTR AI ANNUAL 2026",
+      "actor": "Subotiz",
+      "price": "1 Platform",
+      "disclaimer": "Unified Revenue + Payment cho AI-native businesses toàn cầu"
+    },
+    {
+      "type": "steps",
+      "startSec": 67.18,
+      "durationSec": 5.42,
+      "title": "AI-native business? Audit ngay hôm nay",
+      "steps": [
+        {
+          "label": "Đếm số tool payment đang dùng",
+          "detail": "Billing, Tax, Fraud, Payout — có bao nhiêu?"
+        },
+        {
+          "label": "Kiểm tra pricing model flexibility",
+          "detail": "Usage-based hay Subscription — có thể chuyển không?"
+        },
+        {
+          "label": "Đánh giá chi phí scale sang thị trường mới",
+          "detail": "Mỗi quốc gia mới cần thêm bao nhiêu API?"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "startSec": 72.6,
+      "durationSec": 5.69,
+      "prompt": "Bạn đang dùng bao nhiêu tool payment rời rạc?\nComment bên dưới — mình phân tích cùng.",
+      "brand": "THE AI FIRST",
+      "tagline": "Đăng ký để xem thêm tin AI & Tech tiếp theo"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Hơn 10,000 founder SaaS tập trung tại SaaStr 2026 — và một cái tên bạn chưa nghe bao giờ vừa chiếm spotlight.",
+      "startSec": 0.0,
+      "endSec": 5.88,
+      "words": [
+        {
+          "word": "Hơn",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "10,000",
+          "start": 0.24,
+          "end": 0.4
+        },
+        {
+          "word": "founder",
+          "start": 0.4,
+          "end": 0.54
+        },
+        {
+          "word": "SaaS",
+          "start": 0.54,
+          "end": 0.74
+        },
+        {
+          "word": "tập",
+          "start": 0.74,
+          "end": 1.02
+        },
+        {
+          "word": "trung",
+          "start": 1.28,
+          "end": 1.38
+        },
+        {
+          "word": "tại",
+          "start": 1.54,
+          "end": 1.76
+        },
+        {
+          "word": "SaaStr",
+          "start": 1.76,
+          "end": 1.92
+        },
+        {
+          "word": "2026",
+          "start": 1.92,
+          "end": 2.06
+        },
+        {
+          "word": "—",
+          "start": 2.06,
+          "end": 2.26
+        },
+        {
+          "word": "và",
+          "start": 2.26,
+          "end": 2.5
+        },
+        {
+          "word": "một",
+          "start": 2.5,
+          "end": 2.7
+        },
+        {
+          "word": "cái",
+          "start": 2.7,
+          "end": 2.86
+        },
+        {
+          "word": "tên",
+          "start": 2.86,
+          "end": 3.04
+        },
+        {
+          "word": "bạn",
+          "start": 3.04,
+          "end": 4.16
+        },
+        {
+          "word": "chưa",
+          "start": 4.16,
+          "end": 4.66
+        },
+        {
+          "word": "nghe",
+          "start": 4.84,
+          "end": 4.98
+        },
+        {
+          "word": "bao",
+          "start": 4.98,
+          "end": 5.14
+        },
+        {
+          "word": "giờ",
+          "start": 5.14,
+          "end": 5.3
+        },
+        {
+          "word": "vừa",
+          "start": 5.3,
+          "end": 5.56
+        },
+        {
+          "word": "chiếm",
+          "start": 5.56,
+          "end": 5.7
+        },
+        {
+          "word": "spotlight.",
+          "start": 5.7,
+          "end": 5.88
+        }
+      ],
+      "highlights": [
+        "10000",
+        "SaaS",
+        "SaaStr",
+        "2026"
+      ]
+    },
+    {
+      "text": "Nhưng tại sao?",
+      "startSec": 5.88,
+      "endSec": 6.56,
+      "words": [
+        {
+          "word": "Nhưng",
+          "start": 5.88,
+          "end": 6.06
+        },
+        {
+          "word": "tại",
+          "start": 6.06,
+          "end": 6.34
+        },
+        {
+          "word": "sao?",
+          "start": 6.34,
+          "end": 6.56
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Subotiz không đến để pitch một tính năng.",
+      "startSec": 6.56,
+      "endSec": 9.34,
+      "words": [
+        {
+          "word": "Subotiz",
+          "start": 6.56,
+          "end": 6.84
+        },
+        {
+          "word": "không",
+          "start": 6.84,
+          "end": 7.08
+        },
+        {
+          "word": "đến",
+          "start": 7.46,
+          "end": 7.68
+        },
+        {
+          "word": "để",
+          "start": 7.68,
+          "end": 7.96
+        },
+        {
+          "word": "pitch",
+          "start": 8.4,
+          "end": 8.62
+        },
+        {
+          "word": "một",
+          "start": 8.62,
+          "end": 8.94
+        },
+        {
+          "word": "tính",
+          "start": 8.94,
+          "end": 9.2
+        },
+        {
+          "word": "năng.",
+          "start": 9.2,
+          "end": 9.34
+        }
+      ],
+      "highlights": [
+        "Subotiz"
+      ]
+    },
+    {
+      "text": "Họ đến để nói thẳng: mọi AI company đang chạy trên hạ tầng payment bị vá víu — Billing một chỗ, Tax một chỗ, Fraud một chỗ, Payout một chỗ.",
+      "startSec": 9.34,
+      "endSec": 17.16,
+      "words": [
+        {
+          "word": "Họ",
+          "start": 9.34,
+          "end": 9.58
+        },
+        {
+          "word": "đến",
+          "start": 9.58,
+          "end": 9.76
+        },
+        {
+          "word": "để",
+          "start": 9.76,
+          "end": 9.92
+        },
+        {
+          "word": "nói",
+          "start": 9.92,
+          "end": 10.06
+        },
+        {
+          "word": "thẳng:",
+          "start": 10.22,
+          "end": 10.5
+        },
+        {
+          "word": "mọi",
+          "start": 10.72,
+          "end": 10.8
+        },
+        {
+          "word": "AI",
+          "start": 10.8,
+          "end": 10.94
+        },
+        {
+          "word": "company",
+          "start": 10.94,
+          "end": 11.14
+        },
+        {
+          "word": "đang",
+          "start": 11.14,
+          "end": 11.28
+        },
+        {
+          "word": "chạy",
+          "start": 11.28,
+          "end": 11.62
+        },
+        {
+          "word": "trên",
+          "start": 11.86,
+          "end": 11.94
+        },
+        {
+          "word": "hạ",
+          "start": 11.94,
+          "end": 12.22
+        },
+        {
+          "word": "tầng",
+          "start": 12.38,
+          "end": 12.76
+        },
+        {
+          "word": "payment",
+          "start": 12.76,
+          "end": 13.14
+        },
+        {
+          "word": "bị",
+          "start": 13.38,
+          "end": 13.52
+        },
+        {
+          "word": "vá",
+          "start": 13.52,
+          "end": 13.66
+        },
+        {
+          "word": "víu",
+          "start": 13.66,
+          "end": 13.9
+        },
+        {
+          "word": "—",
+          "start": 13.9,
+          "end": 14.08
+        },
+        {
+          "word": "Billing",
+          "start": 14.08,
+          "end": 14.26
+        },
+        {
+          "word": "một",
+          "start": 14.26,
+          "end": 14.58
+        },
+        {
+          "word": "chỗ,",
+          "start": 14.58,
+          "end": 14.78
+        },
+        {
+          "word": "Tax",
+          "start": 14.78,
+          "end": 14.98
+        },
+        {
+          "word": "một",
+          "start": 14.98,
+          "end": 15.14
+        },
+        {
+          "word": "chỗ,",
+          "start": 15.14,
+          "end": 15.26
+        },
+        {
+          "word": "Fraud",
+          "start": 15.26,
+          "end": 15.42
+        },
+        {
+          "word": "một",
+          "start": 15.92,
+          "end": 16.02
+        },
+        {
+          "word": "chỗ,",
+          "start": 16.02,
+          "end": 16.18
+        },
+        {
+          "word": "Payout",
+          "start": 16.18,
+          "end": 16.46
+        },
+        {
+          "word": "một",
+          "start": 16.74,
+          "end": 16.9
+        },
+        {
+          "word": "chỗ.",
+          "start": 16.9,
+          "end": 17.16
+        }
+      ],
+      "highlights": [
+        "AI",
+        "payment",
+        "Billing",
+        "Tax",
+        "Fraud",
+        "Payout"
+      ]
+    },
+    {
+      "text": "Bốn hệ thống rời rạc cho một business.",
+      "startSec": 17.16,
+      "endSec": 19.44,
+      "words": [
+        {
+          "word": "Bốn",
+          "start": 17.16,
+          "end": 17.42
+        },
+        {
+          "word": "hệ",
+          "start": 17.72,
+          "end": 17.8
+        },
+        {
+          "word": "thống",
+          "start": 17.8,
+          "end": 17.96
+        },
+        {
+          "word": "rời",
+          "start": 17.96,
+          "end": 18.12
+        },
+        {
+          "word": "rạc",
+          "start": 18.12,
+          "end": 18.38
+        },
+        {
+          "word": "cho",
+          "start": 18.9,
+          "end": 19.0
+        },
+        {
+          "word": "một",
+          "start": 19.0,
+          "end": 19.22
+        },
+        {
+          "word": "business.",
+          "start": 19.22,
+          "end": 19.44
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Và câu hỏi tiếp theo mới đáng sợ hơn.",
+      "startSec": 19.44,
+      "endSec": 21.46,
+      "words": [
+        {
+          "word": "Và",
+          "start": 19.44,
+          "end": 19.72
+        },
+        {
+          "word": "câu",
+          "start": 19.72,
+          "end": 19.84
+        },
+        {
+          "word": "hỏi",
+          "start": 19.84,
+          "end": 20.06
+        },
+        {
+          "word": "tiếp",
+          "start": 20.06,
+          "end": 20.2
+        },
+        {
+          "word": "theo",
+          "start": 20.2,
+          "end": 20.4
+        },
+        {
+          "word": "mới",
+          "start": 20.4,
+          "end": 20.68
+        },
+        {
+          "word": "đáng",
+          "start": 20.68,
+          "end": 20.92
+        },
+        {
+          "word": "sợ",
+          "start": 20.92,
+          "end": 21.08
+        },
+        {
+          "word": "hơn.",
+          "start": 21.24,
+          "end": 21.46
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Vậy điều đó tốn bao nhiêu?",
+      "startSec": 21.46,
+      "endSec": 23.06,
+      "words": [
+        {
+          "word": "Vậy",
+          "start": 21.46,
+          "end": 21.68
+        },
+        {
+          "word": "điều",
+          "start": 21.68,
+          "end": 21.92
+        },
+        {
+          "word": "đó",
+          "start": 21.92,
+          "end": 22.1
+        },
+        {
+          "word": "tốn",
+          "start": 22.1,
+          "end": 22.38
+        },
+        {
+          "word": "bao",
+          "start": 22.84,
+          "end": 22.94
+        },
+        {
+          "word": "nhiêu?",
+          "start": 22.94,
+          "end": 23.06
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Không phải tiền — mà là tốc độ.",
+      "startSec": 23.06,
+      "endSec": 25.14,
+      "words": [
+        {
+          "word": "Không",
+          "start": 23.06,
+          "end": 23.3
+        },
+        {
+          "word": "phải",
+          "start": 23.42,
+          "end": 23.52
+        },
+        {
+          "word": "tiền",
+          "start": 23.52,
+          "end": 23.64
+        },
+        {
+          "word": "—",
+          "start": 24.16,
+          "end": 24.28
+        },
+        {
+          "word": "mà",
+          "start": 24.28,
+          "end": 24.44
+        },
+        {
+          "word": "là",
+          "start": 24.44,
+          "end": 24.7
+        },
+        {
+          "word": "tốc",
+          "start": 24.92,
+          "end": 25.0
+        },
+        {
+          "word": "độ.",
+          "start": 25.0,
+          "end": 25.14
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Mỗi lần mở rộng sang thị trường mới, bạn phải nối thêm một API.",
+      "startSec": 25.14,
+      "endSec": 28.52,
+      "words": [
+        {
+          "word": "Mỗi",
+          "start": 25.14,
+          "end": 25.34
+        },
+        {
+          "word": "lần",
+          "start": 25.34,
+          "end": 25.48
+        },
+        {
+          "word": "mở",
+          "start": 25.84,
+          "end": 25.98
+        },
+        {
+          "word": "rộng",
+          "start": 25.98,
+          "end": 26.08
+        },
+        {
+          "word": "sang",
+          "start": 26.08,
+          "end": 26.28
+        },
+        {
+          "word": "thị",
+          "start": 26.52,
+          "end": 26.7
+        },
+        {
+          "word": "trường",
+          "start": 26.7,
+          "end": 26.82
+        },
+        {
+          "word": "mới,",
+          "start": 26.82,
+          "end": 27.06
+        },
+        {
+          "word": "bạn",
+          "start": 27.06,
+          "end": 27.24
+        },
+        {
+          "word": "phải",
+          "start": 27.62,
+          "end": 27.74
+        },
+        {
+          "word": "nối",
+          "start": 27.74,
+          "end": 27.92
+        },
+        {
+          "word": "thêm",
+          "start": 27.92,
+          "end": 28.1
+        },
+        {
+          "word": "một",
+          "start": 28.1,
+          "end": 28.28
+        },
+        {
+          "word": "API.",
+          "start": 28.28,
+          "end": 28.52
+        }
+      ],
+      "highlights": [
+        "API"
+      ]
+    },
+    {
+      "text": "Mỗi lần đổi pricing model — từ subscription sang usage-based — bạn phải rebuild lại hệ thống billing.",
+      "startSec": 28.52,
+      "endSec": 34.82,
+      "words": [
+        {
+          "word": "Mỗi",
+          "start": 28.52,
+          "end": 28.88
+        },
+        {
+          "word": "lần",
+          "start": 28.88,
+          "end": 29.5
+        },
+        {
+          "word": "đổi",
+          "start": 29.7,
+          "end": 29.92
+        },
+        {
+          "word": "pricing",
+          "start": 29.92,
+          "end": 30.24
+        },
+        {
+          "word": "model",
+          "start": 30.24,
+          "end": 30.56
+        },
+        {
+          "word": "—",
+          "start": 30.56,
+          "end": 30.88
+        },
+        {
+          "word": "từ",
+          "start": 30.88,
+          "end": 31.46
+        },
+        {
+          "word": "subscription",
+          "start": 31.86,
+          "end": 32.0
+        },
+        {
+          "word": "sang",
+          "start": 32.0,
+          "end": 32.36
+        },
+        {
+          "word": "usage-based",
+          "start": 32.36,
+          "end": 32.76
+        },
+        {
+          "word": "—",
+          "start": 32.76,
+          "end": 32.98
+        },
+        {
+          "word": "bạn",
+          "start": 32.98,
+          "end": 33.32
+        },
+        {
+          "word": "phải",
+          "start": 33.54,
+          "end": 33.66
+        },
+        {
+          "word": "rebuild",
+          "start": 33.66,
+          "end": 33.9
+        },
+        {
+          "word": "lại",
+          "start": 33.9,
+          "end": 34.1
+        },
+        {
+          "word": "hệ",
+          "start": 34.1,
+          "end": 34.26
+        },
+        {
+          "word": "thống",
+          "start": 34.26,
+          "end": 34.62
+        },
+        {
+          "word": "billing.",
+          "start": 34.62,
+          "end": 34.82
+        }
+      ],
+      "highlights": [
+        "subscription",
+        "billing"
+      ]
+    },
+    {
+      "text": "Và trong thời gian đó, đối thủ đã ship.",
+      "startSec": 34.82,
+      "endSec": 37.14,
+      "words": [
+        {
+          "word": "Và",
+          "start": 34.82,
+          "end": 35.02
+        },
+        {
+          "word": "trong",
+          "start": 35.02,
+          "end": 35.16
+        },
+        {
+          "word": "thời",
+          "start": 35.16,
+          "end": 35.38
+        },
+        {
+          "word": "gian",
+          "start": 35.78,
+          "end": 35.9
+        },
+        {
+          "word": "đó,",
+          "start": 35.9,
+          "end": 36.06
+        },
+        {
+          "word": "đối",
+          "start": 36.24,
+          "end": 36.46
+        },
+        {
+          "word": "thủ",
+          "start": 36.72,
+          "end": 36.86
+        },
+        {
+          "word": "đã",
+          "start": 36.86,
+          "end": 36.98
+        },
+        {
+          "word": "ship.",
+          "start": 36.98,
+          "end": 37.14
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Nhưng đó vẫn chưa phải vấn đề cốt lõi.",
+      "startSec": 37.14,
+      "endSec": 39.44,
+      "words": [
+        {
+          "word": "Nhưng",
+          "start": 37.14,
+          "end": 37.32
+        },
+        {
+          "word": "đó",
+          "start": 37.32,
+          "end": 37.54
+        },
+        {
+          "word": "vẫn",
+          "start": 37.54,
+          "end": 37.72
+        },
+        {
+          "word": "chưa",
+          "start": 37.72,
+          "end": 37.88
+        },
+        {
+          "word": "phải",
+          "start": 37.88,
+          "end": 38.14
+        },
+        {
+          "word": "vấn",
+          "start": 38.14,
+          "end": 38.38
+        },
+        {
+          "word": "đề",
+          "start": 39.0,
+          "end": 39.12
+        },
+        {
+          "word": "cốt",
+          "start": 39.12,
+          "end": 39.32
+        },
+        {
+          "word": "lõi.",
+          "start": 39.32,
+          "end": 39.44
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "CRO Adam Mawdesley nói thẳng tại live session: \"Payments, billing, compliance, và payouts không thể hoạt động trong các silo riêng biệt nữa.\" Subotiz gộp tất cả vào một Platform duy nhất — xử lý Subscription Billing, Global Payment Routing, Merchant of Record, AI Fraud Prevention, và Revenue Analytics trong một hệ thống thích nghi theo pricing model của bạn.",
+      "startSec": 39.44,
+      "endSec": 57.84,
+      "words": [
+        {
+          "word": "CRO",
+          "start": 39.44,
+          "end": 39.7
+        },
+        {
+          "word": "Adam",
+          "start": 39.7,
+          "end": 39.88
+        },
+        {
+          "word": "Mawdesley",
+          "start": 39.88,
+          "end": 40.12
+        },
+        {
+          "word": "nói",
+          "start": 40.12,
+          "end": 40.38
+        },
+        {
+          "word": "thẳng",
+          "start": 40.38,
+          "end": 40.52
+        },
+        {
+          "word": "tại",
+          "start": 40.52,
+          "end": 40.76
+        },
+        {
+          "word": "live",
+          "start": 40.76,
+          "end": 41.08
+        },
+        {
+          "word": "session:",
+          "start": 41.54,
+          "end": 41.66
+        },
+        {
+          "word": "\"Payments,",
+          "start": 41.66,
+          "end": 42.0
+        },
+        {
+          "word": "billing,",
+          "start": 42.0,
+          "end": 42.2
+        },
+        {
+          "word": "compliance,",
+          "start": 42.2,
+          "end": 42.38
+        },
+        {
+          "word": "và",
+          "start": 42.7,
+          "end": 42.88
+        },
+        {
+          "word": "payouts",
+          "start": 42.88,
+          "end": 43.0
+        },
+        {
+          "word": "không",
+          "start": 43.0,
+          "end": 43.18
+        },
+        {
+          "word": "thể",
+          "start": 43.54,
+          "end": 43.72
+        },
+        {
+          "word": "hoạt",
+          "start": 43.72,
+          "end": 43.92
+        },
+        {
+          "word": "động",
+          "start": 43.92,
+          "end": 44.14
+        },
+        {
+          "word": "trong",
+          "start": 44.14,
+          "end": 44.32
+        },
+        {
+          "word": "các",
+          "start": 44.5,
+          "end": 44.72
+        },
+        {
+          "word": "silo",
+          "start": 44.72,
+          "end": 44.86
+        },
+        {
+          "word": "riêng",
+          "start": 44.86,
+          "end": 45.14
+        },
+        {
+          "word": "biệt",
+          "start": 45.14,
+          "end": 45.32
+        },
+        {
+          "word": "nữa.\"",
+          "start": 45.32,
+          "end": 45.5
+        },
+        {
+          "word": "Subotiz",
+          "start": 45.5,
+          "end": 45.68
+        },
+        {
+          "word": "gộp",
+          "start": 45.68,
+          "end": 45.9
+        },
+        {
+          "word": "tất",
+          "start": 45.9,
+          "end": 46.1
+        },
+        {
+          "word": "cả",
+          "start": 46.1,
+          "end": 46.3
+        },
+        {
+          "word": "vào",
+          "start": 46.68,
+          "end": 46.82
+        },
+        {
+          "word": "một",
+          "start": 47.22,
+          "end": 47.56
+        },
+        {
+          "word": "Platform",
+          "start": 47.56,
+          "end": 47.68
+        },
+        {
+          "word": "duy",
+          "start": 47.68,
+          "end": 47.86
+        },
+        {
+          "word": "nhất",
+          "start": 47.86,
+          "end": 48.06
+        },
+        {
+          "word": "—",
+          "start": 48.06,
+          "end": 48.26
+        },
+        {
+          "word": "xử",
+          "start": 48.26,
+          "end": 48.68
+        },
+        {
+          "word": "lý",
+          "start": 48.68,
+          "end": 48.96
+        },
+        {
+          "word": "Subscription",
+          "start": 48.96,
+          "end": 49.08
+        },
+        {
+          "word": "Billing,",
+          "start": 49.08,
+          "end": 49.28
+        },
+        {
+          "word": "Global",
+          "start": 49.28,
+          "end": 49.38
+        },
+        {
+          "word": "Payment",
+          "start": 49.38,
+          "end": 50.0
+        },
+        {
+          "word": "Routing,",
+          "start": 50.3,
+          "end": 50.5
+        },
+        {
+          "word": "Merchant",
+          "start": 50.5,
+          "end": 51.12
+        },
+        {
+          "word": "of",
+          "start": 51.12,
+          "end": 51.54
+        },
+        {
+          "word": "Record,",
+          "start": 51.54,
+          "end": 52.04
+        },
+        {
+          "word": "AI",
+          "start": 52.04,
+          "end": 52.44
+        },
+        {
+          "word": "Fraud",
+          "start": 52.44,
+          "end": 52.52
+        },
+        {
+          "word": "Prevention,",
+          "start": 52.52,
+          "end": 52.6
+        },
+        {
+          "word": "và",
+          "start": 52.6,
+          "end": 52.74
+        },
+        {
+          "word": "Revenue",
+          "start": 52.74,
+          "end": 53.0
+        },
+        {
+          "word": "Analytics",
+          "start": 53.4,
+          "end": 53.62
+        },
+        {
+          "word": "trong",
+          "start": 54.02,
+          "end": 54.42
+        },
+        {
+          "word": "một",
+          "start": 55.0,
+          "end": 55.14
+        },
+        {
+          "word": "hệ",
+          "start": 55.14,
+          "end": 55.44
+        },
+        {
+          "word": "thống",
+          "start": 55.44,
+          "end": 55.98
+        },
+        {
+          "word": "thích",
+          "start": 55.98,
+          "end": 56.4
+        },
+        {
+          "word": "nghi",
+          "start": 56.4,
+          "end": 56.58
+        },
+        {
+          "word": "theo",
+          "start": 56.58,
+          "end": 56.66
+        },
+        {
+          "word": "pricing",
+          "start": 56.66,
+          "end": 56.86
+        },
+        {
+          "word": "model",
+          "start": 56.86,
+          "end": 57.1
+        },
+        {
+          "word": "của",
+          "start": 57.1,
+          "end": 57.28
+        },
+        {
+          "word": "bạn.",
+          "start": 57.46,
+          "end": 57.84
+        }
+      ],
+      "highlights": [
+        "billing",
+        "compliance",
+        "Subotiz",
+        "Platform",
+        "Subscription",
+        "Billing",
+        "Payment",
+        "AI",
+        "Fraud",
+        "Revenue"
+      ]
+    },
+    {
+      "text": "Đây không phải tin về Subotiz.",
+      "startSec": 57.84,
+      "endSec": 59.6,
+      "words": [
+        {
+          "word": "Đây",
+          "start": 57.84,
+          "end": 58.18
+        },
+        {
+          "word": "không",
+          "start": 58.18,
+          "end": 58.44
+        },
+        {
+          "word": "phải",
+          "start": 58.44,
+          "end": 58.62
+        },
+        {
+          "word": "tin",
+          "start": 59.16,
+          "end": 59.3
+        },
+        {
+          "word": "về",
+          "start": 59.3,
+          "end": 59.42
+        },
+        {
+          "word": "Subotiz.",
+          "start": 59.42,
+          "end": 59.6
+        }
+      ],
+      "highlights": [
+        "Subotiz"
+      ]
+    },
+    {
+      "text": "Đây là tín hiệu cho toàn ngành: hạ tầng payment của AI-native business phải thống nhất — hoặc bạn sẽ thua ngay trên cơ sở hạ tầng của chính mình.",
+      "startSec": 59.6,
+      "endSec": 67.18,
+      "words": [
+        {
+          "word": "Đây",
+          "start": 59.6,
+          "end": 59.8
+        },
+        {
+          "word": "là",
+          "start": 59.8,
+          "end": 60.04
+        },
+        {
+          "word": "tín",
+          "start": 60.04,
+          "end": 60.52
+        },
+        {
+          "word": "hiệu",
+          "start": 60.82,
+          "end": 60.9
+        },
+        {
+          "word": "cho",
+          "start": 61.06,
+          "end": 61.28
+        },
+        {
+          "word": "toàn",
+          "start": 61.28,
+          "end": 61.44
+        },
+        {
+          "word": "ngành:",
+          "start": 61.44,
+          "end": 61.66
+        },
+        {
+          "word": "hạ",
+          "start": 61.66,
+          "end": 61.96
+        },
+        {
+          "word": "tầng",
+          "start": 61.96,
+          "end": 62.16
+        },
+        {
+          "word": "payment",
+          "start": 62.46,
+          "end": 62.6
+        },
+        {
+          "word": "của",
+          "start": 62.6,
+          "end": 62.7
+        },
+        {
+          "word": "AI-native",
+          "start": 62.7,
+          "end": 63.0
+        },
+        {
+          "word": "business",
+          "start": 63.0,
+          "end": 63.24
+        },
+        {
+          "word": "phải",
+          "start": 63.24,
+          "end": 63.48
+        },
+        {
+          "word": "thống",
+          "start": 63.7,
+          "end": 63.86
+        },
+        {
+          "word": "nhất",
+          "start": 63.86,
+          "end": 64.1
+        },
+        {
+          "word": "—",
+          "start": 64.1,
+          "end": 64.24
+        },
+        {
+          "word": "hoặc",
+          "start": 64.24,
+          "end": 64.56
+        },
+        {
+          "word": "bạn",
+          "start": 64.56,
+          "end": 64.8
+        },
+        {
+          "word": "sẽ",
+          "start": 64.8,
+          "end": 64.98
+        },
+        {
+          "word": "thua",
+          "start": 65.18,
+          "end": 65.34
+        },
+        {
+          "word": "ngay",
+          "start": 65.34,
+          "end": 65.48
+        },
+        {
+          "word": "trên",
+          "start": 65.48,
+          "end": 65.66
+        },
+        {
+          "word": "cơ",
+          "start": 65.66,
+          "end": 65.92
+        },
+        {
+          "word": "sở",
+          "start": 65.92,
+          "end": 66.12
+        },
+        {
+          "word": "hạ",
+          "start": 66.24,
+          "end": 66.44
+        },
+        {
+          "word": "tầng",
+          "start": 66.44,
+          "end": 66.6
+        },
+        {
+          "word": "của",
+          "start": 66.6,
+          "end": 66.74
+        },
+        {
+          "word": "chính",
+          "start": 66.74,
+          "end": 66.98
+        },
+        {
+          "word": "mình.",
+          "start": 66.98,
+          "end": 67.18
+        }
+      ],
+      "highlights": [
+        "payment"
+      ]
+    },
+    {
+      "text": "Nếu bạn đang xây SaaS hoặc AI product, audit ngay xem mình đang dùng bao nhiêu tool payment rời rạc.",
+      "startSec": 67.18,
+      "endSec": 72.6,
+      "words": [
+        {
+          "word": "Nếu",
+          "start": 67.18,
+          "end": 67.36
+        },
+        {
+          "word": "bạn",
+          "start": 67.36,
+          "end": 67.56
+        },
+        {
+          "word": "đang",
+          "start": 68.14,
+          "end": 68.24
+        },
+        {
+          "word": "xây",
+          "start": 68.24,
+          "end": 68.42
+        },
+        {
+          "word": "SaaS",
+          "start": 68.42,
+          "end": 68.58
+        },
+        {
+          "word": "hoặc",
+          "start": 68.94,
+          "end": 69.26
+        },
+        {
+          "word": "AI",
+          "start": 69.26,
+          "end": 69.6
+        },
+        {
+          "word": "product,",
+          "start": 69.6,
+          "end": 69.82
+        },
+        {
+          "word": "audit",
+          "start": 69.82,
+          "end": 70.22
+        },
+        {
+          "word": "ngay",
+          "start": 70.58,
+          "end": 70.66
+        },
+        {
+          "word": "xem",
+          "start": 70.66,
+          "end": 70.88
+        },
+        {
+          "word": "mình",
+          "start": 70.88,
+          "end": 70.98
+        },
+        {
+          "word": "đang",
+          "start": 70.98,
+          "end": 71.12
+        },
+        {
+          "word": "dùng",
+          "start": 71.12,
+          "end": 71.28
+        },
+        {
+          "word": "bao",
+          "start": 71.28,
+          "end": 71.52
+        },
+        {
+          "word": "nhiêu",
+          "start": 71.72,
+          "end": 71.88
+        },
+        {
+          "word": "tool",
+          "start": 71.88,
+          "end": 72.02
+        },
+        {
+          "word": "payment",
+          "start": 72.02,
+          "end": 72.28
+        },
+        {
+          "word": "rời",
+          "start": 72.28,
+          "end": 72.42
+        },
+        {
+          "word": "rạc.",
+          "start": 72.42,
+          "end": 72.6
+        }
+      ],
+      "highlights": [
+        "SaaS",
+        "AI",
+        "payment"
+      ]
+    },
+    {
+      "text": "Comment bên dưới — mình phân tích cùng.",
+      "startSec": 72.6,
+      "endSec": 74.72,
+      "words": [
+        {
+          "word": "Comment",
+          "start": 72.6,
+          "end": 72.9
+        },
+        {
+          "word": "bên",
+          "start": 72.9,
+          "end": 73.14
+        },
+        {
+          "word": "dưới",
+          "start": 73.4,
+          "end": 73.52
+        },
+        {
+          "word": "—",
+          "start": 73.52,
+          "end": 73.7
+        },
+        {
+          "word": "mình",
+          "start": 73.7,
+          "end": 73.9
+        },
+        {
+          "word": "phân",
+          "start": 73.9,
+          "end": 74.04
+        },
+        {
+          "word": "tích",
+          "start": 74.24,
+          "end": 74.52
+        },
+        {
+          "word": "cùng.",
+          "start": 74.52,
+          "end": 74.72
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Đăng ký The AI First để xem thêm tin AI & Tech tiếp theo.",
+      "startSec": 74.72,
+      "endSec": 77.98,
+      "words": [
+        {
+          "word": "Đăng",
+          "start": 74.72,
+          "end": 74.9
+        },
+        {
+          "word": "ký",
+          "start": 75.18,
+          "end": 75.26
+        },
+        {
+          "word": "The",
+          "start": 75.26,
+          "end": 75.46
+        },
+        {
+          "word": "AI",
+          "start": 75.46,
+          "end": 75.58
+        },
+        {
+          "word": "First",
+          "start": 75.58,
+          "end": 75.84
+        },
+        {
+          "word": "để",
+          "start": 75.84,
+          "end": 76.1
+        },
+        {
+          "word": "xem",
+          "start": 76.1,
+          "end": 76.34
+        },
+        {
+          "word": "thêm",
+          "start": 76.34,
+          "end": 76.52
+        },
+        {
+          "word": "tin",
+          "start": 76.72,
+          "end": 76.88
+        },
+        {
+          "word": "AI",
+          "start": 76.88,
+          "end": 77.08
+        },
+        {
+          "word": "&",
+          "start": 77.08,
+          "end": 77.4
+        },
+        {
+          "word": "Tech",
+          "start": 77.4,
+          "end": 77.6
+        },
+        {
+          "word": "tiếp",
+          "start": 77.6,
+          "end": 77.76
+        },
+        {
+          "word": "theo.",
+          "start": 77.76,
+          "end": 77.98
+        }
+      ],
+      "highlights": [
+        "AI"
+      ]
+    }
+  ]
+}

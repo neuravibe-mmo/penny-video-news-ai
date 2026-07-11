@@ -1,0 +1,122 @@
+{
+  "clips": [
+    { "videoPath": "media/heygen/chunk_000.mp4", "durationSeconds": 4.3 },
+    { "videoPath": "media/custom/01_codex.mp4", "durationSeconds": 5.24 },
+    { "videoPath": "media/custom/02_codex.mp4", "durationSeconds": 5.12 },
+    { "videoPath": "media/custom/03_codex.mp4", "durationSeconds": 3.64 },
+    { "videoPath": "media/custom/04_codex.mp4", "durationSeconds": 3.52 },
+    { "videoPath": "media/custom/05_codex.mp4", "durationSeconds": 5.1 },
+    { "videoPath": "media/custom/06_codex.mp4", "durationSeconds": 6.78 },
+    { "videoPath": "media/heygen/chunk_001.mp4", "durationSeconds": 16.5 }
+  ],
+  "audioPath": "media/audio/voiceover.mp3",
+  "captions": [
+    {
+      "text": "Sam Altman vừa biến Codex thành nhân viên AI đầu tiên thực sự. Không phải assistant. Nhân viên",
+      "startSec": 0.0, "endSec": 3.88,
+      "style": "hook",
+      "highlights": ["nhân viên AI", "Nhân viên"],
+      "textEffect": "slam",
+      "captionPosition": 55
+    },
+    {
+      "text": "Bạn nghĩ Codex chỉ là tool giúp viết code? Họ vừa ship 6 tính năng thay đổi hoàn toàn",
+      "startSec": 4.3, "endSec": 8.54,
+      "style": "normal",
+      "highlights": ["6 tính năng"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Thứ nhất: điều khiển toàn bộ máy tính. Thấy màn hình, click, gõ, mở app",
+      "startSec": 8.88, "endSec": 14.1,
+      "style": "solution",
+      "highlights": ["toàn bộ máy tính"],
+      "textEffect": "typewriter",
+      "captionPosition": 55
+    },
+    {
+      "text": "Thứ hai: nhiều agent song song. Fix bug, test, review một lúc. Team không bao giờ ngủ",
+      "startSec": 14.7, "endSec": 19.82,
+      "style": "solution",
+      "highlights": ["song song", "không bao giờ ngủ"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Thứ ba: tự tạo mockup, thumbnail. Figma, Midjourney đang mất dần chỗ",
+      "startSec": 20.24, "endSec": 24.28,
+      "style": "normal",
+      "highlights": ["Figma", "Midjourney"],
+      "textEffect": "flicker",
+      "captionPosition": 55
+    },
+    {
+      "text": "Thứ tư: có memory. Nhớ cách bạn thích làm việc. Lần sau không cần giải thích lại",
+      "startSec": 24.64, "endSec": 28.16,
+      "style": "solution",
+      "highlights": ["memory"],
+      "textEffect": "deep-glow",
+      "captionPosition": 55
+    },
+    {
+      "text": "Thứ năm: kết nối 90 công cụ. Slack, Notion, Jira, Google Docs. Tất cả trong 1 workflow",
+      "startSec": 28.16, "endSec": 33.26,
+      "style": "normal",
+      "highlights": ["90 công cụ"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Và thứ sáu, cái này mới shock: nó tự lên lịch làm việc. Tự thức dậy. Tự tiếp tục project qua nhiều ngày",
+      "startSec": 33.7, "endSec": 38.78,
+      "style": "solution",
+      "highlights": ["tự lên lịch"],
+      "textEffect": "slam",
+      "captionPosition": 55
+    },
+    {
+      "text": "Sáng hôm sau nó báo bạn nên làm gì tiếp theo. AI đang quyết định công việc của bạn",
+      "startSec": 39.14, "endSec": 43.78,
+      "style": "pain",
+      "highlights": ["quyết định công việc"],
+      "textEffect": "deep-glow",
+      "captionPosition": 55
+    },
+    {
+      "text": "Cuộc đua giờ không phải AI nào thông minh nhất. Mà AI nào chạy trên máy bạn, hiểu context bạn, hành động thay bạn",
+      "startSec": 44.02, "endSec": 47.54,
+      "style": "solution",
+      "highlights": ["chạy trên máy bạn"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Bình luận AI, mình gửi bạn cập nhật AI mỗi ngày",
+      "startSec": 47.54, "endSec": 50.2,
+      "style": "cta",
+      "highlights": ["AI"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    }
+  ],
+  "soundEffects": [
+    { "audioPath": "media/sfx/SUDDEN SUSPENSE.mp3", "startSec": 0.0, "volume": 0.5 }
+  ],
+  "zoomPulses": [
+    { "timeSec": 0.0, "scale": 1.15, "type": "hold", "durationFrames": 10, "holdSec": 3.0 },
+    { "timeSec": 33.7, "scale": 1.1, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 39.14, "scale": 1.08, "type": "punch", "durationFrames": 8 }
+  ],
+  "bRollOverlays": [],
+  "backgroundMusic": [
+    { "audioPath": "media/bgm/Aluminum.mp3", "startSec": 0, "volume": 0.08, "fadeInSec": 1, "fadeOutSec": 3 }
+  ],
+  "durationSeconds": 50.2,
+  "crossFadeFrames": 0,
+  "showProgressBar": true,
+  "hookBoostSec": 5,
+  "defaultCaptionPosition": 55,
+  "footerText": "tonytrieu.com",
+  "sceneTransition": { "type": "flash", "durationFrames": 8 }
+}

@@ -1,0 +1,157 @@
+{
+  "audioPath": "",
+  "clips": [
+    { "videoPath": "media/ai-layoff-trap-opb/chunk_0.mp4", "durationSeconds": 6.48 },
+    { "videoPath": "media/ai-layoff-trap-opb/broll_1.mp4", "durationSeconds": 7.17 },
+    { "videoPath": "media/ai-layoff-trap-opb/broll_2.mp4", "durationSeconds": 4.25 },
+    { "videoPath": "media/ai-layoff-trap-opb/broll_3.mp4", "durationSeconds": 6.83 },
+    { "videoPath": "media/ai-layoff-trap-opb/chunk_1.mp4", "durationSeconds": 12.52 },
+    { "videoPath": "media/ai-layoff-trap-opb/chunk_2.mp4", "durationSeconds": 8.00 }
+  ],
+  "captions": [
+    {
+      "text": "Hai nhà nghiên cứu vừa chứng minh: AI layoff sẽ phá sập cả nền kinh tế. Và mọi CEO đều biết điều đó.",
+      "startSec": 0.2,
+      "endSec": 6.4,
+      "style": "hook",
+      "highlights": ["AI", "CEO"],
+      "textEffect": "slam",
+      "captionPosition": 55
+    },
+    {
+      "text": "Oracle sa thải 12.000 người Ấn Độ — một email, sáu giờ sáng, mất việc.",
+      "startSec": 6.6,
+      "endSec": 10.6,
+      "style": "pain",
+      "highlights": ["Oracle", "12.000"],
+      "textEffect": "deep-glow",
+      "captionPosition": 55
+    },
+    {
+      "text": "Amazon, Meta, Atlassian — tất cả đổ lỗi cho AI. Đây không phải tin tức.",
+      "startSec": 10.7,
+      "endSec": 13.6,
+      "style": "pain",
+      "highlights": ["Amazon", "Meta", "Atlassian", "AI"],
+      "textEffect": "deep-glow",
+      "captionPosition": 55
+    },
+    {
+      "text": "Đây là một cái bẫy có tên: prisoner's dilemma.",
+      "startSec": 13.75,
+      "endSec": 17.85,
+      "style": "pain",
+      "highlights": ["bẫy", "prisoner's dilemma"],
+      "textEffect": "deep-glow",
+      "captionPosition": 55
+    },
+    {
+      "text": "Công ty A giữ nhân viên thì thua giá. Công ty B sa thải, dùng AI thì thắng.",
+      "startSec": 18.0,
+      "endSec": 21.6,
+      "style": "pain",
+      "highlights": ["AI"],
+      "textEffect": "flicker",
+      "captionPosition": 55
+    },
+    {
+      "text": "Công ty A buộc phải sa thải để tồn tại. Nhân lên cho mọi ngành.",
+      "startSec": 21.7,
+      "endSec": 24.68,
+      "style": "pain",
+      "highlights": [],
+      "textEffect": "flicker",
+      "captionPosition": 55
+    },
+    {
+      "text": "Mọi CEO thấy vực thẳm — nhưng không ai dừng được vì người dừng trước chết trước.",
+      "startSec": 24.85,
+      "endSec": 29.75,
+      "style": "solution",
+      "highlights": ["CEO"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Nhưng đây là điều mình nhận ra: One Person Business thì không kẹt trong game đó.",
+      "startSec": 30.0,
+      "endSec": 31.85,
+      "style": "solution",
+      "highlights": ["One Person Business"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Không cần sa thải ai vì ngay từ đầu bạn chỉ có mình — cộng AI, cộng Automation, cộng một System chạy 24/7.",
+      "startSec": 32.3,
+      "endSec": 37.2,
+      "style": "solution",
+      "highlights": ["AI", "Automation", "System", "24/7"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Làm công không còn an toàn nữa.",
+      "startSec": 37.3,
+      "endSec": 38.3,
+      "style": "cta",
+      "highlights": [],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Nhưng One Person Business thì tự do theo cách mà cả CEO lẫn nhân viên đều không có.",
+      "startSec": 38.7,
+      "endSec": 42.85,
+      "style": "cta",
+      "highlights": ["One Person Business", "CEO"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Tham gia cộng đồng của mình tại tonytrieu.com",
+      "startSec": 43.2,
+      "endSec": 45.25,
+      "style": "cta",
+      "highlights": ["tonytrieu.com"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    }
+  ],
+  "soundEffects": [
+    { "audioPath": "media/sfx/camera-flash.mp3", "startSec": 0.0, "volume": 0.6 },
+    { "audioPath": "media/ai-layoff-trap-opb/broll_1_audio.mp3", "startSec": 6.48, "volume": 1.0 },
+    { "audioPath": "media/ai-layoff-trap-opb/broll_2_audio.mp3", "startSec": 13.65, "volume": 1.0 },
+    { "audioPath": "media/ai-layoff-trap-opb/broll_3_audio.mp3", "startSec": 17.90, "volume": 1.0 },
+    { "audioPath": "media/sfx/SUDDEN SUSPENSE.mp3", "startSec": 13.75, "volume": 0.35 }
+  ],
+  "zoomPulses": [
+    { "timeSec": 0.0, "scale": 1.12, "type": "hold", "durationFrames": 10, "holdSec": 2.5 },
+    { "timeSec": 2.2, "scale": 1.08, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 7.0, "scale": 1.1, "type": "punch", "durationFrames": 9 },
+    { "timeSec": 13.75, "scale": 1.12, "type": "punch", "durationFrames": 10 },
+    { "timeSec": 25.2, "scale": 1.08, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 30.2, "scale": 1.08, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 33.0, "scale": 1.08, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 37.3, "scale": 1.08, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 40.0, "scale": 1.08, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 43.2, "scale": 1.12, "type": "hold", "durationFrames": 10, "holdSec": 1.5 }
+  ],
+  "bRollOverlays": [],
+  "backgroundMusic": [
+    { "audioPath": "media/ai-layoff-trap-opb/Chase Velocity.mp3", "startSec": 0, "endSec": 27, "volume": 0.1, "fadeInSec": 1, "fadeOutSec": 2 },
+    { "audioPath": "media/ai-layoff-trap-opb/Rising Star.mp3", "startSec": 27, "endSec": 47.25, "volume": 0.12, "fadeInSec": 1.5, "fadeOutSec": 3 }
+  ],
+  "durationSeconds": 45.25,
+  "crossFadeFrames": 0,
+  "showProgressBar": true,
+  "hookBoostSec": 10,
+  "defaultCaptionPosition": 55,
+  "footerText": "tonytrieu.com",
+  "sceneTransition": { "type": "flash", "durationFrames": 8 },
+  "outro": {
+    "durationSeconds": 2.0,
+    "title": "tonytrieu.com",
+    "subtitle": "Tham gia cộng đồng One Person Business"
+  }
+}

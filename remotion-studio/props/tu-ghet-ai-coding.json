@@ -1,0 +1,384 @@
+{
+  "clips": [
+    { "videoPath": "media/heygen/chunk_000.mp4", "durationSeconds": 6.463 },
+    { "videoPath": "media/heygen/chunk_001.mp4", "durationSeconds": 9.415 },
+    { "videoPath": "media/heygen/chunk_002.mp4", "durationSeconds": 7.471 },
+    { "videoPath": "media/heygen/chunk_003.mp4", "durationSeconds": 8.767 },
+    { "videoPath": "media/heygen/chunk_004.mp4", "durationSeconds": 14.24 }
+  ],
+  "captions": [
+    {
+      "text": "Tôi từng là người nói không với tất cả AI",
+      "startSec": 0.0,
+      "endSec": 4.36,
+      "style": "hook",
+      "highlights": ["nói không", "AI"],
+      "emoji": "mind-blown",
+      "textEffect": "typewriter",
+      "captionPosition": 55,
+      "words": [
+        {"word": "Tôi", "start": 0.0, "end": 0.38},
+        {"word": "từng", "start": 0.38, "end": 1.16},
+        {"word": "là", "start": 1.16, "end": 1.44},
+        {"word": "người", "start": 1.44, "end": 1.68},
+        {"word": "nói", "start": 1.68, "end": 1.92},
+        {"word": "không", "start": 1.92, "end": 2.44},
+        {"word": "với", "start": 2.44, "end": 2.88},
+        {"word": "tất", "start": 2.88, "end": 3.12},
+        {"word": "cả", "start": 3.12, "end": 3.42},
+        {"word": "AI", "start": 3.42, "end": 3.76}
+      ]
+    },
+    {
+      "text": "giờ tôi đang dạy hàng nghìn người dùng nó",
+      "startSec": 4.36,
+      "endSec": 6.46,
+      "style": "solution",
+      "highlights": ["hàng nghìn người"],
+      "emoji": "fire",
+      "textEffect": "deep-glow",
+      "captionPosition": 55,
+      "words": [
+        {"word": "giờ", "start": 4.36, "end": 5.0},
+        {"word": "tôi", "start": 5.0, "end": 5.18},
+        {"word": "đang", "start": 5.18, "end": 5.32},
+        {"word": "dạy", "start": 5.32, "end": 5.52},
+        {"word": "hàng", "start": 5.52, "end": 5.68},
+        {"word": "nghìn", "start": 5.68, "end": 5.9},
+        {"word": "người", "start": 5.9, "end": 6.08},
+        {"word": "dùng", "start": 6.08, "end": 6.3},
+        {"word": "nó", "start": 6.3, "end": 6.46}
+      ]
+    },
+    {
+      "text": "năm 2024 tôi vẫn tự tay viết code từng dòng một",
+      "startSec": 6.46,
+      "endSec": 10.32,
+      "style": "pain",
+      "highlights": ["tự tay", "từng dòng"],
+      "textEffect": "flicker",
+      "captionPosition": 55,
+      "words": [
+        {"word": "năm", "start": 6.46, "end": 7.18},
+        {"word": "2024", "start": 7.18, "end": 7.82},
+        {"word": "tôi", "start": 7.82, "end": 8.6},
+        {"word": "vẫn", "start": 8.6, "end": 8.76},
+        {"word": "tự", "start": 8.76, "end": 8.96},
+        {"word": "tay", "start": 8.96, "end": 9.2},
+        {"word": "viết", "start": 9.2, "end": 9.4},
+        {"word": "code", "start": 9.4, "end": 9.6},
+        {"word": "từng", "start": 9.6, "end": 9.88},
+        {"word": "dòng", "start": 9.88, "end": 10.12},
+        {"word": "một", "start": 10.12, "end": 10.32}
+      ]
+    },
+    {
+      "text": "không Copilot, không Cursor, không gì hết",
+      "startSec": 10.32,
+      "endSec": 12.8,
+      "style": "pain",
+      "highlights": ["không gì hết"],
+      "emoji": "weary",
+      "textEffect": "flicker",
+      "captionPosition": 55,
+      "words": [
+        {"word": "không", "start": 10.32, "end": 10.86},
+        {"word": "Copilot,", "start": 10.86, "end": 11.28},
+        {"word": "không", "start": 11.62, "end": 11.74},
+        {"word": "Cursor,", "start": 11.74, "end": 12.18},
+        {"word": "không", "start": 12.3, "end": 12.36},
+        {"word": "gì", "start": 12.36, "end": 12.5},
+        {"word": "hết", "start": 12.5, "end": 12.8}
+      ]
+    },
+    {
+      "text": "tôi nghĩ dùng AI là lười biếng — không giỏi thật sự",
+      "startSec": 12.8,
+      "endSec": 15.9,
+      "style": "pain",
+      "highlights": ["AI", "lười biếng"],
+      "textEffect": "slam",
+      "captionPosition": 55,
+      "words": [
+        {"word": "tôi", "start": 12.8, "end": 13.3},
+        {"word": "nghĩ", "start": 13.3, "end": 13.42},
+        {"word": "dùng", "start": 13.42, "end": 13.66},
+        {"word": "AI", "start": 13.66, "end": 13.98},
+        {"word": "là", "start": 13.98, "end": 14.24},
+        {"word": "lười", "start": 14.24, "end": 14.66},
+        {"word": "biếng,", "start": 14.66, "end": 14.88},
+        {"word": "không", "start": 15.08, "end": 15.3},
+        {"word": "giỏi", "start": 15.3, "end": 15.6},
+        {"word": "thật", "start": 15.6, "end": 15.76},
+        {"word": "sự", "start": 15.76, "end": 15.9}
+      ]
+    },
+    {
+      "text": "Tháng 10 năm đó tôi cài thử Claude",
+      "startSec": 15.9,
+      "endSec": 18.48,
+      "style": "normal",
+      "highlights": ["Claude"],
+      "textEffect": "none",
+      "captionPosition": 55,
+      "words": [
+        {"word": "Tháng", "start": 15.9, "end": 16.52},
+        {"word": "10", "start": 16.52, "end": 16.66},
+        {"word": "năm", "start": 16.66, "end": 16.94},
+        {"word": "đó", "start": 16.94, "end": 17.12},
+        {"word": "tôi", "start": 17.12, "end": 17.38},
+        {"word": "cài", "start": 17.38, "end": 17.62},
+        {"word": "thử", "start": 17.62, "end": 17.78},
+        {"word": "Claude", "start": 17.78, "end": 18.48}
+      ]
+    },
+    {
+      "text": "chỉ để xem nó làm được gì",
+      "startSec": 18.48,
+      "endSec": 19.82,
+      "style": "normal",
+      "highlights": [],
+      "textEffect": "none",
+      "captionPosition": 55,
+      "words": [
+        {"word": "chỉ", "start": 18.48, "end": 18.88},
+        {"word": "để", "start": 18.88, "end": 18.98},
+        {"word": "xem", "start": 18.98, "end": 19.16},
+        {"word": "nó", "start": 19.16, "end": 19.32},
+        {"word": "làm", "start": 19.32, "end": 19.46},
+        {"word": "được", "start": 19.46, "end": 19.6},
+        {"word": "gì", "start": 19.6, "end": 19.82}
+      ]
+    },
+    {
+      "text": "và ngay lúc đó tôi nổ tung",
+      "startSec": 19.82,
+      "endSec": 23.4,
+      "style": "solution",
+      "highlights": ["nổ tung"],
+      "emoji": "exploding-head",
+      "textEffect": "word-by-word",
+      "captionPosition": 55,
+      "words": [
+        {"word": "và", "start": 19.82, "end": 20.5},
+        {"word": "ngay", "start": 20.5, "end": 21.0},
+        {"word": "lúc", "start": 21.0, "end": 21.4},
+        {"word": "đó", "start": 21.4, "end": 21.62},
+        {"word": "tôi", "start": 21.62, "end": 21.98},
+        {"word": "nổ", "start": 21.98, "end": 23.08},
+        {"word": "tung", "start": 23.08, "end": 23.4}
+      ]
+    },
+    {
+      "text": "tôi ngồi đó và nghĩ",
+      "startSec": 23.4,
+      "endSec": 25.24,
+      "style": "normal",
+      "highlights": [],
+      "textEffect": "none",
+      "captionPosition": 55,
+      "words": [
+        {"word": "tôi", "start": 23.4, "end": 24.0},
+        {"word": "ngồi", "start": 24.0, "end": 24.2},
+        {"word": "đó", "start": 24.2, "end": 24.38},
+        {"word": "và", "start": 24.38, "end": 25.0},
+        {"word": "nghĩ", "start": 25.0, "end": 25.24}
+      ]
+    },
+    {
+      "text": "sao mình không dùng cái này từ một năm trước",
+      "startSec": 25.24,
+      "endSec": 28.04,
+      "style": "pain",
+      "highlights": ["từ một năm trước"],
+      "textEffect": "flicker",
+      "captionPosition": 55,
+      "words": [
+        {"word": "sao", "start": 25.24, "end": 26.04},
+        {"word": "mình", "start": 26.04, "end": 26.26},
+        {"word": "không", "start": 26.26, "end": 26.52},
+        {"word": "dùng", "start": 26.52, "end": 26.78},
+        {"word": "cái", "start": 26.78, "end": 26.94},
+        {"word": "này", "start": 26.94, "end": 27.16},
+        {"word": "từ", "start": 27.16, "end": 27.44},
+        {"word": "một", "start": 27.44, "end": 27.62},
+        {"word": "năm", "start": 27.62, "end": 27.76},
+        {"word": "trước", "start": 27.76, "end": 28.04}
+      ]
+    },
+    {
+      "text": "6 tháng sau tôi xây được cả một system",
+      "startSec": 28.04,
+      "endSec": 32.18,
+      "style": "solution",
+      "highlights": ["6 tháng", "system"],
+      "emoji": "sparkles",
+      "textEffect": "deep-glow",
+      "captionPosition": 55,
+      "words": [
+        {"word": "6", "start": 28.04, "end": 28.78},
+        {"word": "tháng", "start": 28.78, "end": 29.0},
+        {"word": "sau", "start": 29.0, "end": 29.2},
+        {"word": "tôi", "start": 29.2, "end": 29.4},
+        {"word": "xây", "start": 29.4, "end": 29.6},
+        {"word": "được", "start": 29.6, "end": 29.72},
+        {"word": "cả", "start": 29.72, "end": 29.92},
+        {"word": "một", "start": 29.92, "end": 30.14},
+        {"word": "system", "start": 30.14, "end": 31.24},
+        {"word": "PVLOOP", "start": 31.46, "end": 32.18}
+      ]
+    },
+    {
+      "text": "Plan — Implement — Validate",
+      "startSec": 32.18,
+      "endSec": 35.0,
+      "style": "solution",
+      "highlights": ["Plan", "Implement", "Validate"],
+      "textEffect": "typewriter",
+      "captionPosition": 55,
+      "words": [
+        {"word": "Plan", "start": 32.18, "end": 32.86},
+        {"word": "Implement,", "start": 32.86, "end": 33.48},
+        {"word": "Validate", "start": 34.2, "end": 35.0}
+      ]
+    },
+    {
+      "text": "tôi không còn viết code nữa",
+      "startSec": 35.0,
+      "endSec": 36.52,
+      "style": "solution",
+      "highlights": ["không còn viết code"],
+      "emoji": "muscle",
+      "textEffect": "deep-glow",
+      "captionPosition": 55,
+      "words": [
+        {"word": "tôi", "start": 35.0, "end": 35.64},
+        {"word": "không", "start": 35.64, "end": 35.84},
+        {"word": "còn", "start": 35.84, "end": 36.02},
+        {"word": "viết", "start": 36.02, "end": 36.2},
+        {"word": "code", "start": 36.2, "end": 36.34},
+        {"word": "nữa", "start": 36.34, "end": 36.52}
+      ]
+    },
+    {
+      "text": "tôi ngồi điều phối",
+      "startSec": 36.52,
+      "endSec": 37.72,
+      "style": "normal",
+      "highlights": [],
+      "textEffect": "none",
+      "captionPosition": 55,
+      "words": [
+        {"word": "tôi", "start": 36.52, "end": 37.12},
+        {"word": "ngồi", "start": 37.12, "end": 37.34},
+        {"word": "điều", "start": 37.34, "end": 37.52},
+        {"word": "phối", "start": 37.52, "end": 37.72}
+      ]
+    },
+    {
+      "text": "AI lo Implement",
+      "startSec": 38.18,
+      "endSec": 40.04,
+      "style": "solution",
+      "highlights": ["AI"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55,
+      "words": [
+        {"word": "AI,", "start": 38.18, "end": 38.62},
+        {"word": "lo", "start": 39.2, "end": 39.4},
+        {"word": "Implement", "start": 39.56, "end": 40.04}
+      ]
+    },
+    {
+      "text": "tôi lo planning và kiểm tra kết quả",
+      "startSec": 40.7,
+      "endSec": 43.04,
+      "style": "normal",
+      "highlights": ["planning"],
+      "textEffect": "none",
+      "captionPosition": 55,
+      "words": [
+        {"word": "tôi", "start": 40.7, "end": 40.96},
+        {"word": "lo", "start": 40.96, "end": 41.16},
+        {"word": "planning", "start": 41.16, "end": 41.58},
+        {"word": "và", "start": 41.58, "end": 42.14},
+        {"word": "kiểm", "start": 42.14, "end": 42.44},
+        {"word": "tra", "start": 42.44, "end": 42.62},
+        {"word": "kết", "start": 42.62, "end": 42.82},
+        {"word": "quả", "start": 42.82, "end": 43.04}
+      ]
+    },
+    {
+      "text": "nếu bạn đang tự code tay",
+      "startSec": 43.04,
+      "endSec": 44.46,
+      "style": "cta",
+      "highlights": ["tự code tay"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55,
+      "words": [
+        {"word": "nếu", "start": 43.04, "end": 43.58},
+        {"word": "bạn", "start": 43.58, "end": 43.7},
+        {"word": "đang", "start": 43.7, "end": 43.96},
+        {"word": "tự", "start": 43.96, "end": 44.2},
+        {"word": "code", "start": 44.2, "end": 44.36},
+        {"word": "tay", "start": 44.36, "end": 44.46}
+      ]
+    },
+    {
+      "text": "bạn đang làm việc khó hơn mức cần thiết",
+      "startSec": 44.46,
+      "endSec": 46.44,
+      "style": "cta",
+      "highlights": ["làm việc khó hơn"],
+      "emoji": "index-finger",
+      "textEffect": "word-by-word",
+      "captionPosition": 55,
+      "words": [
+        {"word": "tay", "start": 44.46, "end": 44.8},
+        {"word": "bạn", "start": 44.8, "end": 44.88},
+        {"word": "đang", "start": 44.88, "end": 45.08},
+        {"word": "làm", "start": 45.08, "end": 45.28},
+        {"word": "việc", "start": 45.28, "end": 45.48},
+        {"word": "khó", "start": 45.48, "end": 45.86},
+        {"word": "hơn", "start": 45.86, "end": 46.04},
+        {"word": "mức", "start": 46.04, "end": 46.14},
+        {"word": "cần", "start": 46.14, "end": 46.3},
+        {"word": "thiết", "start": 46.3, "end": 46.44}
+      ]
+    }
+  ],
+  "soundEffects": [
+    { "audioPath": "media/sfx/SUDDEN SUSPENSE.mp3", "startSec": 0.0, "volume": 0.5 },
+    { "audioPath": "media/sfx/DUN DUN DUNNN.mp3", "startSec": 12.8, "volume": 0.4 },
+    { "audioPath": "media/sfx/Wow.mp3", "startSec": 19.82, "volume": 0.45 },
+    { "audioPath": "media/sfx/búng tay.mp3", "startSec": 28.04, "volume": 0.4 }
+  ],
+  "zoomPulses": [
+    { "timeSec": 0.0, "scale": 1.15, "type": "hold", "durationFrames": 10, "holdSec": 2.5 },
+    { "timeSec": 4.36, "scale": 1.1, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 12.8, "scale": 1.12, "type": "punch", "durationFrames": 10 },
+    { "timeSec": 19.82, "scale": 1.15, "type": "punch", "durationFrames": 10 },
+    { "timeSec": 32.18, "scale": 1.1, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 43.04, "scale": 1.1, "type": "punch", "durationFrames": 8 }
+  ],
+  "bRollOverlays": [],
+  "backgroundMusic": [
+    { "audioPath": "media/bgm/Chase Velocity - FableForte - Cinematic.mp3", "startSec": 0, "volume": 0.12, "fadeInSec": 1, "fadeOutSec": 2 },
+    { "audioPath": "media/bgm/Miracle - Roman P - Cinematic.mp3", "startSec": 15, "volume": 0.10, "fadeInSec": 1.5, "fadeOutSec": 2 },
+    { "audioPath": "media/bgm/Rising Star - Song by TURPAK.mp3", "startSec": 32, "volume": 0.12, "fadeInSec": 1, "fadeOutSec": 3 }
+  ],
+  "durationSeconds": 46.356,
+  "crossFadeFrames": 0,
+  "showProgressBar": true,
+  "hookBoostSec": 10,
+  "defaultCaptionPosition": 55,
+  "footerText": "@tonytrieu",
+  "outro": {
+    "durationSeconds": 4,
+    "profileImage": "tonytrieuprofile.webp",
+    "title": "Cảm ơn bạn đã xem!",
+    "subtitle": "Follow @tonytrieu để học AI & Automation",
+    "bgColor": "linear-gradient(160deg, #0f0c29 0%, #302b63 50%, #24243e 100%)"
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "audioPath": "",
+  "clips": [
+    { "videoPath": "media/ai-immortality-race/chunk_0.mp4", "durationSeconds": 6.32 },
+    { "videoPath": "media/ai-immortality-race/broll_1.mp4", "durationSeconds": 6.82 },
+    { "videoPath": "media/ai-immortality-race/broll_2.mp4", "durationSeconds": 4.90 },
+    { "videoPath": "media/ai-immortality-race/broll_3.mp4", "durationSeconds": 5.82 },
+    { "videoPath": "media/ai-immortality-race/broll_4.mp4", "durationSeconds": 5.78 },
+    { "videoPath": "media/ai-immortality-race/chunk_1.mp4", "durationSeconds": 7.04 },
+    { "videoPath": "media/ai-immortality-race/chunk_2.mp4", "durationSeconds": 9.52 }
+  ],
+  "captions": [
+    {
+      "text": "Sam Altman đã trả mười ngàn đô để tự giết mình. Tám năm trước.",
+      "startSec": 0.5,
+      "endSec": 5.0,
+      "style": "hook",
+      "highlights": ["Sam Altman", "mười ngàn đô"],
+      "textEffect": "slam",
+      "captionPosition": 55
+    },
+    {
+      "text": "Và Internet vừa mới nhận ra.",
+      "startSec": 5.1,
+      "endSec": 6.3,
+      "style": "hook",
+      "highlights": ["Internet"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Năm 2018, Altman đăng ký cho Nectome — một công ty bảo quản não bộ.",
+      "startSec": 6.4,
+      "endSec": 10.5,
+      "style": "pain",
+      "highlights": ["Nectome", "bảo quản não bộ"],
+      "textEffect": "deep-glow",
+      "captionPosition": 55
+    },
+    {
+      "text": "Họ bơm hóa chất vào não bạn khi bạn vẫn còn sống...",
+      "startSec": 10.6,
+      "endSec": 13.1,
+      "style": "pain",
+      "highlights": ["hóa chất", "còn sống"],
+      "textEffect": "flicker",
+      "captionPosition": 55
+    },
+    {
+      "text": "...biến não thành một bức tượng thủy tinh. Bạn chết trong quá trình đó.",
+      "startSec": 13.2,
+      "endSec": 17.0,
+      "style": "pain",
+      "highlights": ["tượng thủy tinh", "chết"],
+      "textEffect": "deep-glow",
+      "captionPosition": 55
+    },
+    {
+      "text": "Không có đường quay lại.",
+      "startSec": 17.1,
+      "endSec": 18.0,
+      "style": "pain",
+      "highlights": ["Không có đường quay lại"],
+      "textEffect": "slam",
+      "captionPosition": 55
+    },
+    {
+      "text": "Nhưng đầu năm nay, Altman âm thầm launch Merge Labs.",
+      "startSec": 18.1,
+      "endSec": 21.5,
+      "style": "pain",
+      "highlights": ["Merge Labs"],
+      "textEffect": "deep-glow",
+      "captionPosition": 55
+    },
+    {
+      "text": "Dùng siêu âm đọc thẳng suy nghĩ từ não bạn.",
+      "startSec": 21.6,
+      "endSec": 23.85,
+      "style": "pain",
+      "highlights": ["siêu âm", "suy nghĩ"],
+      "textEffect": "flicker",
+      "captionPosition": 55
+    },
+    {
+      "text": "Bạn nghĩ gì — ChatGPT trả lời nấy.",
+      "startSec": 23.95,
+      "endSec": 26.5,
+      "style": "pain",
+      "highlights": ["ChatGPT"],
+      "textEffect": "slam",
+      "captionPosition": 55
+    },
+    {
+      "text": "Internet mới ghép các mảnh lại.",
+      "startSec": 26.6,
+      "endSec": 29.6,
+      "style": "pain",
+      "highlights": ["ghép các mảnh"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Và đây là sự thật không ai nói to:",
+      "startSec": 29.7,
+      "endSec": 31.2,
+      "style": "solution",
+      "highlights": ["sự thật"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "những người xây AI mạnh nhất hành tinh không làm để giúp bạn đỡ 10 phút email.",
+      "startSec": 31.3,
+      "endSec": 33.8,
+      "style": "solution",
+      "highlights": ["AI mạnh nhất", "email"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Họ xây AI vì tin AI một ngày sẽ mang họ sống lại. Đó mới là cuộc đua thật sự.",
+      "startSec": 33.9,
+      "endSec": 36.68,
+      "style": "solution",
+      "highlights": ["mang họ sống lại", "cuộc đua thật sự"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Nhưng bạn không cần đợi 100 năm.",
+      "startSec": 36.78,
+      "endSec": 38.6,
+      "style": "cta",
+      "highlights": ["không cần đợi"],
+      "textEffect": "slam",
+      "captionPosition": 55
+    },
+    {
+      "text": "AI hôm nay đã đủ để một người tự build System, tự do tài chính — One Person Business.",
+      "startSec": 38.7,
+      "endSec": 43.0,
+      "style": "cta",
+      "highlights": ["System", "One Person Business"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    },
+    {
+      "text": "Tham gia cộng đồng của mình tại tonytrieu.com",
+      "startSec": 43.1,
+      "endSec": 46.2,
+      "style": "cta",
+      "highlights": ["tonytrieu.com"],
+      "textEffect": "word-by-word",
+      "captionPosition": 55
+    }
+  ],
+  "soundEffects": [
+    { "audioPath": "media/sfx/camera-flash.mp3", "startSec": 0.0, "volume": 0.6 },
+    { "audioPath": "media/ai-immortality-race/broll_1_audio.mp3", "startSec": 6.32, "volume": 1.0 },
+    { "audioPath": "media/ai-immortality-race/broll_2_audio.mp3", "startSec": 13.14, "volume": 1.0 },
+    { "audioPath": "media/ai-immortality-race/broll_3_audio.mp3", "startSec": 18.04, "volume": 1.0 },
+    { "audioPath": "media/ai-immortality-race/broll_4_audio.mp3", "startSec": 23.86, "volume": 1.0 },
+    { "audioPath": "media/sfx/SUDDEN SUSPENSE.mp3", "startSec": 13.14, "volume": 0.35 }
+  ],
+  "zoomPulses": [
+    { "timeSec": 0.0, "scale": 1.12, "type": "hold", "durationFrames": 10, "holdSec": 2.5 },
+    { "timeSec": 2.5, "scale": 1.08, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 6.4, "scale": 1.08, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 13.14, "scale": 1.10, "type": "punch", "durationFrames": 10 },
+    { "timeSec": 18.04, "scale": 1.08, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 23.95, "scale": 1.10, "type": "punch", "durationFrames": 10 },
+    { "timeSec": 29.7, "scale": 1.08, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 33.9, "scale": 1.08, "type": "punch", "durationFrames": 8 },
+    { "timeSec": 36.78, "scale": 1.10, "type": "punch", "durationFrames": 10 },
+    { "timeSec": 43.1, "scale": 1.12, "type": "hold", "durationFrames": 10, "holdSec": 1.5 }
+  ],
+  "bRollOverlays": [],
+  "backgroundMusic": [
+    { "audioPath": "media/ai-immortality-race/Chase Velocity.mp3", "startSec": 0, "endSec": 29.64, "volume": 0.1, "fadeInSec": 1, "fadeOutSec": 2 },
+    { "audioPath": "media/ai-immortality-race/Rising Star.mp3", "startSec": 29.64, "endSec": 46.2, "volume": 0.12, "fadeInSec": 1.5, "fadeOutSec": 3 }
+  ],
+  "durationSeconds": 46.20,
+  "crossFadeFrames": 0,
+  "showProgressBar": true,
+  "hookBoostSec": 10,
+  "defaultCaptionPosition": 55,
+  "footerText": "tonytrieu.com",
+  "sceneTransition": { "type": "flash", "durationFrames": 8 },
+  "outro": {
+    "durationSeconds": 2.0,
+    "title": "tonytrieu.com",
+    "subtitle": "Tham gia cộng đồng One Person Business"
+  }
+}

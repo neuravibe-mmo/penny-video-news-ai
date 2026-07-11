@@ -1,0 +1,252 @@
+{
+  "scenes": [
+    {
+      "type": "title",
+      "startSec": 0,
+      "endSec": 6.96,
+      "headline": "ANTHROPIC GỠ CLAUDE CODE KHỎI PRO",
+      "badge": "— REVERSED —",
+      "subheadline": "Rồi khôi phục trong vài tiếng"
+    },
+    {
+      "type": "paper",
+      "startSec": 6.96,
+      "endSec": 15.92,
+      "imagePath": "media/papers/anthropic-cat-claude-code-pro/claude-pricing.jpg",
+      "animMode": "zoom",
+      "zoomFrom": 1.05,
+      "zoomTo": 1.2,
+      "imageFitMode": "contain"
+    },
+    {
+      "type": "paper",
+      "startSec": 15.92,
+      "endSec": 21.50,
+      "imagePath": "media/papers/anthropic-cat-claude-code-pro/george-pu.jpeg",
+      "animMode": "zoom",
+      "zoomFrom": 1.05,
+      "zoomTo": 1.2,
+      "imageFitMode": "contain"
+    },
+    {
+      "type": "paper",
+      "startSec": 21.50,
+      "endSec": 25.80,
+      "imagePath": "media/papers/anthropic-cat-claude-code-pro/Amol-Avasare.jpg",
+      "animMode": "zoom",
+      "zoomFrom": 1.03,
+      "zoomTo": 1.22,
+      "imageFitMode": "contain"
+    },
+    {
+      "type": "stat",
+      "startSec": 25.80,
+      "endSec": 31.30,
+      "number": "2%",
+      "label": "prosumer signups mới — Anthropic nói là test",
+      "countUp": false
+    },
+    {
+      "type": "paper",
+      "startSec": 31.30,
+      "endSec": 36.32,
+      "imagePath": "media/papers/anthropic-cat-claude-code-pro/pro-back.jpeg",
+      "animMode": "zoom",
+      "zoomFrom": 1.05,
+      "zoomTo": 1.2,
+      "imageFitMode": "contain"
+    },
+    {
+      "type": "quote",
+      "startSec": 36.32,
+      "endSec": 40.64,
+      "quote": "Usage has changed a lot and our current plans weren't built for this.",
+      "attribution": "Amol Avasare — Head of Growth, Anthropic"
+    },
+    {
+      "type": "text",
+      "startSec": 40.64,
+      "endSec": 46.94,
+      "text": "Agent chạy hàng giờ — per-token đốt tiền. Enterprise đã đổi. Pro đến lượt.",
+      "emphasis": ["per-token", "Pro đến lượt"],
+      "fontSize": 60
+    },
+    {
+      "type": "text",
+      "startSec": 46.94,
+      "endSec": 50.72,
+      "text": "Bạn đang Pro? Yên tâm — TẠM THỜI",
+      "emphasis": ["TẠM THỜI"],
+      "fontSize": 74
+    },
+    {
+      "type": "text",
+      "startSec": 50.72,
+      "endSec": 53.38,
+      "text": "Comment AI — mình ping khi giá đổi",
+      "emphasis": ["AI"],
+      "fontSize": 70
+    }
+  ],
+  "audioPath": "media/audio/anthropic-cat-claude-code-pro.mp3",
+  "captions": [
+    {
+      "text": "Anthropic vừa làm 1 nước đi kỳ lạ",
+      "startSec": 0.20,
+      "endSec": 3.40,
+      "style": "hook",
+      "highlights": ["Anthropic", "kỳ lạ"],
+      "textEffect": "slam",
+      "captionPosition": 78
+    },
+    {
+      "text": "Xóa Claude Code khỏi Pro → reverse trong vài tiếng",
+      "startSec": 3.50,
+      "endSec": 6.40,
+      "style": "hook",
+      "highlights": ["Claude Code", "reverse"],
+      "textEffect": "flicker",
+      "captionPosition": 78
+    },
+    {
+      "text": "Chiều 21/4 — pricing page âm thầm đổi",
+      "startSec": 7.00,
+      "endSec": 10.20,
+      "style": "pain",
+      "highlights": ["21/4", "pricing"],
+      "textEffect": "word-by-word",
+      "captionPosition": 78
+    },
+    {
+      "text": "Pro không còn Claude Code. Docs Pro or Max → chỉ Max",
+      "startSec": 10.65,
+      "endSec": 15.35,
+      "style": "pain",
+      "highlights": ["chỉ Max"],
+      "textEffect": "deep-glow",
+      "captionPosition": 78
+    },
+    {
+      "text": "George Pu phát hiện. Flag cho cộng đồng Pro",
+      "startSec": 15.95,
+      "endSec": 20.95,
+      "style": "pain",
+      "highlights": ["George Pu"],
+      "textEffect": "word-by-word",
+      "captionPosition": 78
+    },
+    {
+      "text": "Amol Avasare: 'chỉ test 2% prosumer mới'",
+      "startSec": 21.55,
+      "endSec": 25.75,
+      "style": "normal",
+      "highlights": ["Amol Avasare", "2%"],
+      "textEffect": "word-by-word",
+      "captionPosition": 78
+    },
+    {
+      "text": "GitHub nổ. Hacker News top. Reddit cháy",
+      "startSec": 25.85,
+      "endSec": 30.75,
+      "style": "pain",
+      "highlights": ["GitHub", "Hacker News", "Reddit"],
+      "textEffect": "word-by-word",
+      "captionPosition": 78
+    },
+    {
+      "text": "Nhưng Anthropic REVERSE toàn bộ — khôi phục",
+      "startSec": 31.35,
+      "endSec": 35.70,
+      "style": "solution",
+      "highlights": ["REVERSE"],
+      "textEffect": "slam",
+      "captionPosition": 78
+    },
+    {
+      "text": "Avasare để lại 1 câu đáng sợ...",
+      "startSec": 36.35,
+      "endSec": 40.60,
+      "style": "solution",
+      "highlights": ["đáng sợ"],
+      "textEffect": "flicker",
+      "captionPosition": 78
+    },
+    {
+      "text": "Agent chạy hàng giờ — per-token đốt tiền",
+      "startSec": 40.70,
+      "endSec": 43.80,
+      "style": "solution",
+      "highlights": ["per-token"],
+      "textEffect": "word-by-word",
+      "captionPosition": 78
+    },
+    {
+      "text": "Enterprise đã đổi. Pro đến lượt.",
+      "startSec": 43.90,
+      "endSec": 46.55,
+      "style": "solution",
+      "highlights": ["Pro đến lượt"],
+      "textEffect": "slam",
+      "captionPosition": 78
+    },
+    {
+      "text": "Bạn đang Pro? Yên tâm — tạm thời",
+      "startSec": 46.99,
+      "endSec": 50.30,
+      "style": "solution",
+      "highlights": ["tạm thời"],
+      "textEffect": "flicker",
+      "captionPosition": 78
+    },
+    {
+      "text": "Comment AI — mình ping khi giá đổi",
+      "startSec": 50.75,
+      "endSec": 53.15,
+      "style": "cta",
+      "highlights": ["AI", "giá đổi"],
+      "textEffect": "deep-glow",
+      "captionPosition": 78
+    }
+  ],
+  "backgroundMusic": [
+    {
+      "audioPath": "media/bgm/Chase Velocity - FableForte - Cinematic.mp3",
+      "startSec": 0,
+      "endSec": 53.38,
+      "volume": 0.08,
+      "fadeInSec": 0.8,
+      "fadeOutSec": 2
+    }
+  ],
+  "soundEffects": [
+    {
+      "audioPath": "media/sfx/DUN DUN DUNNN.mp3",
+      "startSec": 0,
+      "volume": 0.4
+    },
+    {
+      "audioPath": "media/sfx/Wow.mp3",
+      "startSec": 31.3,
+      "volume": 0.45
+    },
+    {
+      "audioPath": "media/sfx/SUDDEN SUSPENSE.mp3",
+      "startSec": 43.9,
+      "volume": 0.35
+    }
+  ],
+  "durationSeconds": 53.38,
+  "showProgressBar": true,
+  "progressBarPosition": "right",
+  "accentColor": "#ff3333",
+  "pageCounter": true,
+  "totalPages": 10,
+  "footerText": "AI Freedom Builders",
+  "breakingLabel": "BREAKING NEWS",
+  "brandName": "THE AI FIRST",
+  "defaultCaptionPosition": 78,
+  "sceneTransition": {
+    "type": "flash",
+    "durationFrames": 10
+  }
+}

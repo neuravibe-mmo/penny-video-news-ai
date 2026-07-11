@@ -1,0 +1,965 @@
+{
+  "audioPath": "media/gpt-5-5-launch.mp3",
+  "durationSeconds": 41.976,
+  "breakingLabel": "BREAKING NEWS",
+  "dateLabel": "24.04.2026",
+  "brandName": "THE AI FIRST",
+  "brandTagline": "AI & Tech Watch",
+  "tickerItems": [
+    "GPT-5.5 LIVE",
+    "2 THANG SAU 5.4",
+    "CYBER RISK: HIGH",
+    "PLUS PRO BIZ ENT",
+    "API VERY SOON"
+  ],
+  "scenes": [
+    {
+      "type": "hero",
+      "startSec": 0.0,
+      "durationSec": 3.24,
+      "headline": "GPT-5.5 IS HERE",
+      "subheadline": "2 tháng sau 5.4 — OpenAI bung model mới",
+      "dateChip": "24.04.2026 • AI MODEL",
+      "emphasisWord": "5.5",
+      "logo": "openai"
+    },
+    {
+      "type": "stat",
+      "startSec": 3.24,
+      "durationSec": 5.1,
+      "value": "2 THÁNG",
+      "label": "Khoảng cách GPT-5.4 → GPT-5.5",
+      "subLabel": "Pace release như update iPhone",
+      "color": "red"
+    },
+    {
+      "type": "quote",
+      "startSec": 8.34,
+      "durationSec": 4.32,
+      "text": "Nhìn vấn đề mơ hồ — model tự figure out bước tiếp theo cần làm gì.",
+      "author": "Greg Brockman",
+      "role": "President, OpenAI",
+      "accent": "yellow"
+    },
+    {
+      "type": "question",
+      "startSec": 12.66,
+      "durationSec": 1.76,
+      "question": "AI tự làm được\nchuyện gì mà không cần bạn?",
+      "kicker": "LAYER 2"
+    },
+    {
+      "type": "attackChain",
+      "startSec": 14.42,
+      "durationSec": 5.1,
+      "title": "GPT-5.5 capability",
+      "nodes": [
+        {
+          "icon": "agent",
+          "label": "Coding",
+          "sub": "Viết + debug code"
+        },
+        {
+          "icon": "chart",
+          "label": "Analyze Data",
+          "sub": "Spreadsheet + docs"
+        },
+        {
+          "icon": "cloud",
+          "label": "Computer Use",
+          "sub": "Thao tác software",
+          "highlight": true
+        },
+        {
+          "icon": "database",
+          "label": "Deep Research",
+          "sub": "Tự tìm + tổng hợp"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "startSec": 19.52,
+      "durationSec": 3.74,
+      "question": "Autonomous AI —\ncó thật sự an toàn?",
+      "kicker": "LAYER 3"
+    },
+    {
+      "type": "marketListing",
+      "startSec": 23.26,
+      "durationSec": 7.9,
+      "source": "OPENAI SAFETY RATING",
+      "actor": "GPT-5.5 cyber risk classification",
+      "price": "HIGH",
+      "disclaimer": "Vượt High — amplify harm. Chưa chạm Critical (unprecedented). Red team bio + cyber rộng."
+    },
+    {
+      "type": "leakList",
+      "startSec": 31.16,
+      "durationSec": 9.42,
+      "title": "Ai được xài GPT-5.5 hôm nay?",
+      "subtitle": "Paid tier + coding assistant:",
+      "items": [
+        "ChatGPT Plus",
+        "Pro",
+        "Business",
+        "Enterprise",
+        "Codex coding assistant",
+        "API: 'very soon'"
+      ]
+    },
+    {
+      "type": "cta",
+      "startSec": 40.58,
+      "durationSec": 1.4,
+      "prompt": "Bạn đã test GPT-5.5 chưa?\nComment task bạn muốn automate — mình build agent cho.",
+      "brand": "THE AI FIRST",
+      "tagline": "Subscribe để xem các case AI mỗi tuần"
+    }
+  ],
+  "captions": [
+    {
+      "text": "OpenAI vừa ship GPT-5.5 — chỉ 2 tháng sau 5.4.",
+      "startSec": 0.0,
+      "endSec": 3.24,
+      "words": [
+        {
+          "word": "OpenAI",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "word": "vừa",
+          "start": 0.72,
+          "end": 1.06
+        },
+        {
+          "word": "ship",
+          "start": 1.06,
+          "end": 1.24
+        },
+        {
+          "word": "GPT-5.5",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "word": "—",
+          "start": 1.4,
+          "end": 1.58
+        },
+        {
+          "word": "chỉ",
+          "start": 1.58,
+          "end": 2.1
+        },
+        {
+          "word": "2",
+          "start": 2.1,
+          "end": 2.46
+        },
+        {
+          "word": "tháng",
+          "start": 2.46,
+          "end": 2.72
+        },
+        {
+          "word": "sau",
+          "start": 2.72,
+          "end": 2.9
+        },
+        {
+          "word": "5.4.",
+          "start": 2.9,
+          "end": 3.24
+        }
+      ],
+      "highlights": [
+        "OpenAI",
+        "2",
+        "54"
+      ]
+    },
+    {
+      "text": "Nhưng shock không phải tốc độ — mà là gì model tự làm được khi bạn không còn chỉ đạo.",
+      "startSec": 3.24,
+      "endSec": 7.9,
+      "words": [
+        {
+          "word": "Nhưng",
+          "start": 3.24,
+          "end": 3.46
+        },
+        {
+          "word": "shock",
+          "start": 3.46,
+          "end": 3.82
+        },
+        {
+          "word": "không",
+          "start": 4.18,
+          "end": 4.26
+        },
+        {
+          "word": "phải",
+          "start": 4.26,
+          "end": 4.52
+        },
+        {
+          "word": "tốc",
+          "start": 4.52,
+          "end": 4.68
+        },
+        {
+          "word": "độ",
+          "start": 4.86,
+          "end": 5.06
+        },
+        {
+          "word": "—",
+          "start": 5.06,
+          "end": 5.2
+        },
+        {
+          "word": "mà",
+          "start": 5.46,
+          "end": 5.6
+        },
+        {
+          "word": "là",
+          "start": 5.6,
+          "end": 5.74
+        },
+        {
+          "word": "gì",
+          "start": 5.74,
+          "end": 5.82
+        },
+        {
+          "word": "model",
+          "start": 5.82,
+          "end": 6.06
+        },
+        {
+          "word": "tự",
+          "start": 6.06,
+          "end": 6.36
+        },
+        {
+          "word": "làm",
+          "start": 6.36,
+          "end": 6.54
+        },
+        {
+          "word": "được",
+          "start": 6.54,
+          "end": 6.7
+        },
+        {
+          "word": "khi",
+          "start": 6.7,
+          "end": 6.9
+        },
+        {
+          "word": "bạn",
+          "start": 6.9,
+          "end": 7.04
+        },
+        {
+          "word": "không",
+          "start": 7.04,
+          "end": 7.28
+        },
+        {
+          "word": "còn",
+          "start": 7.28,
+          "end": 7.5
+        },
+        {
+          "word": "chỉ",
+          "start": 7.5,
+          "end": 7.68
+        },
+        {
+          "word": "đạo.",
+          "start": 7.68,
+          "end": 7.9
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Greg Brockman nói thẳng — nhìn vấn đề mơ hồ, model tự figure out bước tiếp theo.",
+      "startSec": 8.34,
+      "endSec": 12.66,
+      "words": [
+        {
+          "word": "Greg",
+          "start": 8.34,
+          "end": 8.52
+        },
+        {
+          "word": "Brockman",
+          "start": 8.52,
+          "end": 8.96
+        },
+        {
+          "word": "nói",
+          "start": 8.96,
+          "end": 9.2
+        },
+        {
+          "word": "thẳng",
+          "start": 9.2,
+          "end": 9.42
+        },
+        {
+          "word": "—",
+          "start": 9.42,
+          "end": 9.56
+        },
+        {
+          "word": "nhìn",
+          "start": 9.56,
+          "end": 9.74
+        },
+        {
+          "word": "vấn",
+          "start": 9.74,
+          "end": 9.88
+        },
+        {
+          "word": "đề",
+          "start": 9.88,
+          "end": 10.14
+        },
+        {
+          "word": "mơ",
+          "start": 10.14,
+          "end": 10.3
+        },
+        {
+          "word": "hồ,",
+          "start": 10.62,
+          "end": 10.8
+        },
+        {
+          "word": "model",
+          "start": 10.8,
+          "end": 11.06
+        },
+        {
+          "word": "tự",
+          "start": 11.06,
+          "end": 11.24
+        },
+        {
+          "word": "figure",
+          "start": 11.24,
+          "end": 11.44
+        },
+        {
+          "word": "out",
+          "start": 11.44,
+          "end": 11.62
+        },
+        {
+          "word": "bước",
+          "start": 11.62,
+          "end": 11.8
+        },
+        {
+          "word": "tiếp",
+          "start": 11.94,
+          "end": 12.22
+        },
+        {
+          "word": "theo.",
+          "start": 12.52,
+          "end": 12.66
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Vậy nó tự làm được chuyện gì?",
+      "startSec": 12.66,
+      "endSec": 14.42,
+      "words": [
+        {
+          "word": "Vậy",
+          "start": 12.66,
+          "end": 12.78
+        },
+        {
+          "word": "nó",
+          "start": 12.78,
+          "end": 13.0
+        },
+        {
+          "word": "tự",
+          "start": 13.0,
+          "end": 13.16
+        },
+        {
+          "word": "làm",
+          "start": 13.16,
+          "end": 13.32
+        },
+        {
+          "word": "được",
+          "start": 13.32,
+          "end": 13.56
+        },
+        {
+          "word": "chuyện",
+          "start": 13.56,
+          "end": 13.76
+        },
+        {
+          "word": "gì?",
+          "start": 14.3,
+          "end": 14.42
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Coding, phân tích data, thao tác software, deep research online — đây là foundation cho cách dùng máy tính sắp tới.",
+      "startSec": 14.42,
+      "endSec": 19.34,
+      "words": [
+        {
+          "word": "Coding,",
+          "start": 14.42,
+          "end": 14.74
+        },
+        {
+          "word": "phân",
+          "start": 14.88,
+          "end": 15.0
+        },
+        {
+          "word": "tích",
+          "start": 15.0,
+          "end": 15.18
+        },
+        {
+          "word": "data,",
+          "start": 15.18,
+          "end": 15.34
+        },
+        {
+          "word": "thao",
+          "start": 15.34,
+          "end": 15.54
+        },
+        {
+          "word": "tác",
+          "start": 15.86,
+          "end": 15.94
+        },
+        {
+          "word": "software,",
+          "start": 15.94,
+          "end": 16.12
+        },
+        {
+          "word": "deep",
+          "start": 16.12,
+          "end": 16.34
+        },
+        {
+          "word": "research",
+          "start": 16.34,
+          "end": 16.5
+        },
+        {
+          "word": "online",
+          "start": 16.5,
+          "end": 16.68
+        },
+        {
+          "word": "—",
+          "start": 16.68,
+          "end": 17.02
+        },
+        {
+          "word": "đây",
+          "start": 17.02,
+          "end": 17.44
+        },
+        {
+          "word": "là",
+          "start": 17.8,
+          "end": 17.88
+        },
+        {
+          "word": "foundation",
+          "start": 17.88,
+          "end": 18.04
+        },
+        {
+          "word": "cho",
+          "start": 18.04,
+          "end": 18.22
+        },
+        {
+          "word": "cách",
+          "start": 18.22,
+          "end": 18.32
+        },
+        {
+          "word": "dùng",
+          "start": 18.32,
+          "end": 18.56
+        },
+        {
+          "word": "máy",
+          "start": 18.56,
+          "end": 18.78
+        },
+        {
+          "word": "tính",
+          "start": 18.78,
+          "end": 18.96
+        },
+        {
+          "word": "sắp",
+          "start": 18.96,
+          "end": 19.2
+        },
+        {
+          "word": "tới.",
+          "start": 19.2,
+          "end": 19.34
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Và câu hỏi đáng sợ hơn — một AI autonomous như vậy có an toàn không?",
+      "startSec": 19.52,
+      "endSec": 23.1,
+      "words": [
+        {
+          "word": "Và",
+          "start": 19.52,
+          "end": 19.7
+        },
+        {
+          "word": "câu",
+          "start": 19.7,
+          "end": 19.9
+        },
+        {
+          "word": "hỏi",
+          "start": 20.38,
+          "end": 20.6
+        },
+        {
+          "word": "đáng",
+          "start": 20.6,
+          "end": 20.8
+        },
+        {
+          "word": "sợ",
+          "start": 20.8,
+          "end": 21.0
+        },
+        {
+          "word": "hơn",
+          "start": 21.0,
+          "end": 21.18
+        },
+        {
+          "word": "—",
+          "start": 21.18,
+          "end": 21.34
+        },
+        {
+          "word": "một",
+          "start": 21.34,
+          "end": 21.56
+        },
+        {
+          "word": "AI",
+          "start": 21.56,
+          "end": 21.68
+        },
+        {
+          "word": "autonomous",
+          "start": 21.68,
+          "end": 22.0
+        },
+        {
+          "word": "như",
+          "start": 22.16,
+          "end": 22.3
+        },
+        {
+          "word": "vậy",
+          "start": 22.3,
+          "end": 22.46
+        },
+        {
+          "word": "có",
+          "start": 22.46,
+          "end": 22.6
+        },
+        {
+          "word": "an",
+          "start": 22.6,
+          "end": 22.76
+        },
+        {
+          "word": "toàn",
+          "start": 22.76,
+          "end": 22.88
+        },
+        {
+          "word": "không?",
+          "start": 22.88,
+          "end": 23.1
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Safety rating của OpenAI trả lời — GPT-5.5 vượt ngưỡng High cho cyber risk, cần red team bio và cyber rộng.",
+      "startSec": 23.26,
+      "endSec": 30.96,
+      "words": [
+        {
+          "word": "Safety",
+          "start": 23.26,
+          "end": 23.34
+        },
+        {
+          "word": "rating",
+          "start": 23.34,
+          "end": 23.5
+        },
+        {
+          "word": "của",
+          "start": 23.5,
+          "end": 23.7
+        },
+        {
+          "word": "OpenAI",
+          "start": 23.7,
+          "end": 23.88
+        },
+        {
+          "word": "trả",
+          "start": 24.28,
+          "end": 24.56
+        },
+        {
+          "word": "lời",
+          "start": 24.56,
+          "end": 24.66
+        },
+        {
+          "word": "—",
+          "start": 24.66,
+          "end": 24.8
+        },
+        {
+          "word": "GPT-5.5",
+          "start": 24.8,
+          "end": 25.02
+        },
+        {
+          "word": "vượt",
+          "start": 25.02,
+          "end": 25.22
+        },
+        {
+          "word": "ngưỡng",
+          "start": 25.22,
+          "end": 25.8
+        },
+        {
+          "word": "High",
+          "start": 25.8,
+          "end": 26.18
+        },
+        {
+          "word": "cho",
+          "start": 26.18,
+          "end": 26.38
+        },
+        {
+          "word": "cyber",
+          "start": 26.38,
+          "end": 26.92
+        },
+        {
+          "word": "risk,",
+          "start": 26.92,
+          "end": 27.26
+        },
+        {
+          "word": "cần",
+          "start": 27.62,
+          "end": 27.84
+        },
+        {
+          "word": "red",
+          "start": 27.84,
+          "end": 28.0
+        },
+        {
+          "word": "team",
+          "start": 28.0,
+          "end": 28.2
+        },
+        {
+          "word": "bio",
+          "start": 28.2,
+          "end": 28.4
+        },
+        {
+          "word": "và",
+          "start": 28.4,
+          "end": 28.96
+        },
+        {
+          "word": "cyber",
+          "start": 30.0,
+          "end": 30.14
+        },
+        {
+          "word": "rộng.",
+          "start": 30.14,
+          "end": 30.96
+        }
+      ],
+      "highlights": [
+        "OpenAI",
+        "cyber",
+        "red",
+        "team"
+      ]
+    },
+    {
+      "text": "Hôm nay bung cho ChatGPT Plus, Pro, Business, Enterprise và Codex — API very soon.",
+      "startSec": 31.16,
+      "endSec": 35.88,
+      "words": [
+        {
+          "word": "Hôm",
+          "start": 31.16,
+          "end": 31.34
+        },
+        {
+          "word": "nay",
+          "start": 31.34,
+          "end": 31.52
+        },
+        {
+          "word": "bung",
+          "start": 31.58,
+          "end": 31.74
+        },
+        {
+          "word": "cho",
+          "start": 31.74,
+          "end": 31.92
+        },
+        {
+          "word": "ChatGPT",
+          "start": 31.92,
+          "end": 32.14
+        },
+        {
+          "word": "Plus,",
+          "start": 32.14,
+          "end": 32.54
+        },
+        {
+          "word": "Pro,",
+          "start": 32.54,
+          "end": 32.92
+        },
+        {
+          "word": "Business,",
+          "start": 33.18,
+          "end": 33.32
+        },
+        {
+          "word": "Enterprise",
+          "start": 33.68,
+          "end": 33.92
+        },
+        {
+          "word": "và",
+          "start": 34.18,
+          "end": 34.72
+        },
+        {
+          "word": "Codex",
+          "start": 34.72,
+          "end": 34.92
+        },
+        {
+          "word": "—",
+          "start": 34.92,
+          "end": 35.14
+        },
+        {
+          "word": "API",
+          "start": 35.14,
+          "end": 35.26
+        },
+        {
+          "word": "very",
+          "start": 35.26,
+          "end": 35.5
+        },
+        {
+          "word": "soon.",
+          "start": 35.5,
+          "end": 35.88
+        }
+      ],
+      "highlights": [
+        "ChatGPT",
+        "Codex",
+        "API"
+      ]
+    },
+    {
+      "text": "Đây không còn là product release — AI lab đang ship tháng như startup ship feature.",
+      "startSec": 35.88,
+      "endSec": 40.16,
+      "words": [
+        {
+          "word": "Đây",
+          "start": 35.88,
+          "end": 36.02
+        },
+        {
+          "word": "không",
+          "start": 36.02,
+          "end": 36.2
+        },
+        {
+          "word": "còn",
+          "start": 36.74,
+          "end": 36.84
+        },
+        {
+          "word": "là",
+          "start": 36.84,
+          "end": 36.98
+        },
+        {
+          "word": "product",
+          "start": 36.98,
+          "end": 37.16
+        },
+        {
+          "word": "release",
+          "start": 37.16,
+          "end": 37.36
+        },
+        {
+          "word": "—",
+          "start": 37.36,
+          "end": 37.68
+        },
+        {
+          "word": "AI",
+          "start": 38.08,
+          "end": 38.3
+        },
+        {
+          "word": "lab",
+          "start": 38.3,
+          "end": 38.52
+        },
+        {
+          "word": "đang",
+          "start": 38.52,
+          "end": 38.7
+        },
+        {
+          "word": "ship",
+          "start": 38.7,
+          "end": 38.94
+        },
+        {
+          "word": "tháng",
+          "start": 38.94,
+          "end": 39.12
+        },
+        {
+          "word": "như",
+          "start": 39.12,
+          "end": 39.3
+        },
+        {
+          "word": "startup",
+          "start": 39.3,
+          "end": 39.56
+        },
+        {
+          "word": "ship",
+          "start": 39.56,
+          "end": 39.86
+        },
+        {
+          "word": "feature.",
+          "start": 39.86,
+          "end": 40.16
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Bạn bắt kịp hay bị bỏ lại?",
+      "startSec": 40.58,
+      "endSec": 41.72,
+      "words": [
+        {
+          "word": "Bạn",
+          "start": 40.58,
+          "end": 40.72
+        },
+        {
+          "word": "bắt",
+          "start": 40.72,
+          "end": 40.84
+        },
+        {
+          "word": "kịp",
+          "start": 40.84,
+          "end": 41.06
+        },
+        {
+          "word": "hay",
+          "start": 41.06,
+          "end": 41.24
+        },
+        {
+          "word": "bị",
+          "start": 41.24,
+          "end": 41.36
+        },
+        {
+          "word": "bỏ",
+          "start": 41.36,
+          "end": 41.52
+        },
+        {
+          "word": "lại?",
+          "start": 41.52,
+          "end": 41.72
+        }
+      ],
+      "highlights": []
+    }
+  ]
+}

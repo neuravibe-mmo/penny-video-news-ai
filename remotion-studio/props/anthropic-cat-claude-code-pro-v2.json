@@ -1,0 +1,1297 @@
+{
+  "audioPath": "media/anthropic-cat-claude-code-pro-v2.mp3",
+  "durationSeconds": 54.687,
+  "breakingLabel": "BREAKING NEWS",
+  "dateLabel": "22.04.2026",
+  "brandName": "THE AI FIRST",
+  "brandTagline": "AI Freedom Builders",
+  "tickerItems": [
+    "ANTHROPIC reverse — Claude Code quay lại Pro sau vài tiếng",
+    "Head of Growth: gói hiện tại không thiết kế cho agent chạy hàng giờ",
+    "Enterprise đã bị chuyển per-million-token từ trước",
+    "Pro đang xếp hàng tiếp theo — lần sau có thể không còn reverse",
+    "3 bước chuẩn bị: audit usage — hedge multi-model — tối ưu prompt"
+  ],
+  "scenes": [
+    {
+      "type": "title",
+      "startSec": 0.0,
+      "headline": "PRO CÒN AN TOÀN ĐẾN BAO GIỜ?",
+      "subheadline": "Anthropic reverse — nhưng chỉ tạm hoãn",
+      "badge": "— CẢNH BÁO —",
+      "endSec": 5.12
+    },
+    {
+      "type": "paper",
+      "startSec": 5.12,
+      "imagePath": "media/papers/anthropic-cat-claude-code-pro/claude-pricing.jpg",
+      "animMode": "zoom",
+      "zoomFrom": 1.05,
+      "zoomTo": 1.2,
+      "imageFitMode": "contain",
+      "endSec": 11.1
+    },
+    {
+      "type": "paper",
+      "startSec": 11.1,
+      "imagePath": "media/papers/anthropic-cat-claude-code-pro/Amol-Avasare.jpg",
+      "animMode": "zoom",
+      "zoomFrom": 1.03,
+      "zoomTo": 1.22,
+      "imageFitMode": "contain",
+      "endSec": 17.52
+    },
+    {
+      "type": "quote",
+      "startSec": 17.52,
+      "quote": "Usage has changed a lot — our current plans weren't built for this",
+      "attribution": "Amol Avasare — Head of Growth, Anthropic",
+      "endSec": 24.0
+    },
+    {
+      "type": "paper",
+      "startSec": 24.0,
+      "imagePath": "media/papers/anthropic-cat-claude-code-pro/pro-back.jpeg",
+      "animMode": "zoom",
+      "zoomFrom": 1.05,
+      "zoomTo": 1.2,
+      "imageFitMode": "contain",
+      "endSec": 28.92
+    },
+    {
+      "type": "text",
+      "startSec": 28.92,
+      "text": "1. Audit token usage trên dashboard\n2. Học Cursor, Aider, Codex làm backup\n3. Tối ưu prompt — đừng để agent chạy 6h khi 20 phút là đủ",
+      "emphasis": [
+        "Audit",
+        "backup",
+        "Tối ưu"
+      ],
+      "fontSize": 54,
+      "endSec": 41.18
+    },
+    {
+      "type": "text",
+      "startSec": 41.18,
+      "text": "Reverse lần này là ÂN HUỆ. Lần sau có thể KHÔNG CÒN.",
+      "emphasis": [
+        "ÂN HUỆ",
+        "KHÔNG CÒN"
+      ],
+      "fontSize": 72,
+      "endSec": 48.28
+    },
+    {
+      "type": "text",
+      "startSec": 48.28,
+      "text": "Comment AI — mình gửi file audit usage mẫu. Subscribe The AI First khi Pro đổi chính thức.",
+      "emphasis": [
+        "Comment AI",
+        "Subscribe"
+      ],
+      "fontSize": 58,
+      "endSec": 54.69
+    }
+  ],
+  "captions": [
+    {
+      "text": "Anthropic reverse rồi — Pro vẫn có Claude Code.",
+      "startSec": 0.0,
+      "endSec": 3.04,
+      "words": [
+        {
+          "word": "Anthropic",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "word": "reverse",
+          "start": 0.54,
+          "end": 1.12
+        },
+        {
+          "word": "rồi",
+          "start": 1.12,
+          "end": 1.32
+        },
+        {
+          "word": "—",
+          "start": 1.32,
+          "end": 1.66
+        },
+        {
+          "word": "Pro",
+          "start": 1.66,
+          "end": 1.9
+        },
+        {
+          "word": "vẫn",
+          "start": 1.9,
+          "end": 2.14
+        },
+        {
+          "word": "có",
+          "start": 2.14,
+          "end": 2.38
+        },
+        {
+          "word": "Claude",
+          "start": 2.38,
+          "end": 2.66
+        },
+        {
+          "word": "Code.",
+          "start": 2.66,
+          "end": 3.04
+        }
+      ],
+      "highlights": [
+        "Anthropic",
+        "reverse",
+        "Pro",
+        "Claude",
+        "Code"
+      ]
+    },
+    {
+      "text": "Nhưng bạn còn an toàn tới bao giờ?",
+      "startSec": 3.04,
+      "endSec": 5.12,
+      "words": [
+        {
+          "word": "Nhưng",
+          "start": 3.04,
+          "end": 3.24
+        },
+        {
+          "word": "bạn",
+          "start": 3.24,
+          "end": 3.46
+        },
+        {
+          "word": "còn",
+          "start": 3.46,
+          "end": 3.72
+        },
+        {
+          "word": "an",
+          "start": 3.72,
+          "end": 3.92
+        },
+        {
+          "word": "toàn",
+          "start": 3.92,
+          "end": 4.12
+        },
+        {
+          "word": "tới",
+          "start": 4.12,
+          "end": 4.32
+        },
+        {
+          "word": "bao",
+          "start": 4.32,
+          "end": 4.5
+        },
+        {
+          "word": "giờ?",
+          "start": 4.96,
+          "end": 5.12
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Hôm qua Anthropic thử bỏ Claude Code khỏi Pro, rồi rút lại.",
+      "startSec": 5.12,
+      "endSec": 8.76,
+      "words": [
+        {
+          "word": "Hôm",
+          "start": 5.12,
+          "end": 5.28
+        },
+        {
+          "word": "qua",
+          "start": 5.28,
+          "end": 5.82
+        },
+        {
+          "word": "Anthropic",
+          "start": 5.82,
+          "end": 6.06
+        },
+        {
+          "word": "thử",
+          "start": 6.06,
+          "end": 6.3
+        },
+        {
+          "word": "bỏ",
+          "start": 6.3,
+          "end": 6.58
+        },
+        {
+          "word": "Claude",
+          "start": 6.58,
+          "end": 6.88
+        },
+        {
+          "word": "Code",
+          "start": 6.88,
+          "end": 7.16
+        },
+        {
+          "word": "khỏi",
+          "start": 7.16,
+          "end": 7.42
+        },
+        {
+          "word": "Pro,",
+          "start": 7.86,
+          "end": 7.98
+        },
+        {
+          "word": "rồi",
+          "start": 7.98,
+          "end": 8.26
+        },
+        {
+          "word": "rút",
+          "start": 8.26,
+          "end": 8.4
+        },
+        {
+          "word": "lại.",
+          "start": 8.4,
+          "end": 8.76
+        }
+      ],
+      "highlights": [
+        "Anthropic",
+        "Claude",
+        "Code",
+        "Pro"
+      ]
+    },
+    {
+      "text": "Nhưng câu chuyện chưa kết thúc — chỉ tạm hoãn.",
+      "startSec": 8.76,
+      "endSec": 11.1,
+      "words": [
+        {
+          "word": "Nhưng",
+          "start": 8.76,
+          "end": 9.02
+        },
+        {
+          "word": "câu",
+          "start": 9.02,
+          "end": 9.14
+        },
+        {
+          "word": "chuyện",
+          "start": 9.14,
+          "end": 9.32
+        },
+        {
+          "word": "chưa",
+          "start": 9.32,
+          "end": 9.54
+        },
+        {
+          "word": "kết",
+          "start": 9.54,
+          "end": 9.7
+        },
+        {
+          "word": "thúc",
+          "start": 9.7,
+          "end": 9.88
+        },
+        {
+          "word": "—",
+          "start": 9.88,
+          "end": 10.18
+        },
+        {
+          "word": "chỉ",
+          "start": 10.18,
+          "end": 10.32
+        },
+        {
+          "word": "tạm",
+          "start": 10.66,
+          "end": 10.96
+        },
+        {
+          "word": "hoãn.",
+          "start": 10.96,
+          "end": 11.1
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Head of Growth Amol Avasare để lộ một câu: plans hiện tại không được thiết kế cho cách dùng mới.",
+      "startSec": 11.1,
+      "endSec": 16.54,
+      "words": [
+        {
+          "word": "Head",
+          "start": 11.1,
+          "end": 11.44
+        },
+        {
+          "word": "of",
+          "start": 11.44,
+          "end": 11.92
+        },
+        {
+          "word": "Growth",
+          "start": 11.92,
+          "end": 12.58
+        },
+        {
+          "word": "Amol",
+          "start": 12.58,
+          "end": 12.84
+        },
+        {
+          "word": "Avasare",
+          "start": 12.84,
+          "end": 12.98
+        },
+        {
+          "word": "để",
+          "start": 12.98,
+          "end": 13.18
+        },
+        {
+          "word": "lộ",
+          "start": 13.18,
+          "end": 13.52
+        },
+        {
+          "word": "một",
+          "start": 13.76,
+          "end": 13.9
+        },
+        {
+          "word": "câu:",
+          "start": 13.9,
+          "end": 14.06
+        },
+        {
+          "word": "plans",
+          "start": 14.06,
+          "end": 14.3
+        },
+        {
+          "word": "hiện",
+          "start": 14.3,
+          "end": 14.58
+        },
+        {
+          "word": "tại",
+          "start": 14.58,
+          "end": 14.74
+        },
+        {
+          "word": "không",
+          "start": 14.74,
+          "end": 15.0
+        },
+        {
+          "word": "được",
+          "start": 15.0,
+          "end": 15.12
+        },
+        {
+          "word": "thiết",
+          "start": 15.12,
+          "end": 15.28
+        },
+        {
+          "word": "kế",
+          "start": 15.28,
+          "end": 15.44
+        },
+        {
+          "word": "cho",
+          "start": 15.44,
+          "end": 15.7
+        },
+        {
+          "word": "cách",
+          "start": 15.7,
+          "end": 15.92
+        },
+        {
+          "word": "dùng",
+          "start": 16.26,
+          "end": 16.34
+        },
+        {
+          "word": "mới.",
+          "start": 16.34,
+          "end": 16.54
+        }
+      ],
+      "highlights": [
+        "Avasare"
+      ]
+    },
+    {
+      "text": "Nghĩa là sao?",
+      "startSec": 16.54,
+      "endSec": 17.52,
+      "words": [
+        {
+          "word": "Nghĩa",
+          "start": 16.54,
+          "end": 16.78
+        },
+        {
+          "word": "là",
+          "start": 17.26,
+          "end": 17.34
+        },
+        {
+          "word": "sao?",
+          "start": 17.34,
+          "end": 17.52
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Nghĩa là gói flat hai mươi đô không còn bền vững.",
+      "startSec": 17.52,
+      "endSec": 20.22,
+      "words": [
+        {
+          "word": "Nghĩa",
+          "start": 17.52,
+          "end": 17.76
+        },
+        {
+          "word": "là",
+          "start": 17.76,
+          "end": 17.98
+        },
+        {
+          "word": "gói",
+          "start": 17.98,
+          "end": 18.3
+        },
+        {
+          "word": "flat",
+          "start": 18.3,
+          "end": 18.52
+        },
+        {
+          "word": "hai",
+          "start": 18.52,
+          "end": 18.76
+        },
+        {
+          "word": "mươi",
+          "start": 18.76,
+          "end": 18.96
+        },
+        {
+          "word": "đô",
+          "start": 18.96,
+          "end": 19.16
+        },
+        {
+          "word": "không",
+          "start": 19.16,
+          "end": 19.36
+        },
+        {
+          "word": "còn",
+          "start": 19.68,
+          "end": 19.84
+        },
+        {
+          "word": "bền",
+          "start": 19.84,
+          "end": 20.04
+        },
+        {
+          "word": "vững.",
+          "start": 20.04,
+          "end": 20.22
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Mỗi agent bạn chạy hàng giờ là Anthropic đốt tiền theo.",
+      "startSec": 20.22,
+      "endSec": 24.0,
+      "words": [
+        {
+          "word": "Mỗi",
+          "start": 20.22,
+          "end": 20.46
+        },
+        {
+          "word": "agent",
+          "start": 20.46,
+          "end": 20.78
+        },
+        {
+          "word": "bạn",
+          "start": 20.78,
+          "end": 20.96
+        },
+        {
+          "word": "chạy",
+          "start": 20.96,
+          "end": 21.16
+        },
+        {
+          "word": "hàng",
+          "start": 21.16,
+          "end": 21.38
+        },
+        {
+          "word": "giờ",
+          "start": 21.38,
+          "end": 21.9
+        },
+        {
+          "word": "là",
+          "start": 21.9,
+          "end": 22.18
+        },
+        {
+          "word": "Anthropic",
+          "start": 22.18,
+          "end": 22.38
+        },
+        {
+          "word": "đốt",
+          "start": 22.38,
+          "end": 22.62
+        },
+        {
+          "word": "tiền",
+          "start": 23.14,
+          "end": 23.62
+        },
+        {
+          "word": "theo.",
+          "start": 23.62,
+          "end": 24.0
+        }
+      ],
+      "highlights": [
+        "agent",
+        "Anthropic"
+      ]
+    },
+    {
+      "text": "Enterprise đã bị chuyển sang per-million-token từ trước.",
+      "startSec": 24.0,
+      "endSec": 26.12,
+      "words": [
+        {
+          "word": "Enterprise",
+          "start": 24.0,
+          "end": 24.14
+        },
+        {
+          "word": "đã",
+          "start": 24.14,
+          "end": 24.38
+        },
+        {
+          "word": "bị",
+          "start": 24.38,
+          "end": 24.6
+        },
+        {
+          "word": "chuyển",
+          "start": 24.6,
+          "end": 25.16
+        },
+        {
+          "word": "sang",
+          "start": 25.16,
+          "end": 25.44
+        },
+        {
+          "word": "per-million-token",
+          "start": 25.44,
+          "end": 25.64
+        },
+        {
+          "word": "từ",
+          "start": 25.64,
+          "end": 25.84
+        },
+        {
+          "word": "trước.",
+          "start": 25.84,
+          "end": 26.12
+        }
+      ],
+      "highlights": [
+        "Enterprise",
+        "per-million-token"
+      ]
+    },
+    {
+      "text": "Pro đang xếp hàng tiếp theo.",
+      "startSec": 26.12,
+      "endSec": 27.56,
+      "words": [
+        {
+          "word": "Pro",
+          "start": 26.12,
+          "end": 26.5
+        },
+        {
+          "word": "đang",
+          "start": 26.5,
+          "end": 26.78
+        },
+        {
+          "word": "xếp",
+          "start": 26.78,
+          "end": 27.04
+        },
+        {
+          "word": "hàng",
+          "start": 27.04,
+          "end": 27.22
+        },
+        {
+          "word": "tiếp",
+          "start": 27.22,
+          "end": 27.42
+        },
+        {
+          "word": "theo.",
+          "start": 27.42,
+          "end": 27.56
+        }
+      ],
+      "highlights": [
+        "Pro"
+      ]
+    },
+    {
+      "text": "Vậy bạn phải làm gì ngay?",
+      "startSec": 27.56,
+      "endSec": 28.92,
+      "words": [
+        {
+          "word": "Vậy",
+          "start": 27.56,
+          "end": 27.72
+        },
+        {
+          "word": "bạn",
+          "start": 28.06,
+          "end": 28.2
+        },
+        {
+          "word": "phải",
+          "start": 28.2,
+          "end": 28.34
+        },
+        {
+          "word": "làm",
+          "start": 28.34,
+          "end": 28.56
+        },
+        {
+          "word": "gì",
+          "start": 28.56,
+          "end": 28.74
+        },
+        {
+          "word": "ngay?",
+          "start": 28.74,
+          "end": 28.92
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Ba việc cần làm tuần này.",
+      "startSec": 28.92,
+      "endSec": 30.66,
+      "words": [
+        {
+          "word": "Ba",
+          "start": 28.92,
+          "end": 29.14
+        },
+        {
+          "word": "việc",
+          "start": 29.14,
+          "end": 29.76
+        },
+        {
+          "word": "cần",
+          "start": 29.76,
+          "end": 29.96
+        },
+        {
+          "word": "làm",
+          "start": 29.96,
+          "end": 30.18
+        },
+        {
+          "word": "tuần",
+          "start": 30.18,
+          "end": 30.38
+        },
+        {
+          "word": "này.",
+          "start": 30.38,
+          "end": 30.66
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Một — audit token usage trên dashboard.",
+      "startSec": 30.66,
+      "endSec": 32.66,
+      "words": [
+        {
+          "word": "Một",
+          "start": 30.66,
+          "end": 30.84
+        },
+        {
+          "word": "—",
+          "start": 31.14,
+          "end": 31.28
+        },
+        {
+          "word": "audit",
+          "start": 31.28,
+          "end": 31.68
+        },
+        {
+          "word": "token",
+          "start": 31.68,
+          "end": 31.86
+        },
+        {
+          "word": "usage",
+          "start": 31.86,
+          "end": 32.02
+        },
+        {
+          "word": "trên",
+          "start": 32.02,
+          "end": 32.44
+        },
+        {
+          "word": "dashboard.",
+          "start": 32.44,
+          "end": 32.66
+        }
+      ],
+      "highlights": [
+        "token",
+        "dashboard"
+      ]
+    },
+    {
+      "text": "Hai — học Cursor, Aider, Codex làm backup plan.",
+      "startSec": 32.66,
+      "endSec": 36.2,
+      "words": [
+        {
+          "word": "Hai",
+          "start": 32.66,
+          "end": 33.06
+        },
+        {
+          "word": "—",
+          "start": 33.46,
+          "end": 33.58
+        },
+        {
+          "word": "học",
+          "start": 33.58,
+          "end": 33.72
+        },
+        {
+          "word": "Cursor,",
+          "start": 33.72,
+          "end": 33.94
+        },
+        {
+          "word": "Aider,",
+          "start": 33.94,
+          "end": 34.2
+        },
+        {
+          "word": "Codex",
+          "start": 34.52,
+          "end": 34.8
+        },
+        {
+          "word": "làm",
+          "start": 35.14,
+          "end": 35.52
+        },
+        {
+          "word": "backup",
+          "start": 35.52,
+          "end": 35.7
+        },
+        {
+          "word": "plan.",
+          "start": 35.7,
+          "end": 36.2
+        }
+      ],
+      "highlights": [
+        "Cursor",
+        "Aider",
+        "Codex"
+      ]
+    },
+    {
+      "text": "Ba — tối ưu prompt, đừng để agent chạy sáu tiếng khi hai mươi phút là đủ.",
+      "startSec": 36.2,
+      "endSec": 40.72,
+      "words": [
+        {
+          "word": "Ba",
+          "start": 36.2,
+          "end": 36.48
+        },
+        {
+          "word": "—",
+          "start": 36.82,
+          "end": 36.92
+        },
+        {
+          "word": "tối",
+          "start": 36.92,
+          "end": 37.12
+        },
+        {
+          "word": "ưu",
+          "start": 37.12,
+          "end": 37.36
+        },
+        {
+          "word": "prompt,",
+          "start": 37.36,
+          "end": 37.62
+        },
+        {
+          "word": "đừng",
+          "start": 38.12,
+          "end": 38.22
+        },
+        {
+          "word": "để",
+          "start": 38.22,
+          "end": 38.36
+        },
+        {
+          "word": "agent",
+          "start": 38.36,
+          "end": 38.6
+        },
+        {
+          "word": "chạy",
+          "start": 38.6,
+          "end": 38.78
+        },
+        {
+          "word": "sáu",
+          "start": 38.78,
+          "end": 39.12
+        },
+        {
+          "word": "tiếng",
+          "start": 39.12,
+          "end": 39.32
+        },
+        {
+          "word": "khi",
+          "start": 39.32,
+          "end": 39.68
+        },
+        {
+          "word": "hai",
+          "start": 39.68,
+          "end": 39.78
+        },
+        {
+          "word": "mươi",
+          "start": 39.78,
+          "end": 40.08
+        },
+        {
+          "word": "phút",
+          "start": 40.08,
+          "end": 40.38
+        },
+        {
+          "word": "là",
+          "start": 40.38,
+          "end": 40.5
+        },
+        {
+          "word": "đủ.",
+          "start": 40.5,
+          "end": 40.72
+        }
+      ],
+      "highlights": [
+        "prompt",
+        "agent"
+      ]
+    },
+    {
+      "text": "Reverse lần này là ân huệ Anthropic trao cho bạn.",
+      "startSec": 41.18,
+      "endSec": 43.78,
+      "words": [
+        {
+          "word": "Reverse",
+          "start": 41.18,
+          "end": 41.58
+        },
+        {
+          "word": "lần",
+          "start": 41.58,
+          "end": 41.82
+        },
+        {
+          "word": "này",
+          "start": 41.82,
+          "end": 42.02
+        },
+        {
+          "word": "là",
+          "start": 42.02,
+          "end": 42.22
+        },
+        {
+          "word": "ân",
+          "start": 42.22,
+          "end": 42.44
+        },
+        {
+          "word": "huệ",
+          "start": 42.44,
+          "end": 42.58
+        },
+        {
+          "word": "Anthropic",
+          "start": 42.58,
+          "end": 43.12
+        },
+        {
+          "word": "trao",
+          "start": 43.12,
+          "end": 43.4
+        },
+        {
+          "word": "cho",
+          "start": 43.4,
+          "end": 43.62
+        },
+        {
+          "word": "bạn.",
+          "start": 43.62,
+          "end": 43.78
+        }
+      ],
+      "highlights": [
+        "Reverse",
+        "Anthropic"
+      ]
+    },
+    {
+      "text": "Lần sau có thể không còn.",
+      "startSec": 44.12,
+      "endSec": 45.12,
+      "words": [
+        {
+          "word": "Lần",
+          "start": 44.12,
+          "end": 44.2
+        },
+        {
+          "word": "sau",
+          "start": 44.2,
+          "end": 44.36
+        },
+        {
+          "word": "có",
+          "start": 44.36,
+          "end": 44.52
+        },
+        {
+          "word": "thể",
+          "start": 44.52,
+          "end": 44.68
+        },
+        {
+          "word": "không",
+          "start": 44.68,
+          "end": 44.9
+        },
+        {
+          "word": "còn.",
+          "start": 44.9,
+          "end": 45.12
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Ai chuẩn bị trước — sống sót qua mọi đợt đổi giá.",
+      "startSec": 45.46,
+      "endSec": 48.28,
+      "words": [
+        {
+          "word": "Ai",
+          "start": 45.46,
+          "end": 45.56
+        },
+        {
+          "word": "chuẩn",
+          "start": 45.56,
+          "end": 45.74
+        },
+        {
+          "word": "bị",
+          "start": 45.74,
+          "end": 45.9
+        },
+        {
+          "word": "trước",
+          "start": 45.9,
+          "end": 46.12
+        },
+        {
+          "word": "—",
+          "start": 46.12,
+          "end": 46.32
+        },
+        {
+          "word": "sống",
+          "start": 46.32,
+          "end": 46.66
+        },
+        {
+          "word": "sót",
+          "start": 46.66,
+          "end": 46.82
+        },
+        {
+          "word": "qua",
+          "start": 46.82,
+          "end": 47.02
+        },
+        {
+          "word": "mọi",
+          "start": 47.02,
+          "end": 47.32
+        },
+        {
+          "word": "đợt",
+          "start": 47.32,
+          "end": 47.44
+        },
+        {
+          "word": "đổi",
+          "start": 47.44,
+          "end": 47.74
+        },
+        {
+          "word": "giá.",
+          "start": 48.14,
+          "end": 48.28
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Comment AI để mình gửi file audit usage mẫu.",
+      "startSec": 48.28,
+      "endSec": 50.88,
+      "words": [
+        {
+          "word": "Comment",
+          "start": 48.28,
+          "end": 48.42
+        },
+        {
+          "word": "AI",
+          "start": 48.42,
+          "end": 48.82
+        },
+        {
+          "word": "để",
+          "start": 48.82,
+          "end": 49.08
+        },
+        {
+          "word": "mình",
+          "start": 49.08,
+          "end": 49.24
+        },
+        {
+          "word": "gửi",
+          "start": 49.24,
+          "end": 49.56
+        },
+        {
+          "word": "file",
+          "start": 49.56,
+          "end": 49.7
+        },
+        {
+          "word": "audit",
+          "start": 49.7,
+          "end": 50.18
+        },
+        {
+          "word": "usage",
+          "start": 50.18,
+          "end": 50.54
+        },
+        {
+          "word": "mẫu.",
+          "start": 50.54,
+          "end": 50.88
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Subscribe The AI First để không bỏ lỡ khi Pro đổi chính thức.",
+      "startSec": 51.1,
+      "endSec": 54.5,
+      "words": [
+        {
+          "word": "Subscribe",
+          "start": 51.1,
+          "end": 51.32
+        },
+        {
+          "word": "The",
+          "start": 51.32,
+          "end": 51.92
+        },
+        {
+          "word": "AI",
+          "start": 51.92,
+          "end": 52.22
+        },
+        {
+          "word": "First",
+          "start": 52.22,
+          "end": 52.58
+        },
+        {
+          "word": "để",
+          "start": 52.58,
+          "end": 52.82
+        },
+        {
+          "word": "không",
+          "start": 52.82,
+          "end": 53.02
+        },
+        {
+          "word": "bỏ",
+          "start": 53.02,
+          "end": 53.16
+        },
+        {
+          "word": "lỡ",
+          "start": 53.16,
+          "end": 53.36
+        },
+        {
+          "word": "khi",
+          "start": 53.36,
+          "end": 53.54
+        },
+        {
+          "word": "Pro",
+          "start": 53.54,
+          "end": 53.8
+        },
+        {
+          "word": "đổi",
+          "start": 53.8,
+          "end": 54.1
+        },
+        {
+          "word": "chính",
+          "start": 54.1,
+          "end": 54.26
+        },
+        {
+          "word": "thức.",
+          "start": 54.26,
+          "end": 54.5
+        }
+      ],
+      "highlights": [
+        "Pro"
+      ]
+    }
+  ],
+  "accentColor": "#ff3333",
+  "pageCounter": true,
+  "totalPages": 8,
+  "footerText": "AI Freedom Builders",
+  "defaultCaptionPosition": 78,
+  "sceneTransition": {
+    "type": "flash",
+    "durationFrames": 10
+  },
+  "showProgressBar": true,
+  "progressBarPosition": "right",
+  "backgroundMusic": [
+    {
+      "audioPath": "media/bgm/Chase Velocity - FableForte - Cinematic.mp3",
+      "startSec": 0,
+      "endSec": 54.69,
+      "volume": 0.08,
+      "fadeInSec": 0.8,
+      "fadeOutSec": 2
+    }
+  ],
+  "soundEffects": [
+    {
+      "audioPath": "media/sfx/DUN DUN DUNNN.mp3",
+      "startSec": 0,
+      "volume": 0.4
+    },
+    {
+      "audioPath": "media/sfx/Wow.mp3",
+      "startSec": 24.0,
+      "volume": 0.45
+    },
+    {
+      "audioPath": "media/sfx/SUDDEN SUSPENSE.mp3",
+      "startSec": 41.18,
+      "volume": 0.35
+    }
+  ]
+}

@@ -1,0 +1,3053 @@
+{
+  "audioPath": "media/2026-04-28-openai-xoa-dieu-khoan-agi.mp3",
+  "durationSeconds": 146.472,
+  "breakingLabel": "BREAKING NEWS",
+  "dateLabel": "28.04.2026",
+  "brandName": "THE AI FIRST",
+  "brandTagline": "AI & Tech Watch",
+  "tickerItems": [
+    "OpenAI xóa điều khoản AGI khỏi hợp đồng Microsoft sáng 27/4",
+    "Cùng ngày bồi thẩm đoàn vụ Musk kiện Altman được chọn xong",
+    "Trần lợi nhuận 100x bay theo chuyển đổi sang PBC",
+    "Azure mất độc quyền — OpenAI bán trên AWS, Google, Oracle",
+    "Phiên liability kết thúc 21/5 tại tòa liên bang Oakland"
+  ],
+  "scenes": [
+    {
+      "type": "hero",
+      "startSec": 0.0,
+      "durationSec": 10.46,
+      "headline": "OPENAI XÓA ĐIỀU KHOẢN AGI",
+      "subheadline": "Đúng buổi sáng bồi thẩm đoàn vụ Musk kiện Altman được chọn xong",
+      "dateChip": "27.04.2026",
+      "emphasisWord": "AGI",
+      "logo": "openai"
+    },
+    {
+      "type": "question",
+      "startSec": 10.46,
+      "durationSec": 5.44,
+      "question": "Trùng hợp?",
+      "kicker": "TIMING"
+    },
+    {
+      "type": "leakList",
+      "startSec": 15.9,
+      "durationSec": 23.46,
+      "title": "3 lá chắn 2019",
+      "subtitle": "Để AGI phục vụ nhân loại — không phải một công ty",
+      "items": [
+        "Trần lợi nhuận 100x",
+        "Điều khoản AGI",
+        "Độc quyền Microsoft Azure",
+        "Sứ mệnh phi lợi nhuận",
+        "Quyền chấm dứt khi đạt AGI"
+      ]
+    },
+    {
+      "type": "attackChain",
+      "startSec": 39.36,
+      "durationSec": 28.54,
+      "title": "Cả 3 lá chắn đổ trong 1 thông cáo",
+      "nodes": [
+        {
+          "icon": "warning",
+          "label": "Trần 100x",
+          "sub": "Bay theo PBC"
+        },
+        {
+          "icon": "key",
+          "label": "AGI clause",
+          "sub": "Thay bằng mốc 2032"
+        },
+        {
+          "icon": "cloud",
+          "label": "Azure độc quyền",
+          "sub": "Sang non-exclusive"
+        },
+        {
+          "icon": "database",
+          "label": "PBC + 2032 + Multi-cloud",
+          "sub": "AWS · Google · Oracle",
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "startSec": 67.9,
+      "durationSec": 0.8,
+      "text": "Vấn đề là TIMING.",
+      "author": "The AI First",
+      "accent": "red"
+    },
+    {
+      "type": "quote",
+      "startSec": 68.7,
+      "durationSec": 17.34,
+      "text": "13 tỷ đô của Microsoft là điều kiện sống còn cho sứ mệnh.",
+      "author": "OpenAI",
+      "role": "Lập luận tại tòa Oakland",
+      "accent": "yellow"
+    },
+    {
+      "type": "marketListing",
+      "startSec": 86.04,
+      "durationSec": 15.08,
+      "source": "OPENAI FOUNDATION",
+      "actor": "Quỹ phi lợi nhuận PBC",
+      "price": "~$130B",
+      "disclaimer": "Cam kết $25B cho y tế & nghiên cứu"
+    },
+    {
+      "type": "question",
+      "startSec": 101.12,
+      "durationSec": 24.56,
+      "question": "Quỹ kiểm soát\ncó thay được\n3 lá chắn?",
+      "kicker": "PHIÊN TÒA 28/4"
+    },
+    {
+      "type": "hero",
+      "startSec": 125.68,
+      "durationSec": 12.3,
+      "headline": "NIỀM TIN KHÔNG KÝ ĐƯỢC",
+      "subheadline": "Bằng hợp đồng — chỉ bằng việc bạn theo dõi",
+      "emphasisWord": "NIỀM TIN"
+    },
+    {
+      "type": "cta",
+      "startSec": 137.98,
+      "durationSec": 8.49,
+      "prompt": "Phiên liability kết thúc 21/5.\nMỗi điều khoản nhỏ = bằng chứng mới.",
+      "brand": "THE AI FIRST",
+      "tagline": "Đăng ký để không bỏ lỡ"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Sáng 27/4, OpenAI âm thầm xóa điều khoản AGI khỏi hợp đồng với Microsoft.",
+      "startSec": 0.0,
+      "endSec": 4.52,
+      "words": [
+        {
+          "word": "Sáng",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "word": "27/4,",
+          "start": 0.32,
+          "end": 0.46
+        },
+        {
+          "word": "OpenAI",
+          "start": 0.46,
+          "end": 0.8
+        },
+        {
+          "word": "âm",
+          "start": 0.8,
+          "end": 1.1
+        },
+        {
+          "word": "thầm",
+          "start": 1.1,
+          "end": 1.34
+        },
+        {
+          "word": "xóa",
+          "start": 1.66,
+          "end": 2.22
+        },
+        {
+          "word": "điều",
+          "start": 2.22,
+          "end": 2.64
+        },
+        {
+          "word": "khoản",
+          "start": 2.64,
+          "end": 2.82
+        },
+        {
+          "word": "AGI",
+          "start": 2.82,
+          "end": 3.08
+        },
+        {
+          "word": "khỏi",
+          "start": 3.08,
+          "end": 3.16
+        },
+        {
+          "word": "hợp",
+          "start": 3.16,
+          "end": 3.42
+        },
+        {
+          "word": "đồng",
+          "start": 3.42,
+          "end": 3.86
+        },
+        {
+          "word": "với",
+          "start": 3.86,
+          "end": 4.18
+        },
+        {
+          "word": "Microsoft.",
+          "start": 4.18,
+          "end": 4.52
+        }
+      ],
+      "highlights": [
+        "OpenAI",
+        "AGI",
+        "Microsoft"
+      ]
+    },
+    {
+      "text": "Cùng ngày đó, cách hơn 4.500 km, bồi thẩm đoàn vụ Musk kiện Altman vừa được chọn xong.",
+      "startSec": 4.52,
+      "endSec": 10.46,
+      "words": [
+        {
+          "word": "Cùng",
+          "start": 4.52,
+          "end": 4.74
+        },
+        {
+          "word": "ngày",
+          "start": 4.74,
+          "end": 5.2
+        },
+        {
+          "word": "đó,",
+          "start": 5.74,
+          "end": 5.88
+        },
+        {
+          "word": "cách",
+          "start": 5.88,
+          "end": 5.96
+        },
+        {
+          "word": "hơn",
+          "start": 6.52,
+          "end": 6.62
+        },
+        {
+          "word": "4.500",
+          "start": 6.62,
+          "end": 6.76
+        },
+        {
+          "word": "km,",
+          "start": 6.76,
+          "end": 7.26
+        },
+        {
+          "word": "bồi",
+          "start": 7.26,
+          "end": 8.06
+        },
+        {
+          "word": "thẩm",
+          "start": 8.36,
+          "end": 8.44
+        },
+        {
+          "word": "đoàn",
+          "start": 8.44,
+          "end": 8.66
+        },
+        {
+          "word": "vụ",
+          "start": 8.66,
+          "end": 8.88
+        },
+        {
+          "word": "Musk",
+          "start": 8.88,
+          "end": 9.02
+        },
+        {
+          "word": "kiện",
+          "start": 9.02,
+          "end": 9.22
+        },
+        {
+          "word": "Altman",
+          "start": 9.22,
+          "end": 9.5
+        },
+        {
+          "word": "vừa",
+          "start": 9.5,
+          "end": 9.8
+        },
+        {
+          "word": "được",
+          "start": 9.8,
+          "end": 10.12
+        },
+        {
+          "word": "chọn",
+          "start": 10.12,
+          "end": 10.26
+        },
+        {
+          "word": "xong.",
+          "start": 10.26,
+          "end": 10.46
+        }
+      ],
+      "highlights": [
+        "4500",
+        "Musk",
+        "Altman"
+      ]
+    },
+    {
+      "text": "Trùng hợp?",
+      "startSec": 10.46,
+      "endSec": 11.24,
+      "words": [
+        {
+          "word": "Trùng",
+          "start": 10.46,
+          "end": 10.72
+        },
+        {
+          "word": "hợp?",
+          "start": 11.1,
+          "end": 11.24
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Mình không nghĩ vậy — và đây có thể là nước cờ pháp lý đắt nhất lịch sử Big Tech.",
+      "startSec": 11.24,
+      "endSec": 15.5,
+      "words": [
+        {
+          "word": "Mình",
+          "start": 11.24,
+          "end": 11.48
+        },
+        {
+          "word": "không",
+          "start": 11.7,
+          "end": 11.84
+        },
+        {
+          "word": "nghĩ",
+          "start": 11.84,
+          "end": 12.0
+        },
+        {
+          "word": "vậy",
+          "start": 12.0,
+          "end": 12.16
+        },
+        {
+          "word": "—",
+          "start": 12.16,
+          "end": 12.38
+        },
+        {
+          "word": "và",
+          "start": 12.38,
+          "end": 12.74
+        },
+        {
+          "word": "đây",
+          "start": 12.74,
+          "end": 12.94
+        },
+        {
+          "word": "có",
+          "start": 12.94,
+          "end": 13.1
+        },
+        {
+          "word": "thể",
+          "start": 13.1,
+          "end": 13.28
+        },
+        {
+          "word": "là",
+          "start": 13.28,
+          "end": 13.5
+        },
+        {
+          "word": "nước",
+          "start": 13.5,
+          "end": 13.68
+        },
+        {
+          "word": "cờ",
+          "start": 13.68,
+          "end": 13.9
+        },
+        {
+          "word": "pháp",
+          "start": 13.9,
+          "end": 14.14
+        },
+        {
+          "word": "lý",
+          "start": 14.14,
+          "end": 14.32
+        },
+        {
+          "word": "đắt",
+          "start": 14.32,
+          "end": 14.52
+        },
+        {
+          "word": "nhất",
+          "start": 14.52,
+          "end": 14.66
+        },
+        {
+          "word": "lịch",
+          "start": 14.66,
+          "end": 14.84
+        },
+        {
+          "word": "sử",
+          "start": 14.84,
+          "end": 15.06
+        },
+        {
+          "word": "Big",
+          "start": 15.06,
+          "end": 15.28
+        },
+        {
+          "word": "Tech.",
+          "start": 15.28,
+          "end": 15.5
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Năm 2019, khi OpenAI chuyển sang mô hình capped-profit, họ dựng 3 lá chắn để đảm bảo AGI nếu được tạo ra sẽ phục vụ nhân loại — không phải một công ty.",
+      "startSec": 15.9,
+      "endSec": 25.72,
+      "words": [
+        {
+          "word": "Năm",
+          "start": 15.9,
+          "end": 16.06
+        },
+        {
+          "word": "2019,",
+          "start": 16.06,
+          "end": 16.8
+        },
+        {
+          "word": "khi",
+          "start": 17.48,
+          "end": 18.16
+        },
+        {
+          "word": "OpenAI",
+          "start": 18.16,
+          "end": 18.5
+        },
+        {
+          "word": "chuyển",
+          "start": 18.5,
+          "end": 18.68
+        },
+        {
+          "word": "sang",
+          "start": 18.68,
+          "end": 18.86
+        },
+        {
+          "word": "mô",
+          "start": 18.86,
+          "end": 19.02
+        },
+        {
+          "word": "hình",
+          "start": 19.02,
+          "end": 19.3
+        },
+        {
+          "word": "capped-profit,",
+          "start": 19.3,
+          "end": 19.66
+        },
+        {
+          "word": "họ",
+          "start": 20.08,
+          "end": 20.18
+        },
+        {
+          "word": "dựng",
+          "start": 20.18,
+          "end": 20.42
+        },
+        {
+          "word": "3",
+          "start": 20.42,
+          "end": 20.58
+        },
+        {
+          "word": "lá",
+          "start": 20.58,
+          "end": 20.7
+        },
+        {
+          "word": "chắn",
+          "start": 20.7,
+          "end": 20.96
+        },
+        {
+          "word": "để",
+          "start": 20.96,
+          "end": 21.16
+        },
+        {
+          "word": "đảm",
+          "start": 21.16,
+          "end": 21.36
+        },
+        {
+          "word": "bảo",
+          "start": 21.36,
+          "end": 21.52
+        },
+        {
+          "word": "AGI",
+          "start": 21.52,
+          "end": 22.02
+        },
+        {
+          "word": "nếu",
+          "start": 22.02,
+          "end": 22.48
+        },
+        {
+          "word": "được",
+          "start": 22.48,
+          "end": 22.6
+        },
+        {
+          "word": "tạo",
+          "start": 22.6,
+          "end": 22.82
+        },
+        {
+          "word": "ra",
+          "start": 22.82,
+          "end": 22.98
+        },
+        {
+          "word": "sẽ",
+          "start": 22.98,
+          "end": 23.2
+        },
+        {
+          "word": "phục",
+          "start": 23.2,
+          "end": 23.34
+        },
+        {
+          "word": "vụ",
+          "start": 23.34,
+          "end": 23.5
+        },
+        {
+          "word": "nhân",
+          "start": 23.5,
+          "end": 23.66
+        },
+        {
+          "word": "loại",
+          "start": 23.66,
+          "end": 23.94
+        },
+        {
+          "word": "—",
+          "start": 23.94,
+          "end": 24.26
+        },
+        {
+          "word": "không",
+          "start": 24.26,
+          "end": 24.46
+        },
+        {
+          "word": "phải",
+          "start": 24.46,
+          "end": 24.64
+        },
+        {
+          "word": "một",
+          "start": 24.64,
+          "end": 24.8
+        },
+        {
+          "word": "công",
+          "start": 24.8,
+          "end": 25.06
+        },
+        {
+          "word": "ty.",
+          "start": 25.4,
+          "end": 25.72
+        }
+      ],
+      "highlights": [
+        "2019",
+        "OpenAI",
+        "3",
+        "AGI"
+      ]
+    },
+    {
+      "text": "Trần lợi nhuận 100x cho nhà đầu tư.",
+      "startSec": 25.72,
+      "endSec": 27.3,
+      "words": [
+        {
+          "word": "Trần",
+          "start": 25.72,
+          "end": 25.8
+        },
+        {
+          "word": "lợi",
+          "start": 25.8,
+          "end": 26.04
+        },
+        {
+          "word": "nhuận",
+          "start": 26.04,
+          "end": 26.22
+        },
+        {
+          "word": "100x",
+          "start": 26.22,
+          "end": 26.4
+        },
+        {
+          "word": "cho",
+          "start": 26.4,
+          "end": 26.64
+        },
+        {
+          "word": "nhà",
+          "start": 26.64,
+          "end": 26.76
+        },
+        {
+          "word": "đầu",
+          "start": 26.9,
+          "end": 27.04
+        },
+        {
+          "word": "tư.",
+          "start": 27.04,
+          "end": 27.3
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Điều khoản AGI cho hội đồng phi lợi nhuận quyền chấm dứt thỏa thuận với Microsoft khi đạt AGI.",
+      "startSec": 27.3,
+      "endSec": 32.48,
+      "words": [
+        {
+          "word": "Điều",
+          "start": 27.3,
+          "end": 27.82
+        },
+        {
+          "word": "khoản",
+          "start": 27.82,
+          "end": 28.08
+        },
+        {
+          "word": "AGI",
+          "start": 28.08,
+          "end": 28.48
+        },
+        {
+          "word": "cho",
+          "start": 28.48,
+          "end": 28.74
+        },
+        {
+          "word": "hội",
+          "start": 28.74,
+          "end": 28.94
+        },
+        {
+          "word": "đồng",
+          "start": 28.94,
+          "end": 29.06
+        },
+        {
+          "word": "phi",
+          "start": 29.06,
+          "end": 29.24
+        },
+        {
+          "word": "lợi",
+          "start": 29.24,
+          "end": 29.44
+        },
+        {
+          "word": "nhuận",
+          "start": 29.44,
+          "end": 29.56
+        },
+        {
+          "word": "quyền",
+          "start": 29.56,
+          "end": 29.82
+        },
+        {
+          "word": "chấm",
+          "start": 29.82,
+          "end": 30.02
+        },
+        {
+          "word": "dứt",
+          "start": 30.02,
+          "end": 30.16
+        },
+        {
+          "word": "thỏa",
+          "start": 30.16,
+          "end": 30.42
+        },
+        {
+          "word": "thuận",
+          "start": 30.42,
+          "end": 30.6
+        },
+        {
+          "word": "với",
+          "start": 30.6,
+          "end": 30.96
+        },
+        {
+          "word": "Microsoft",
+          "start": 30.96,
+          "end": 31.48
+        },
+        {
+          "word": "khi",
+          "start": 31.48,
+          "end": 31.86
+        },
+        {
+          "word": "đạt",
+          "start": 31.86,
+          "end": 32.0
+        },
+        {
+          "word": "AGI.",
+          "start": 32.0,
+          "end": 32.48
+        }
+      ],
+      "highlights": [
+        "AGI",
+        "Microsoft"
+      ]
+    },
+    {
+      "text": "Độc quyền Azure: mô hình OpenAI chỉ chạy trên hạ tầng Microsoft.",
+      "startSec": 32.94,
+      "endSec": 37.0,
+      "words": [
+        {
+          "word": "Độc",
+          "start": 32.94,
+          "end": 33.12
+        },
+        {
+          "word": "quyền",
+          "start": 33.12,
+          "end": 33.28
+        },
+        {
+          "word": "Azure:",
+          "start": 33.28,
+          "end": 33.56
+        },
+        {
+          "word": "mô",
+          "start": 33.56,
+          "end": 34.08
+        },
+        {
+          "word": "hình",
+          "start": 34.08,
+          "end": 34.24
+        },
+        {
+          "word": "OpenAI",
+          "start": 34.24,
+          "end": 34.84
+        },
+        {
+          "word": "chỉ",
+          "start": 34.84,
+          "end": 35.24
+        },
+        {
+          "word": "chạy",
+          "start": 35.24,
+          "end": 35.52
+        },
+        {
+          "word": "trên",
+          "start": 35.52,
+          "end": 35.64
+        },
+        {
+          "word": "hạ",
+          "start": 35.64,
+          "end": 35.82
+        },
+        {
+          "word": "tầng",
+          "start": 35.82,
+          "end": 36.02
+        },
+        {
+          "word": "Microsoft.",
+          "start": 36.02,
+          "end": 37.0
+        }
+      ],
+      "highlights": [
+        "Azure",
+        "OpenAI",
+        "Microsoft"
+      ]
+    },
+    {
+      "text": "Cả ba từng được xem là bất khả xâm phạm.",
+      "startSec": 37.0,
+      "endSec": 39.36,
+      "words": [
+        {
+          "word": "Cả",
+          "start": 37.0,
+          "end": 37.14
+        },
+        {
+          "word": "ba",
+          "start": 37.14,
+          "end": 37.26
+        },
+        {
+          "word": "từng",
+          "start": 37.26,
+          "end": 37.4
+        },
+        {
+          "word": "được",
+          "start": 37.4,
+          "end": 37.56
+        },
+        {
+          "word": "xem",
+          "start": 37.78,
+          "end": 37.94
+        },
+        {
+          "word": "là",
+          "start": 37.94,
+          "end": 38.14
+        },
+        {
+          "word": "bất",
+          "start": 38.14,
+          "end": 38.38
+        },
+        {
+          "word": "khả",
+          "start": 38.38,
+          "end": 38.6
+        },
+        {
+          "word": "xâm",
+          "start": 39.0,
+          "end": 39.2
+        },
+        {
+          "word": "phạm.",
+          "start": 39.2,
+          "end": 39.36
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Đến sáng 27/4/2026, cả ba lá chắn đều biến mất trong một thông cáo.",
+      "startSec": 39.36,
+      "endSec": 43.76,
+      "words": [
+        {
+          "word": "Đến",
+          "start": 39.36,
+          "end": 39.52
+        },
+        {
+          "word": "sáng",
+          "start": 39.52,
+          "end": 39.84
+        },
+        {
+          "word": "27/4/2026,",
+          "start": 39.84,
+          "end": 40.22
+        },
+        {
+          "word": "cả",
+          "start": 40.22,
+          "end": 40.48
+        },
+        {
+          "word": "ba",
+          "start": 40.62,
+          "end": 40.72
+        },
+        {
+          "word": "lá",
+          "start": 40.72,
+          "end": 41.54
+        },
+        {
+          "word": "chắn",
+          "start": 42.38,
+          "end": 42.52
+        },
+        {
+          "word": "đều",
+          "start": 42.52,
+          "end": 42.62
+        },
+        {
+          "word": "biến",
+          "start": 42.62,
+          "end": 42.76
+        },
+        {
+          "word": "mất",
+          "start": 42.76,
+          "end": 43.0
+        },
+        {
+          "word": "trong",
+          "start": 43.0,
+          "end": 43.2
+        },
+        {
+          "word": "một",
+          "start": 43.2,
+          "end": 43.42
+        },
+        {
+          "word": "thông",
+          "start": 43.42,
+          "end": 43.58
+        },
+        {
+          "word": "cáo.",
+          "start": 43.58,
+          "end": 43.76
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Trần 100x bay theo việc OpenAI chuyển sang Public Benefit Corporation.",
+      "startSec": 43.76,
+      "endSec": 46.76,
+      "words": [
+        {
+          "word": "Trần",
+          "start": 43.76,
+          "end": 43.94
+        },
+        {
+          "word": "100x",
+          "start": 43.94,
+          "end": 44.14
+        },
+        {
+          "word": "bay",
+          "start": 44.14,
+          "end": 44.44
+        },
+        {
+          "word": "theo",
+          "start": 44.74,
+          "end": 44.9
+        },
+        {
+          "word": "việc",
+          "start": 44.9,
+          "end": 45.06
+        },
+        {
+          "word": "OpenAI",
+          "start": 45.06,
+          "end": 45.22
+        },
+        {
+          "word": "chuyển",
+          "start": 45.22,
+          "end": 45.4
+        },
+        {
+          "word": "sang",
+          "start": 45.4,
+          "end": 45.62
+        },
+        {
+          "word": "Public",
+          "start": 45.62,
+          "end": 45.74
+        },
+        {
+          "word": "Benefit",
+          "start": 45.74,
+          "end": 45.94
+        },
+        {
+          "word": "Corporation.",
+          "start": 45.94,
+          "end": 46.76
+        }
+      ],
+      "highlights": [
+        "OpenAI"
+      ]
+    },
+    {
+      "text": "Điều khoản AGI bị xoá — thay bằng một mốc thời gian cứng: 2032.",
+      "startSec": 46.76,
+      "endSec": 51.28,
+      "words": [
+        {
+          "word": "Điều",
+          "start": 46.76,
+          "end": 47.14
+        },
+        {
+          "word": "khoản",
+          "start": 47.14,
+          "end": 47.32
+        },
+        {
+          "word": "AGI",
+          "start": 47.32,
+          "end": 47.56
+        },
+        {
+          "word": "bị",
+          "start": 47.56,
+          "end": 47.76
+        },
+        {
+          "word": "xoá",
+          "start": 47.76,
+          "end": 48.14
+        },
+        {
+          "word": "—",
+          "start": 48.14,
+          "end": 48.74
+        },
+        {
+          "word": "thay",
+          "start": 49.4,
+          "end": 49.68
+        },
+        {
+          "word": "bằng",
+          "start": 49.68,
+          "end": 50.04
+        },
+        {
+          "word": "một",
+          "start": 50.04,
+          "end": 50.26
+        },
+        {
+          "word": "mốc",
+          "start": 50.26,
+          "end": 50.6
+        },
+        {
+          "word": "thời",
+          "start": 50.6,
+          "end": 50.72
+        },
+        {
+          "word": "gian",
+          "start": 50.72,
+          "end": 50.9
+        },
+        {
+          "word": "cứng:",
+          "start": 50.9,
+          "end": 51.04
+        },
+        {
+          "word": "2032.",
+          "start": 51.04,
+          "end": 51.28
+        }
+      ],
+      "highlights": [
+        "AGI",
+        "2032"
+      ]
+    },
+    {
+      "text": "Độc quyền Azure chuyển sang non-exclusive, OpenAI tự do bán trên AWS, Google Cloud, Oracle.",
+      "startSec": 51.28,
+      "endSec": 56.78,
+      "words": [
+        {
+          "word": "Độc",
+          "start": 51.28,
+          "end": 51.42
+        },
+        {
+          "word": "quyền",
+          "start": 51.42,
+          "end": 51.62
+        },
+        {
+          "word": "Azure",
+          "start": 51.62,
+          "end": 51.86
+        },
+        {
+          "word": "chuyển",
+          "start": 52.16,
+          "end": 52.3
+        },
+        {
+          "word": "sang",
+          "start": 52.3,
+          "end": 52.44
+        },
+        {
+          "word": "non-exclusive,",
+          "start": 52.44,
+          "end": 52.58
+        },
+        {
+          "word": "OpenAI",
+          "start": 52.58,
+          "end": 53.22
+        },
+        {
+          "word": "tự",
+          "start": 53.22,
+          "end": 53.82
+        },
+        {
+          "word": "do",
+          "start": 53.82,
+          "end": 54.04
+        },
+        {
+          "word": "bán",
+          "start": 54.04,
+          "end": 54.32
+        },
+        {
+          "word": "trên",
+          "start": 54.32,
+          "end": 54.64
+        },
+        {
+          "word": "AWS,",
+          "start": 54.64,
+          "end": 54.82
+        },
+        {
+          "word": "Google",
+          "start": 54.82,
+          "end": 54.98
+        },
+        {
+          "word": "Cloud,",
+          "start": 54.98,
+          "end": 55.52
+        },
+        {
+          "word": "Oracle.",
+          "start": 55.52,
+          "end": 56.78
+        }
+      ],
+      "highlights": [
+        "Azure",
+        "OpenAI",
+        "AWS",
+        "Google",
+        "Oracle"
+      ]
+    },
+    {
+      "text": "Microsoft vẫn được chia phần trăm doanh thu đến 2030, nhưng giờ có trần — và không còn neo vào bất kỳ cột mốc công nghệ nào.",
+      "startSec": 56.78,
+      "endSec": 65.74,
+      "words": [
+        {
+          "word": "Microsoft",
+          "start": 56.78,
+          "end": 56.94
+        },
+        {
+          "word": "vẫn",
+          "start": 56.94,
+          "end": 57.18
+        },
+        {
+          "word": "được",
+          "start": 57.18,
+          "end": 57.32
+        },
+        {
+          "word": "chia",
+          "start": 57.32,
+          "end": 57.86
+        },
+        {
+          "word": "phần",
+          "start": 57.86,
+          "end": 58.0
+        },
+        {
+          "word": "trăm",
+          "start": 58.0,
+          "end": 58.42
+        },
+        {
+          "word": "doanh",
+          "start": 58.42,
+          "end": 58.74
+        },
+        {
+          "word": "thu",
+          "start": 59.12,
+          "end": 59.42
+        },
+        {
+          "word": "đến",
+          "start": 60.02,
+          "end": 60.38
+        },
+        {
+          "word": "2030,",
+          "start": 60.38,
+          "end": 60.8
+        },
+        {
+          "word": "nhưng",
+          "start": 60.8,
+          "end": 60.94
+        },
+        {
+          "word": "giờ",
+          "start": 60.94,
+          "end": 61.16
+        },
+        {
+          "word": "có",
+          "start": 61.16,
+          "end": 61.32
+        },
+        {
+          "word": "trần",
+          "start": 61.32,
+          "end": 61.54
+        },
+        {
+          "word": "—",
+          "start": 61.76,
+          "end": 61.92
+        },
+        {
+          "word": "và",
+          "start": 61.92,
+          "end": 62.16
+        },
+        {
+          "word": "không",
+          "start": 62.16,
+          "end": 63.12
+        },
+        {
+          "word": "còn",
+          "start": 63.68,
+          "end": 63.78
+        },
+        {
+          "word": "neo",
+          "start": 63.78,
+          "end": 64.0
+        },
+        {
+          "word": "vào",
+          "start": 64.0,
+          "end": 64.18
+        },
+        {
+          "word": "bất",
+          "start": 64.18,
+          "end": 64.46
+        },
+        {
+          "word": "kỳ",
+          "start": 64.46,
+          "end": 64.78
+        },
+        {
+          "word": "cột",
+          "start": 64.78,
+          "end": 64.96
+        },
+        {
+          "word": "mốc",
+          "start": 64.96,
+          "end": 65.18
+        },
+        {
+          "word": "công",
+          "start": 65.18,
+          "end": 65.4
+        },
+        {
+          "word": "nghệ",
+          "start": 65.4,
+          "end": 65.52
+        },
+        {
+          "word": "nào.",
+          "start": 65.52,
+          "end": 65.74
+        }
+      ],
+      "highlights": [
+        "Microsoft",
+        "2030"
+      ]
+    },
+    {
+      "text": "Vấn đề không nằm ở nội dung thỏa thuận.",
+      "startSec": 65.74,
+      "endSec": 67.9,
+      "words": [
+        {
+          "word": "Vấn",
+          "start": 65.74,
+          "end": 65.94
+        },
+        {
+          "word": "đề",
+          "start": 65.94,
+          "end": 66.12
+        },
+        {
+          "word": "không",
+          "start": 66.12,
+          "end": 66.38
+        },
+        {
+          "word": "nằm",
+          "start": 66.38,
+          "end": 66.56
+        },
+        {
+          "word": "ở",
+          "start": 66.56,
+          "end": 66.72
+        },
+        {
+          "word": "nội",
+          "start": 66.72,
+          "end": 66.96
+        },
+        {
+          "word": "dung",
+          "start": 67.5,
+          "end": 67.58
+        },
+        {
+          "word": "thỏa",
+          "start": 67.58,
+          "end": 67.72
+        },
+        {
+          "word": "thuận.",
+          "start": 67.72,
+          "end": 67.9
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Vấn đề là TIMING.",
+      "startSec": 67.9,
+      "endSec": 68.7,
+      "words": [
+        {
+          "word": "Vấn",
+          "start": 67.9,
+          "end": 68.2
+        },
+        {
+          "word": "đề",
+          "start": 68.2,
+          "end": 68.34
+        },
+        {
+          "word": "là",
+          "start": 68.34,
+          "end": 68.5
+        },
+        {
+          "word": "TIMING.",
+          "start": 68.5,
+          "end": 68.7
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Lập luận bào chữa cốt lõi của OpenAI tại tòa liên bang Oakland là: 13 tỷ đô của Microsoft là điều kiện sống còn cho sứ mệnh.",
+      "startSec": 68.7,
+      "endSec": 76.44,
+      "words": [
+        {
+          "word": "Lập",
+          "start": 68.7,
+          "end": 68.96
+        },
+        {
+          "word": "luận",
+          "start": 68.96,
+          "end": 69.12
+        },
+        {
+          "word": "bào",
+          "start": 69.38,
+          "end": 69.46
+        },
+        {
+          "word": "chữa",
+          "start": 69.46,
+          "end": 69.64
+        },
+        {
+          "word": "cốt",
+          "start": 69.64,
+          "end": 69.84
+        },
+        {
+          "word": "lõi",
+          "start": 69.84,
+          "end": 70.0
+        },
+        {
+          "word": "của",
+          "start": 70.0,
+          "end": 70.18
+        },
+        {
+          "word": "OpenAI",
+          "start": 70.6,
+          "end": 70.74
+        },
+        {
+          "word": "tại",
+          "start": 70.74,
+          "end": 70.88
+        },
+        {
+          "word": "tòa",
+          "start": 70.88,
+          "end": 71.0
+        },
+        {
+          "word": "liên",
+          "start": 71.0,
+          "end": 71.28
+        },
+        {
+          "word": "bang",
+          "start": 71.28,
+          "end": 71.36
+        },
+        {
+          "word": "Oakland",
+          "start": 71.58,
+          "end": 71.78
+        },
+        {
+          "word": "là:",
+          "start": 71.78,
+          "end": 72.5
+        },
+        {
+          "word": "13",
+          "start": 72.5,
+          "end": 72.88
+        },
+        {
+          "word": "tỷ",
+          "start": 72.88,
+          "end": 73.12
+        },
+        {
+          "word": "đô",
+          "start": 73.12,
+          "end": 73.32
+        },
+        {
+          "word": "của",
+          "start": 73.32,
+          "end": 73.4
+        },
+        {
+          "word": "Microsoft",
+          "start": 73.4,
+          "end": 73.82
+        },
+        {
+          "word": "là",
+          "start": 73.82,
+          "end": 74.12
+        },
+        {
+          "word": "điều",
+          "start": 74.32,
+          "end": 74.54
+        },
+        {
+          "word": "kiện",
+          "start": 74.54,
+          "end": 74.8
+        },
+        {
+          "word": "sống",
+          "start": 74.8,
+          "end": 74.96
+        },
+        {
+          "word": "còn",
+          "start": 74.96,
+          "end": 75.2
+        },
+        {
+          "word": "cho",
+          "start": 75.2,
+          "end": 75.72
+        },
+        {
+          "word": "sứ",
+          "start": 75.72,
+          "end": 76.1
+        },
+        {
+          "word": "mệnh.",
+          "start": 76.1,
+          "end": 76.44
+        }
+      ],
+      "highlights": [
+        "OpenAI",
+        "Oakland",
+        "13",
+        "Microsoft"
+      ]
+    },
+    {
+      "text": "Không có vốn đó, không có GPT-4, không có ChatGPT.",
+      "startSec": 76.44,
+      "endSec": 78.92,
+      "words": [
+        {
+          "word": "Không",
+          "start": 76.44,
+          "end": 76.64
+        },
+        {
+          "word": "có",
+          "start": 76.64,
+          "end": 76.84
+        },
+        {
+          "word": "vốn",
+          "start": 76.84,
+          "end": 77.1
+        },
+        {
+          "word": "đó,",
+          "start": 77.1,
+          "end": 77.3
+        },
+        {
+          "word": "không",
+          "start": 77.3,
+          "end": 77.44
+        },
+        {
+          "word": "có",
+          "start": 77.44,
+          "end": 77.92
+        },
+        {
+          "word": "GPT-4,",
+          "start": 77.92,
+          "end": 78.08
+        },
+        {
+          "word": "không",
+          "start": 78.08,
+          "end": 78.26
+        },
+        {
+          "word": "có",
+          "start": 78.26,
+          "end": 78.42
+        },
+        {
+          "word": "ChatGPT.",
+          "start": 78.8,
+          "end": 78.92
+        }
+      ],
+      "highlights": [
+        "GPT-4",
+        "ChatGPT"
+      ]
+    },
+    {
+      "text": "Nhưng nếu Microsoft cần thiết như vậy, tại sao lại tái cấu trúc toàn bộ quan hệ đúng vào buổi sáng vụ kiện ra bồi thẩm đoàn?",
+      "startSec": 78.92,
+      "endSec": 86.04,
+      "words": [
+        {
+          "word": "Nhưng",
+          "start": 78.92,
+          "end": 79.08
+        },
+        {
+          "word": "nếu",
+          "start": 79.08,
+          "end": 79.32
+        },
+        {
+          "word": "Microsoft",
+          "start": 79.32,
+          "end": 79.74
+        },
+        {
+          "word": "cần",
+          "start": 80.18,
+          "end": 80.26
+        },
+        {
+          "word": "thiết",
+          "start": 80.26,
+          "end": 80.46
+        },
+        {
+          "word": "như",
+          "start": 80.46,
+          "end": 80.64
+        },
+        {
+          "word": "vậy,",
+          "start": 80.64,
+          "end": 81.14
+        },
+        {
+          "word": "tại",
+          "start": 81.52,
+          "end": 81.66
+        },
+        {
+          "word": "sao",
+          "start": 81.66,
+          "end": 81.82
+        },
+        {
+          "word": "lại",
+          "start": 81.82,
+          "end": 82.28
+        },
+        {
+          "word": "tái",
+          "start": 82.28,
+          "end": 82.56
+        },
+        {
+          "word": "cấu",
+          "start": 82.56,
+          "end": 82.8
+        },
+        {
+          "word": "trúc",
+          "start": 82.9,
+          "end": 83.18
+        },
+        {
+          "word": "toàn",
+          "start": 83.44,
+          "end": 83.58
+        },
+        {
+          "word": "bộ",
+          "start": 83.58,
+          "end": 83.78
+        },
+        {
+          "word": "quan",
+          "start": 83.78,
+          "end": 83.92
+        },
+        {
+          "word": "hệ",
+          "start": 83.92,
+          "end": 84.12
+        },
+        {
+          "word": "đúng",
+          "start": 84.12,
+          "end": 84.32
+        },
+        {
+          "word": "vào",
+          "start": 84.32,
+          "end": 84.46
+        },
+        {
+          "word": "buổi",
+          "start": 84.46,
+          "end": 84.7
+        },
+        {
+          "word": "sáng",
+          "start": 84.7,
+          "end": 84.84
+        },
+        {
+          "word": "vụ",
+          "start": 84.84,
+          "end": 85.02
+        },
+        {
+          "word": "kiện",
+          "start": 85.02,
+          "end": 85.22
+        },
+        {
+          "word": "ra",
+          "start": 85.22,
+          "end": 85.48
+        },
+        {
+          "word": "bồi",
+          "start": 85.48,
+          "end": 85.64
+        },
+        {
+          "word": "thẩm",
+          "start": 85.64,
+          "end": 85.8
+        },
+        {
+          "word": "đoàn?",
+          "start": 85.8,
+          "end": 86.04
+        }
+      ],
+      "highlights": [
+        "Microsoft"
+      ]
+    },
+    {
+      "text": "OpenAI có lý lẽ riêng.",
+      "startSec": 86.04,
+      "endSec": 87.32,
+      "words": [
+        {
+          "word": "OpenAI",
+          "start": 86.04,
+          "end": 86.24
+        },
+        {
+          "word": "có",
+          "start": 86.24,
+          "end": 86.44
+        },
+        {
+          "word": "lý",
+          "start": 86.44,
+          "end": 86.68
+        },
+        {
+          "word": "lẽ",
+          "start": 86.68,
+          "end": 86.92
+        },
+        {
+          "word": "riêng.",
+          "start": 86.92,
+          "end": 87.32
+        }
+      ],
+      "highlights": [
+        "OpenAI"
+      ]
+    },
+    {
+      "text": "Quỹ phi lợi nhuận OpenAI Foundation vẫn kiểm soát PBC, đang nắm cổ phần khoảng 130 tỷ đô — biến nó thành một trong những tổ chức từ thiện giàu nhất hành tinh.",
+      "startSec": 87.88,
+      "endSec": 97.7,
+      "words": [
+        {
+          "word": "Quỹ",
+          "start": 87.88,
+          "end": 88.32
+        },
+        {
+          "word": "phi",
+          "start": 88.32,
+          "end": 88.64
+        },
+        {
+          "word": "lợi",
+          "start": 88.64,
+          "end": 88.78
+        },
+        {
+          "word": "nhuận",
+          "start": 88.78,
+          "end": 88.9
+        },
+        {
+          "word": "OpenAI",
+          "start": 88.9,
+          "end": 89.26
+        },
+        {
+          "word": "Foundation",
+          "start": 89.26,
+          "end": 89.64
+        },
+        {
+          "word": "vẫn",
+          "start": 89.64,
+          "end": 89.8
+        },
+        {
+          "word": "kiểm",
+          "start": 89.8,
+          "end": 90.02
+        },
+        {
+          "word": "soát",
+          "start": 90.02,
+          "end": 90.16
+        },
+        {
+          "word": "PBC,",
+          "start": 90.16,
+          "end": 90.86
+        },
+        {
+          "word": "đang",
+          "start": 91.16,
+          "end": 91.4
+        },
+        {
+          "word": "nắm",
+          "start": 91.4,
+          "end": 91.78
+        },
+        {
+          "word": "cổ",
+          "start": 91.78,
+          "end": 92.0
+        },
+        {
+          "word": "phần",
+          "start": 92.0,
+          "end": 92.26
+        },
+        {
+          "word": "khoảng",
+          "start": 92.26,
+          "end": 92.6
+        },
+        {
+          "word": "130",
+          "start": 93.18,
+          "end": 93.32
+        },
+        {
+          "word": "tỷ",
+          "start": 93.32,
+          "end": 93.58
+        },
+        {
+          "word": "đô",
+          "start": 93.78,
+          "end": 94.08
+        },
+        {
+          "word": "—",
+          "start": 94.08,
+          "end": 94.64
+        },
+        {
+          "word": "biến",
+          "start": 94.64,
+          "end": 94.96
+        },
+        {
+          "word": "nó",
+          "start": 94.96,
+          "end": 95.16
+        },
+        {
+          "word": "thành",
+          "start": 95.44,
+          "end": 95.52
+        },
+        {
+          "word": "một",
+          "start": 95.52,
+          "end": 95.68
+        },
+        {
+          "word": "trong",
+          "start": 95.68,
+          "end": 95.86
+        },
+        {
+          "word": "những",
+          "start": 95.86,
+          "end": 96.06
+        },
+        {
+          "word": "tổ",
+          "start": 96.06,
+          "end": 96.28
+        },
+        {
+          "word": "chức",
+          "start": 96.28,
+          "end": 96.4
+        },
+        {
+          "word": "từ",
+          "start": 96.4,
+          "end": 96.62
+        },
+        {
+          "word": "thiện",
+          "start": 96.62,
+          "end": 96.78
+        },
+        {
+          "word": "giàu",
+          "start": 96.78,
+          "end": 96.96
+        },
+        {
+          "word": "nhất",
+          "start": 96.96,
+          "end": 97.16
+        },
+        {
+          "word": "hành",
+          "start": 97.16,
+          "end": 97.42
+        },
+        {
+          "word": "tinh.",
+          "start": 97.42,
+          "end": 97.7
+        }
+      ],
+      "highlights": [
+        "OpenAI",
+        "PBC",
+        "130"
+      ]
+    },
+    {
+      "text": "Họ đã cam kết 25 tỷ đô cho y tế và nghiên cứu chữa bệnh.",
+      "startSec": 97.7,
+      "endSec": 101.12,
+      "words": [
+        {
+          "word": "Họ",
+          "start": 97.7,
+          "end": 98.0
+        },
+        {
+          "word": "đã",
+          "start": 98.24,
+          "end": 98.34
+        },
+        {
+          "word": "cam",
+          "start": 98.34,
+          "end": 98.5
+        },
+        {
+          "word": "kết",
+          "start": 98.5,
+          "end": 98.74
+        },
+        {
+          "word": "25",
+          "start": 98.74,
+          "end": 98.88
+        },
+        {
+          "word": "tỷ",
+          "start": 98.88,
+          "end": 99.1
+        },
+        {
+          "word": "đô",
+          "start": 99.1,
+          "end": 99.48
+        },
+        {
+          "word": "cho",
+          "start": 99.48,
+          "end": 99.68
+        },
+        {
+          "word": "y",
+          "start": 99.68,
+          "end": 99.86
+        },
+        {
+          "word": "tế",
+          "start": 99.86,
+          "end": 100.0
+        },
+        {
+          "word": "và",
+          "start": 100.0,
+          "end": 100.26
+        },
+        {
+          "word": "nghiên",
+          "start": 100.26,
+          "end": 100.5
+        },
+        {
+          "word": "cứu",
+          "start": 100.5,
+          "end": 100.74
+        },
+        {
+          "word": "chữa",
+          "start": 100.74,
+          "end": 100.98
+        },
+        {
+          "word": "bệnh.",
+          "start": 100.98,
+          "end": 101.12
+        }
+      ],
+      "highlights": [
+        "25"
+      ]
+    },
+    {
+      "text": "Câu hỏi đặt lên bàn bồi thẩm đoàn ngày 28/4: kiểm soát qua quỹ — có thay thế nổi 3 lá chắn hợp đồng đã tháo gỡ không?",
+      "startSec": 101.12,
+      "endSec": 107.78,
+      "words": [
+        {
+          "word": "Câu",
+          "start": 101.12,
+          "end": 101.34
+        },
+        {
+          "word": "hỏi",
+          "start": 101.34,
+          "end": 101.9
+        },
+        {
+          "word": "đặt",
+          "start": 101.9,
+          "end": 102.12
+        },
+        {
+          "word": "lên",
+          "start": 102.12,
+          "end": 102.32
+        },
+        {
+          "word": "bàn",
+          "start": 102.32,
+          "end": 102.42
+        },
+        {
+          "word": "bồi",
+          "start": 102.42,
+          "end": 102.66
+        },
+        {
+          "word": "thẩm",
+          "start": 102.84,
+          "end": 103.04
+        },
+        {
+          "word": "đoàn",
+          "start": 103.04,
+          "end": 103.26
+        },
+        {
+          "word": "ngày",
+          "start": 103.26,
+          "end": 103.44
+        },
+        {
+          "word": "28/4:",
+          "start": 103.44,
+          "end": 103.86
+        },
+        {
+          "word": "kiểm",
+          "start": 103.86,
+          "end": 104.14
+        },
+        {
+          "word": "soát",
+          "start": 104.14,
+          "end": 104.36
+        },
+        {
+          "word": "qua",
+          "start": 104.72,
+          "end": 104.86
+        },
+        {
+          "word": "quỹ",
+          "start": 104.86,
+          "end": 105.02
+        },
+        {
+          "word": "—",
+          "start": 105.02,
+          "end": 105.14
+        },
+        {
+          "word": "có",
+          "start": 105.14,
+          "end": 105.34
+        },
+        {
+          "word": "thay",
+          "start": 105.34,
+          "end": 105.62
+        },
+        {
+          "word": "thế",
+          "start": 105.62,
+          "end": 105.76
+        },
+        {
+          "word": "nổi",
+          "start": 105.76,
+          "end": 106.1
+        },
+        {
+          "word": "3",
+          "start": 106.1,
+          "end": 106.3
+        },
+        {
+          "word": "lá",
+          "start": 106.3,
+          "end": 106.44
+        },
+        {
+          "word": "chắn",
+          "start": 106.44,
+          "end": 106.6
+        },
+        {
+          "word": "hợp",
+          "start": 106.6,
+          "end": 106.78
+        },
+        {
+          "word": "đồng",
+          "start": 106.78,
+          "end": 107.02
+        },
+        {
+          "word": "đã",
+          "start": 107.02,
+          "end": 107.16
+        },
+        {
+          "word": "tháo",
+          "start": 107.16,
+          "end": 107.36
+        },
+        {
+          "word": "gỡ",
+          "start": 107.36,
+          "end": 107.58
+        },
+        {
+          "word": "không?",
+          "start": 107.58,
+          "end": 107.78
+        }
+      ],
+      "highlights": [
+        "3"
+      ]
+    },
+    {
+      "text": "Trong 26 cáo buộc Musk đệ trình năm 2024, chỉ còn 2 ra tòa: unjust enrichment và breach of charitable trust.",
+      "startSec": 107.78,
+      "endSec": 114.82,
+      "words": [
+        {
+          "word": "Trong",
+          "start": 107.78,
+          "end": 108.0
+        },
+        {
+          "word": "26",
+          "start": 108.44,
+          "end": 108.52
+        },
+        {
+          "word": "cáo",
+          "start": 108.52,
+          "end": 108.92
+        },
+        {
+          "word": "buộc",
+          "start": 108.92,
+          "end": 109.28
+        },
+        {
+          "word": "Musk",
+          "start": 109.28,
+          "end": 109.46
+        },
+        {
+          "word": "đệ",
+          "start": 109.46,
+          "end": 109.7
+        },
+        {
+          "word": "trình",
+          "start": 109.7,
+          "end": 109.92
+        },
+        {
+          "word": "năm",
+          "start": 109.92,
+          "end": 110.14
+        },
+        {
+          "word": "2024,",
+          "start": 110.14,
+          "end": 110.28
+        },
+        {
+          "word": "chỉ",
+          "start": 110.28,
+          "end": 110.86
+        },
+        {
+          "word": "còn",
+          "start": 111.7,
+          "end": 111.94
+        },
+        {
+          "word": "2",
+          "start": 111.94,
+          "end": 112.12
+        },
+        {
+          "word": "ra",
+          "start": 112.12,
+          "end": 112.36
+        },
+        {
+          "word": "tòa:",
+          "start": 112.36,
+          "end": 112.54
+        },
+        {
+          "word": "unjust",
+          "start": 112.54,
+          "end": 112.84
+        },
+        {
+          "word": "enrichment",
+          "start": 113.18,
+          "end": 113.28
+        },
+        {
+          "word": "và",
+          "start": 113.44,
+          "end": 113.66
+        },
+        {
+          "word": "breach",
+          "start": 113.66,
+          "end": 113.92
+        },
+        {
+          "word": "of",
+          "start": 113.92,
+          "end": 114.4
+        },
+        {
+          "word": "charitable",
+          "start": 114.4,
+          "end": 114.62
+        },
+        {
+          "word": "trust.",
+          "start": 114.62,
+          "end": 114.82
+        }
+      ],
+      "highlights": [
+        "26",
+        "Musk",
+        "2024",
+        "2"
+      ]
+    },
+    {
+      "text": "Cả hai đều xoay quanh đúng câu hỏi đó.",
+      "startSec": 114.82,
+      "endSec": 117.46,
+      "words": [
+        {
+          "word": "Cả",
+          "start": 114.82,
+          "end": 115.32
+        },
+        {
+          "word": "hai",
+          "start": 115.32,
+          "end": 115.84
+        },
+        {
+          "word": "đều",
+          "start": 116.14,
+          "end": 116.24
+        },
+        {
+          "word": "xoay",
+          "start": 116.24,
+          "end": 116.46
+        },
+        {
+          "word": "quanh",
+          "start": 116.46,
+          "end": 116.62
+        },
+        {
+          "word": "đúng",
+          "start": 116.62,
+          "end": 116.84
+        },
+        {
+          "word": "câu",
+          "start": 116.84,
+          "end": 117.06
+        },
+        {
+          "word": "hỏi",
+          "start": 117.06,
+          "end": 117.26
+        },
+        {
+          "word": "đó.",
+          "start": 117.26,
+          "end": 117.46
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Phiên liability kết thúc 21/5.",
+      "startSec": 117.46,
+      "endSec": 118.8,
+      "words": [
+        {
+          "word": "Phiên",
+          "start": 117.46,
+          "end": 117.62
+        },
+        {
+          "word": "liability",
+          "start": 117.62,
+          "end": 117.8
+        },
+        {
+          "word": "kết",
+          "start": 118.18,
+          "end": 118.32
+        },
+        {
+          "word": "thúc",
+          "start": 118.32,
+          "end": 118.46
+        },
+        {
+          "word": "21/5.",
+          "start": 118.46,
+          "end": 118.8
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Từ giờ đến đó, mỗi điều khoản nhỏ giữa OpenAI và Microsoft đều có thể trở thành bằng chứng trên bàn bồi thẩm.",
+      "startSec": 118.8,
+      "endSec": 125.68,
+      "words": [
+        {
+          "word": "Từ",
+          "start": 118.8,
+          "end": 119.14
+        },
+        {
+          "word": "giờ",
+          "start": 119.14,
+          "end": 119.28
+        },
+        {
+          "word": "đến",
+          "start": 119.28,
+          "end": 119.6
+        },
+        {
+          "word": "đó,",
+          "start": 119.6,
+          "end": 119.94
+        },
+        {
+          "word": "mỗi",
+          "start": 119.94,
+          "end": 120.12
+        },
+        {
+          "word": "điều",
+          "start": 120.5,
+          "end": 120.64
+        },
+        {
+          "word": "khoản",
+          "start": 120.64,
+          "end": 120.76
+        },
+        {
+          "word": "nhỏ",
+          "start": 120.76,
+          "end": 120.88
+        },
+        {
+          "word": "giữa",
+          "start": 120.88,
+          "end": 121.18
+        },
+        {
+          "word": "OpenAI",
+          "start": 121.5,
+          "end": 121.62
+        },
+        {
+          "word": "và",
+          "start": 121.62,
+          "end": 121.72
+        },
+        {
+          "word": "Microsoft",
+          "start": 121.72,
+          "end": 121.98
+        },
+        {
+          "word": "đều",
+          "start": 121.98,
+          "end": 122.16
+        },
+        {
+          "word": "có",
+          "start": 122.16,
+          "end": 122.4
+        },
+        {
+          "word": "thể",
+          "start": 122.4,
+          "end": 123.02
+        },
+        {
+          "word": "trở",
+          "start": 123.02,
+          "end": 123.44
+        },
+        {
+          "word": "thành",
+          "start": 123.44,
+          "end": 123.94
+        },
+        {
+          "word": "bằng",
+          "start": 123.94,
+          "end": 124.34
+        },
+        {
+          "word": "chứng",
+          "start": 124.34,
+          "end": 124.5
+        },
+        {
+          "word": "trên",
+          "start": 124.64,
+          "end": 124.88
+        },
+        {
+          "word": "bàn",
+          "start": 124.88,
+          "end": 125.0
+        },
+        {
+          "word": "bồi",
+          "start": 125.0,
+          "end": 125.26
+        },
+        {
+          "word": "thẩm.",
+          "start": 125.26,
+          "end": 125.68
+        }
+      ],
+      "highlights": [
+        "OpenAI",
+        "Microsoft"
+      ]
+    },
+    {
+      "text": "Bài học cho tụi mình — những người đang xây One Person Business bằng AI: khi cơ chế bảo vệ duy nhất nằm trong tay người khác, niềm tin không thể ký bằng hợp đồng.",
+      "startSec": 125.68,
+      "endSec": 133.84,
+      "words": [
+        {
+          "word": "Bài",
+          "start": 125.68,
+          "end": 125.88
+        },
+        {
+          "word": "học",
+          "start": 125.88,
+          "end": 126.1
+        },
+        {
+          "word": "cho",
+          "start": 126.1,
+          "end": 126.32
+        },
+        {
+          "word": "tụi",
+          "start": 126.32,
+          "end": 126.88
+        },
+        {
+          "word": "mình",
+          "start": 126.88,
+          "end": 127.0
+        },
+        {
+          "word": "—",
+          "start": 127.0,
+          "end": 127.2
+        },
+        {
+          "word": "những",
+          "start": 127.2,
+          "end": 127.38
+        },
+        {
+          "word": "người",
+          "start": 127.38,
+          "end": 127.62
+        },
+        {
+          "word": "đang",
+          "start": 127.82,
+          "end": 127.9
+        },
+        {
+          "word": "xây",
+          "start": 127.9,
+          "end": 128.12
+        },
+        {
+          "word": "One",
+          "start": 128.12,
+          "end": 128.28
+        },
+        {
+          "word": "Person",
+          "start": 128.28,
+          "end": 128.5
+        },
+        {
+          "word": "Business",
+          "start": 128.5,
+          "end": 128.62
+        },
+        {
+          "word": "bằng",
+          "start": 128.62,
+          "end": 128.86
+        },
+        {
+          "word": "AI:",
+          "start": 128.86,
+          "end": 129.08
+        },
+        {
+          "word": "khi",
+          "start": 129.08,
+          "end": 129.4
+        },
+        {
+          "word": "cơ",
+          "start": 129.4,
+          "end": 129.62
+        },
+        {
+          "word": "chế",
+          "start": 129.62,
+          "end": 129.88
+        },
+        {
+          "word": "bảo",
+          "start": 130.28,
+          "end": 130.38
+        },
+        {
+          "word": "vệ",
+          "start": 130.38,
+          "end": 130.58
+        },
+        {
+          "word": "duy",
+          "start": 130.58,
+          "end": 130.76
+        },
+        {
+          "word": "nhất",
+          "start": 130.76,
+          "end": 130.96
+        },
+        {
+          "word": "nằm",
+          "start": 130.96,
+          "end": 131.08
+        },
+        {
+          "word": "trong",
+          "start": 131.08,
+          "end": 131.28
+        },
+        {
+          "word": "tay",
+          "start": 131.28,
+          "end": 131.48
+        },
+        {
+          "word": "người",
+          "start": 131.48,
+          "end": 131.76
+        },
+        {
+          "word": "khác,",
+          "start": 131.76,
+          "end": 131.88
+        },
+        {
+          "word": "niềm",
+          "start": 131.88,
+          "end": 132.06
+        },
+        {
+          "word": "tin",
+          "start": 132.06,
+          "end": 132.18
+        },
+        {
+          "word": "không",
+          "start": 132.18,
+          "end": 132.42
+        },
+        {
+          "word": "thể",
+          "start": 132.78,
+          "end": 132.86
+        },
+        {
+          "word": "ký",
+          "start": 132.86,
+          "end": 133.04
+        },
+        {
+          "word": "bằng",
+          "start": 133.04,
+          "end": 133.22
+        },
+        {
+          "word": "hợp",
+          "start": 133.4,
+          "end": 133.66
+        },
+        {
+          "word": "đồng.",
+          "start": 133.66,
+          "end": 133.84
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Nó được kiểm chứng bằng việc bạn theo dõi ai đang cầm quyền — và họ làm gì với nó.",
+      "startSec": 133.84,
+      "endSec": 137.98,
+      "words": [
+        {
+          "word": "Nó",
+          "start": 133.84,
+          "end": 134.04
+        },
+        {
+          "word": "được",
+          "start": 134.04,
+          "end": 134.22
+        },
+        {
+          "word": "kiểm",
+          "start": 134.52,
+          "end": 134.66
+        },
+        {
+          "word": "chứng",
+          "start": 134.66,
+          "end": 134.74
+        },
+        {
+          "word": "bằng",
+          "start": 134.74,
+          "end": 134.92
+        },
+        {
+          "word": "việc",
+          "start": 134.92,
+          "end": 135.14
+        },
+        {
+          "word": "bạn",
+          "start": 135.14,
+          "end": 135.32
+        },
+        {
+          "word": "theo",
+          "start": 135.32,
+          "end": 135.44
+        },
+        {
+          "word": "dõi",
+          "start": 135.44,
+          "end": 135.68
+        },
+        {
+          "word": "ai",
+          "start": 135.68,
+          "end": 135.86
+        },
+        {
+          "word": "đang",
+          "start": 135.86,
+          "end": 136.16
+        },
+        {
+          "word": "cầm",
+          "start": 136.16,
+          "end": 136.32
+        },
+        {
+          "word": "quyền",
+          "start": 136.32,
+          "end": 136.46
+        },
+        {
+          "word": "—",
+          "start": 136.46,
+          "end": 136.7
+        },
+        {
+          "word": "và",
+          "start": 136.7,
+          "end": 136.94
+        },
+        {
+          "word": "họ",
+          "start": 136.94,
+          "end": 137.28
+        },
+        {
+          "word": "làm",
+          "start": 137.28,
+          "end": 137.44
+        },
+        {
+          "word": "gì",
+          "start": 137.44,
+          "end": 137.64
+        },
+        {
+          "word": "với",
+          "start": 137.64,
+          "end": 137.82
+        },
+        {
+          "word": "nó.",
+          "start": 137.82,
+          "end": 137.98
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Mình sẽ cập nhật diễn biến phiên tòa và phân tích tác động lên những AI tools tụi mình đang dùng hằng ngày.",
+      "startSec": 137.98,
+      "endSec": 143.5,
+      "words": [
+        {
+          "word": "Mình",
+          "start": 137.98,
+          "end": 138.18
+        },
+        {
+          "word": "sẽ",
+          "start": 138.78,
+          "end": 138.92
+        },
+        {
+          "word": "cập",
+          "start": 138.92,
+          "end": 139.1
+        },
+        {
+          "word": "nhật",
+          "start": 139.1,
+          "end": 139.3
+        },
+        {
+          "word": "diễn",
+          "start": 139.3,
+          "end": 139.48
+        },
+        {
+          "word": "biến",
+          "start": 139.48,
+          "end": 139.64
+        },
+        {
+          "word": "phiên",
+          "start": 139.64,
+          "end": 139.82
+        },
+        {
+          "word": "tòa",
+          "start": 139.82,
+          "end": 140.02
+        },
+        {
+          "word": "và",
+          "start": 140.02,
+          "end": 140.36
+        },
+        {
+          "word": "phân",
+          "start": 140.36,
+          "end": 140.58
+        },
+        {
+          "word": "tích",
+          "start": 140.58,
+          "end": 140.76
+        },
+        {
+          "word": "tác",
+          "start": 140.76,
+          "end": 140.94
+        },
+        {
+          "word": "động",
+          "start": 140.94,
+          "end": 141.06
+        },
+        {
+          "word": "lên",
+          "start": 141.06,
+          "end": 141.22
+        },
+        {
+          "word": "những",
+          "start": 141.22,
+          "end": 141.44
+        },
+        {
+          "word": "AI",
+          "start": 141.44,
+          "end": 141.62
+        },
+        {
+          "word": "tools",
+          "start": 141.88,
+          "end": 142.22
+        },
+        {
+          "word": "tụi",
+          "start": 142.48,
+          "end": 142.56
+        },
+        {
+          "word": "mình",
+          "start": 142.56,
+          "end": 142.74
+        },
+        {
+          "word": "đang",
+          "start": 142.74,
+          "end": 142.92
+        },
+        {
+          "word": "dùng",
+          "start": 142.92,
+          "end": 143.16
+        },
+        {
+          "word": "hằng",
+          "start": 143.16,
+          "end": 143.26
+        },
+        {
+          "word": "ngày.",
+          "start": 143.26,
+          "end": 143.5
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Đăng ký The AI First để không bỏ lỡ tin tức nhé.",
+      "startSec": 143.78,
+      "endSec": 146.22,
+      "words": [
+        {
+          "word": "Đăng",
+          "start": 143.78,
+          "end": 143.92
+        },
+        {
+          "word": "ký",
+          "start": 143.92,
+          "end": 144.1
+        },
+        {
+          "word": "The",
+          "start": 144.1,
+          "end": 144.26
+        },
+        {
+          "word": "AI",
+          "start": 144.26,
+          "end": 144.54
+        },
+        {
+          "word": "First",
+          "start": 144.54,
+          "end": 144.76
+        },
+        {
+          "word": "để",
+          "start": 144.76,
+          "end": 145.02
+        },
+        {
+          "word": "không",
+          "start": 145.02,
+          "end": 145.24
+        },
+        {
+          "word": "bỏ",
+          "start": 145.24,
+          "end": 145.38
+        },
+        {
+          "word": "lỡ",
+          "start": 145.38,
+          "end": 145.6
+        },
+        {
+          "word": "tin",
+          "start": 145.6,
+          "end": 145.78
+        },
+        {
+          "word": "tức",
+          "start": 145.78,
+          "end": 146.0
+        },
+        {
+          "word": "nhé.",
+          "start": 146.0,
+          "end": 146.22
+        }
+      ],
+      "highlights": []
+    }
+  ]
+}

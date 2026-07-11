@@ -1,0 +1,1099 @@
+{
+  "audioPath": "media/claude-mythos-vs-gpt55.mp3",
+  "durationSeconds": 49.752,
+  "breakingLabel": "BREAKING NEWS",
+  "dateLabel": "24.04.2026",
+  "brandName": "THE AI FIRST",
+  "brandTagline": "AI & Tech Watch",
+  "tickerItems": [
+    "GPT-5.5 LAUNCHED TO CHATGPT USERS",
+    "CLAUDE MYTHOS LOCKED TO 40 COMPANIES",
+    "VALS AI: CLAUDE > GPT-5.5",
+    "OPENAI STAGED RELEASE STRATEGY",
+    "CYBERSECURITY DEBATE: OPEN VS CLOSED"
+  ],
+  "scenes": [
+    {
+      "type": "hero",
+      "startSec": 0.0,
+      "durationSec": 3.3,
+      "headline": "CLAUDE MYTHOS GATED",
+      "subheadline": "OpenAI mở cho trăm triệu user — Anthropic chỉ cho 40 công ty",
+      "dateChip": "24.04.2026 • CYBERSECURITY",
+      "emphasisWord": "GATED",
+      "logo": "anthropic"
+    },
+    {
+      "type": "stat",
+      "startSec": 3.3,
+      "durationSec": 3.64,
+      "value": "40",
+      "label": "Số công ty được dùng Claude Mythos",
+      "subLabel": "APPLE • AMAZON • MICROSOFT • GOOGLE",
+      "color": "red"
+    },
+    {
+      "type": "question",
+      "startSec": 6.94,
+      "durationSec": 1.42,
+      "question": "Tại sao Anthropic\ngiấu Claude Mythos?",
+      "kicker": "LAYER 1"
+    },
+    {
+      "type": "attackChain",
+      "startSec": 8.36,
+      "durationSec": 6.72,
+      "title": "AI code generation đổi cuộc chơi",
+      "nodes": [
+        {
+          "icon": "agent",
+          "label": "AI Code Gen",
+          "sub": "Nhanh hơn dev junior"
+        },
+        {
+          "icon": "warning",
+          "label": "Tìm Vulnerability",
+          "sub": "Zero-day faster",
+          "highlight": true
+        },
+        {
+          "icon": "lock",
+          "label": "Defender",
+          "sub": "Patch trước"
+        },
+        {
+          "icon": "hacker",
+          "label": "Attacker",
+          "sub": "Exploit trước"
+        }
+      ]
+    },
+    {
+      "type": "leakList",
+      "startSec": 15.08,
+      "durationSec": 6.44,
+      "title": "Ai được cầm Claude Mythos?",
+      "subtitle": "Critical infrastructure only:",
+      "items": [
+        "Apple",
+        "Amazon",
+        "Microsoft",
+        "Google",
+        "Vài công ty cybersecurity",
+        "...còn lại: locked out"
+      ]
+    },
+    {
+      "type": "quote",
+      "startSec": 21.52,
+      "durationSec": 3.28,
+      "text": "Không phổ cập rộng = nguy cơ bảo mật LỚN HƠN — vì ít bên phòng thủ hơn.",
+      "author": "Cybersecurity experts",
+      "role": "Phản biện chiến lược Anthropic",
+      "accent": "yellow"
+    },
+    {
+      "type": "marketListing",
+      "startSec": 24.8,
+      "durationSec": 6.38,
+      "source": "VALS AI BENCHMARK",
+      "actor": "Claude Mythos vs GPT-5.5",
+      "price": "CLAUDE MẠNH HƠN",
+      "disclaimer": "Nhưng chỉ 40 công ty có — OpenAI mở cho hàng trăm triệu user"
+    },
+    {
+      "type": "question",
+      "startSec": 31.18,
+      "durationSec": 10.8,
+      "question": "Ai cầm AI mạnh nhất trước\n— người đó định đoạt cybersecurity?",
+      "kicker": "PAYOFF"
+    },
+    {
+      "type": "cta",
+      "startSec": 41.98,
+      "durationSec": 7.77,
+      "prompt": "Bạn team Anthropic hay OpenAI?\nComment lý do — mình phân tích theo góc One Person Business.",
+      "brand": "THE AI FIRST",
+      "tagline": "Subscribe để xem các case AI tiếp theo"
+    }
+  ],
+  "captions": [
+    {
+      "text": "OpenAI vừa mở GPT-5.5 cho hàng trăm triệu user ChatGPT.",
+      "startSec": 0.0,
+      "endSec": 3.3,
+      "words": [
+        {
+          "word": "OpenAI",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": "vừa",
+          "start": 0.42,
+          "end": 0.74
+        },
+        {
+          "word": "mở",
+          "start": 1.14,
+          "end": 1.28
+        },
+        {
+          "word": "GPT-5.5",
+          "start": 1.38,
+          "end": 1.54
+        },
+        {
+          "word": "cho",
+          "start": 1.54,
+          "end": 1.68
+        },
+        {
+          "word": "hàng",
+          "start": 1.68,
+          "end": 2.02
+        },
+        {
+          "word": "trăm",
+          "start": 2.02,
+          "end": 2.4
+        },
+        {
+          "word": "triệu",
+          "start": 2.4,
+          "end": 2.58
+        },
+        {
+          "word": "user",
+          "start": 2.58,
+          "end": 2.72
+        },
+        {
+          "word": "ChatGPT.",
+          "start": 2.96,
+          "end": 3.3
+        }
+      ],
+      "highlights": [
+        "OpenAI",
+        "ChatGPT"
+      ]
+    },
+    {
+      "text": "Còn Anthropic thì giấu Claude Mythos, chỉ cho 40 công ty dùng.",
+      "startSec": 3.3,
+      "endSec": 6.94,
+      "words": [
+        {
+          "word": "Còn",
+          "start": 3.3,
+          "end": 3.48
+        },
+        {
+          "word": "Anthropic",
+          "start": 3.48,
+          "end": 3.72
+        },
+        {
+          "word": "thì",
+          "start": 3.72,
+          "end": 4.16
+        },
+        {
+          "word": "giấu",
+          "start": 4.16,
+          "end": 4.4
+        },
+        {
+          "word": "Claude",
+          "start": 4.98,
+          "end": 5.24
+        },
+        {
+          "word": "Mythos,",
+          "start": 5.24,
+          "end": 5.44
+        },
+        {
+          "word": "chỉ",
+          "start": 5.44,
+          "end": 5.62
+        },
+        {
+          "word": "cho",
+          "start": 5.62,
+          "end": 5.76
+        },
+        {
+          "word": "40",
+          "start": 5.76,
+          "end": 5.92
+        },
+        {
+          "word": "công",
+          "start": 5.92,
+          "end": 6.12
+        },
+        {
+          "word": "ty",
+          "start": 6.52,
+          "end": 6.7
+        },
+        {
+          "word": "dùng.",
+          "start": 6.7,
+          "end": 6.94
+        }
+      ],
+      "highlights": [
+        "Anthropic",
+        "Claude",
+        "Mythos",
+        "40"
+      ]
+    },
+    {
+      "text": "Tại sao ngược đời vậy?",
+      "startSec": 6.94,
+      "endSec": 8.36,
+      "words": [
+        {
+          "word": "Tại",
+          "start": 6.94,
+          "end": 7.16
+        },
+        {
+          "word": "sao",
+          "start": 7.16,
+          "end": 7.3
+        },
+        {
+          "word": "ngược",
+          "start": 7.3,
+          "end": 7.6
+        },
+        {
+          "word": "đời",
+          "start": 7.6,
+          "end": 7.9
+        },
+        {
+          "word": "vậy?",
+          "start": 8.12,
+          "end": 8.36
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Vì AI giờ tìm lỗ hổng bảo mật nhanh hơn cả dev junior — và Anthropic sợ hacker khai thác trước khi defender kịp vá.",
+      "startSec": 8.36,
+      "endSec": 15.08,
+      "words": [
+        {
+          "word": "Vì",
+          "start": 8.36,
+          "end": 8.54
+        },
+        {
+          "word": "AI",
+          "start": 8.54,
+          "end": 8.7
+        },
+        {
+          "word": "giờ",
+          "start": 9.24,
+          "end": 9.38
+        },
+        {
+          "word": "tìm",
+          "start": 9.38,
+          "end": 9.48
+        },
+        {
+          "word": "lỗ",
+          "start": 9.48,
+          "end": 9.76
+        },
+        {
+          "word": "hổng",
+          "start": 10.06,
+          "end": 10.18
+        },
+        {
+          "word": "bảo",
+          "start": 10.18,
+          "end": 10.38
+        },
+        {
+          "word": "mật",
+          "start": 10.38,
+          "end": 10.54
+        },
+        {
+          "word": "nhanh",
+          "start": 10.54,
+          "end": 10.76
+        },
+        {
+          "word": "hơn",
+          "start": 10.76,
+          "end": 10.96
+        },
+        {
+          "word": "cả",
+          "start": 10.96,
+          "end": 11.14
+        },
+        {
+          "word": "dev",
+          "start": 11.44,
+          "end": 11.62
+        },
+        {
+          "word": "junior",
+          "start": 11.62,
+          "end": 11.78
+        },
+        {
+          "word": "—",
+          "start": 11.78,
+          "end": 12.06
+        },
+        {
+          "word": "và",
+          "start": 12.06,
+          "end": 12.64
+        },
+        {
+          "word": "Anthropic",
+          "start": 12.64,
+          "end": 13.16
+        },
+        {
+          "word": "sợ",
+          "start": 13.16,
+          "end": 13.32
+        },
+        {
+          "word": "hacker",
+          "start": 13.48,
+          "end": 13.6
+        },
+        {
+          "word": "khai",
+          "start": 13.6,
+          "end": 13.8
+        },
+        {
+          "word": "thác",
+          "start": 13.8,
+          "end": 13.98
+        },
+        {
+          "word": "trước",
+          "start": 13.98,
+          "end": 14.2
+        },
+        {
+          "word": "khi",
+          "start": 14.2,
+          "end": 14.38
+        },
+        {
+          "word": "defender",
+          "start": 14.38,
+          "end": 14.54
+        },
+        {
+          "word": "kịp",
+          "start": 14.68,
+          "end": 14.88
+        },
+        {
+          "word": "vá.",
+          "start": 14.88,
+          "end": 15.08
+        }
+      ],
+      "highlights": [
+        "AI",
+        "Anthropic"
+      ]
+    },
+    {
+      "text": "Nhưng nếu chỉ 40 công ty có tool xịn nhất — thì hàng triệu doanh nghiệp còn lại lấy gì phòng thủ?",
+      "startSec": 15.08,
+      "endSec": 21.28,
+      "words": [
+        {
+          "word": "Nhưng",
+          "start": 15.08,
+          "end": 15.28
+        },
+        {
+          "word": "nếu",
+          "start": 15.78,
+          "end": 16.02
+        },
+        {
+          "word": "chỉ",
+          "start": 16.02,
+          "end": 16.22
+        },
+        {
+          "word": "40",
+          "start": 16.22,
+          "end": 16.38
+        },
+        {
+          "word": "công",
+          "start": 16.62,
+          "end": 16.84
+        },
+        {
+          "word": "ty",
+          "start": 16.84,
+          "end": 17.06
+        },
+        {
+          "word": "có",
+          "start": 17.06,
+          "end": 17.3
+        },
+        {
+          "word": "tool",
+          "start": 17.3,
+          "end": 17.56
+        },
+        {
+          "word": "xịn",
+          "start": 17.56,
+          "end": 17.72
+        },
+        {
+          "word": "nhất",
+          "start": 17.72,
+          "end": 17.92
+        },
+        {
+          "word": "—",
+          "start": 18.22,
+          "end": 18.38
+        },
+        {
+          "word": "thì",
+          "start": 18.38,
+          "end": 18.62
+        },
+        {
+          "word": "hàng",
+          "start": 18.62,
+          "end": 18.82
+        },
+        {
+          "word": "triệu",
+          "start": 18.82,
+          "end": 19.0
+        },
+        {
+          "word": "doanh",
+          "start": 19.0,
+          "end": 19.24
+        },
+        {
+          "word": "nghiệp",
+          "start": 19.24,
+          "end": 19.4
+        },
+        {
+          "word": "còn",
+          "start": 19.58,
+          "end": 19.78
+        },
+        {
+          "word": "lại",
+          "start": 19.78,
+          "end": 20.04
+        },
+        {
+          "word": "lấy",
+          "start": 20.04,
+          "end": 20.26
+        },
+        {
+          "word": "gì",
+          "start": 20.78,
+          "end": 20.86
+        },
+        {
+          "word": "phòng",
+          "start": 20.86,
+          "end": 21.06
+        },
+        {
+          "word": "thủ?",
+          "start": 21.06,
+          "end": 21.28
+        }
+      ],
+      "highlights": [
+        "40"
+      ]
+    },
+    {
+      "text": "Đây chính là tâm điểm debate: closed hay open mới an toàn hơn?",
+      "startSec": 21.52,
+      "endSec": 24.8,
+      "words": [
+        {
+          "word": "Đây",
+          "start": 21.52,
+          "end": 21.68
+        },
+        {
+          "word": "chính",
+          "start": 21.68,
+          "end": 21.82
+        },
+        {
+          "word": "là",
+          "start": 21.82,
+          "end": 22.02
+        },
+        {
+          "word": "tâm",
+          "start": 22.24,
+          "end": 22.38
+        },
+        {
+          "word": "điểm",
+          "start": 22.38,
+          "end": 22.52
+        },
+        {
+          "word": "debate:",
+          "start": 22.52,
+          "end": 22.62
+        },
+        {
+          "word": "closed",
+          "start": 22.78,
+          "end": 23.08
+        },
+        {
+          "word": "hay",
+          "start": 23.08,
+          "end": 23.32
+        },
+        {
+          "word": "open",
+          "start": 23.32,
+          "end": 23.52
+        },
+        {
+          "word": "mới",
+          "start": 23.52,
+          "end": 23.78
+        },
+        {
+          "word": "an",
+          "start": 23.78,
+          "end": 23.94
+        },
+        {
+          "word": "toàn",
+          "start": 23.94,
+          "end": 24.48
+        },
+        {
+          "word": "hơn?",
+          "start": 24.66,
+          "end": 24.8
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Theo benchmark Vals AI, Claude Mythos mạnh hơn GPT-5.5 — nhưng OpenAI mở cho mọi người, còn Anthropic giữ cho elite.",
+      "startSec": 24.8,
+      "endSec": 31.12,
+      "words": [
+        {
+          "word": "Theo",
+          "start": 24.8,
+          "end": 24.94
+        },
+        {
+          "word": "benchmark",
+          "start": 24.94,
+          "end": 25.08
+        },
+        {
+          "word": "Vals",
+          "start": 25.08,
+          "end": 25.22
+        },
+        {
+          "word": "AI,",
+          "start": 25.22,
+          "end": 25.5
+        },
+        {
+          "word": "Claude",
+          "start": 25.92,
+          "end": 26.06
+        },
+        {
+          "word": "Mythos",
+          "start": 26.06,
+          "end": 26.14
+        },
+        {
+          "word": "mạnh",
+          "start": 26.14,
+          "end": 26.3
+        },
+        {
+          "word": "hơn",
+          "start": 26.3,
+          "end": 26.52
+        },
+        {
+          "word": "GPT-5.5",
+          "start": 26.52,
+          "end": 26.66
+        },
+        {
+          "word": "—",
+          "start": 26.66,
+          "end": 26.88
+        },
+        {
+          "word": "nhưng",
+          "start": 27.04,
+          "end": 27.36
+        },
+        {
+          "word": "OpenAI",
+          "start": 27.36,
+          "end": 27.7
+        },
+        {
+          "word": "mở",
+          "start": 27.7,
+          "end": 28.16
+        },
+        {
+          "word": "cho",
+          "start": 28.16,
+          "end": 28.44
+        },
+        {
+          "word": "mọi",
+          "start": 28.44,
+          "end": 28.8
+        },
+        {
+          "word": "người,",
+          "start": 28.8,
+          "end": 29.14
+        },
+        {
+          "word": "còn",
+          "start": 29.34,
+          "end": 29.46
+        },
+        {
+          "word": "Anthropic",
+          "start": 29.46,
+          "end": 29.7
+        },
+        {
+          "word": "giữ",
+          "start": 29.7,
+          "end": 30.1
+        },
+        {
+          "word": "cho",
+          "start": 30.1,
+          "end": 30.66
+        },
+        {
+          "word": "elite.",
+          "start": 30.66,
+          "end": 31.12
+        }
+      ],
+      "highlights": [
+        "Vals",
+        "AI",
+        "Claude",
+        "Mythos",
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "text": "Và điều đáng sợ nhất — ai cầm AI mạnh nhất trước, người đó định đoạt tương lai cybersecurity toàn cầu.",
+      "startSec": 31.18,
+      "endSec": 37.76,
+      "words": [
+        {
+          "word": "Và",
+          "start": 31.18,
+          "end": 31.34
+        },
+        {
+          "word": "điều",
+          "start": 31.9,
+          "end": 32.0
+        },
+        {
+          "word": "đáng",
+          "start": 32.0,
+          "end": 32.12
+        },
+        {
+          "word": "sợ",
+          "start": 32.12,
+          "end": 32.36
+        },
+        {
+          "word": "nhất",
+          "start": 32.36,
+          "end": 32.5
+        },
+        {
+          "word": "—",
+          "start": 32.5,
+          "end": 32.66
+        },
+        {
+          "word": "ai",
+          "start": 32.9,
+          "end": 33.12
+        },
+        {
+          "word": "cầm",
+          "start": 33.12,
+          "end": 33.28
+        },
+        {
+          "word": "AI",
+          "start": 33.28,
+          "end": 33.44
+        },
+        {
+          "word": "mạnh",
+          "start": 33.44,
+          "end": 33.68
+        },
+        {
+          "word": "nhất",
+          "start": 33.68,
+          "end": 33.82
+        },
+        {
+          "word": "trước,",
+          "start": 33.82,
+          "end": 34.04
+        },
+        {
+          "word": "người",
+          "start": 34.44,
+          "end": 34.62
+        },
+        {
+          "word": "đó",
+          "start": 34.62,
+          "end": 34.84
+        },
+        {
+          "word": "định",
+          "start": 34.84,
+          "end": 35.04
+        },
+        {
+          "word": "đoạt",
+          "start": 35.04,
+          "end": 35.22
+        },
+        {
+          "word": "tương",
+          "start": 35.22,
+          "end": 35.48
+        },
+        {
+          "word": "lai",
+          "start": 35.48,
+          "end": 35.7
+        },
+        {
+          "word": "cybersecurity",
+          "start": 36.18,
+          "end": 36.74
+        },
+        {
+          "word": "toàn",
+          "start": 36.74,
+          "end": 36.98
+        },
+        {
+          "word": "cầu.",
+          "start": 37.36,
+          "end": 37.76
+        }
+      ],
+      "highlights": [
+        "ai",
+        "AI",
+        "cybersecurity"
+      ]
+    },
+    {
+      "text": "AI code generation giờ mạnh hơn dev junior — defender hay attacker cầm trước sẽ thắng.",
+      "startSec": 37.76,
+      "endSec": 41.98,
+      "words": [
+        {
+          "word": "AI",
+          "start": 37.76,
+          "end": 37.9
+        },
+        {
+          "word": "code",
+          "start": 37.9,
+          "end": 38.04
+        },
+        {
+          "word": "generation",
+          "start": 38.04,
+          "end": 38.46
+        },
+        {
+          "word": "giờ",
+          "start": 38.92,
+          "end": 39.08
+        },
+        {
+          "word": "mạnh",
+          "start": 39.08,
+          "end": 39.24
+        },
+        {
+          "word": "hơn",
+          "start": 39.24,
+          "end": 39.4
+        },
+        {
+          "word": "dev",
+          "start": 39.4,
+          "end": 39.6
+        },
+        {
+          "word": "junior",
+          "start": 39.6,
+          "end": 39.88
+        },
+        {
+          "word": "—",
+          "start": 39.88,
+          "end": 40.28
+        },
+        {
+          "word": "defender",
+          "start": 40.44,
+          "end": 40.7
+        },
+        {
+          "word": "hay",
+          "start": 40.7,
+          "end": 40.9
+        },
+        {
+          "word": "attacker",
+          "start": 40.9,
+          "end": 41.06
+        },
+        {
+          "word": "cầm",
+          "start": 41.06,
+          "end": 41.2
+        },
+        {
+          "word": "trước",
+          "start": 41.2,
+          "end": 41.4
+        },
+        {
+          "word": "sẽ",
+          "start": 41.4,
+          "end": 41.58
+        },
+        {
+          "word": "thắng.",
+          "start": 41.78,
+          "end": 41.98
+        }
+      ],
+      "highlights": [
+        "AI"
+      ]
+    },
+    {
+      "text": "Bạn team Anthropic hay OpenAI?",
+      "startSec": 41.98,
+      "endSec": 44.3,
+      "words": [
+        {
+          "word": "Bạn",
+          "start": 41.98,
+          "end": 42.2
+        },
+        {
+          "word": "team",
+          "start": 42.72,
+          "end": 42.88
+        },
+        {
+          "word": "Anthropic",
+          "start": 42.88,
+          "end": 43.12
+        },
+        {
+          "word": "hay",
+          "start": 43.12,
+          "end": 43.64
+        },
+        {
+          "word": "OpenAI?",
+          "start": 43.64,
+          "end": 44.3
+        }
+      ],
+      "highlights": [
+        "Anthropic",
+        "OpenAI"
+      ]
+    },
+    {
+      "text": "Comment lý do — mình phân tích theo góc One Person Business.",
+      "startSec": 44.3,
+      "endSec": 47.6,
+      "words": [
+        {
+          "word": "Comment",
+          "start": 44.3,
+          "end": 44.58
+        },
+        {
+          "word": "lý",
+          "start": 44.8,
+          "end": 44.9
+        },
+        {
+          "word": "do",
+          "start": 44.9,
+          "end": 45.08
+        },
+        {
+          "word": "—",
+          "start": 45.08,
+          "end": 45.2
+        },
+        {
+          "word": "mình",
+          "start": 45.2,
+          "end": 45.34
+        },
+        {
+          "word": "phân",
+          "start": 45.54,
+          "end": 45.78
+        },
+        {
+          "word": "tích",
+          "start": 45.78,
+          "end": 45.98
+        },
+        {
+          "word": "theo",
+          "start": 45.98,
+          "end": 46.14
+        },
+        {
+          "word": "góc",
+          "start": 46.14,
+          "end": 46.28
+        },
+        {
+          "word": "One",
+          "start": 46.28,
+          "end": 46.46
+        },
+        {
+          "word": "Person",
+          "start": 46.46,
+          "end": 46.84
+        },
+        {
+          "word": "Business.",
+          "start": 47.5,
+          "end": 47.6
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "text": "Subscribe để xem các case AI tiếp theo.",
+      "startSec": 47.6,
+      "endSec": 49.46,
+      "words": [
+        {
+          "word": "Subscribe",
+          "start": 47.6,
+          "end": 47.76
+        },
+        {
+          "word": "để",
+          "start": 47.76,
+          "end": 48.0
+        },
+        {
+          "word": "xem",
+          "start": 48.0,
+          "end": 48.2
+        },
+        {
+          "word": "các",
+          "start": 48.2,
+          "end": 48.38
+        },
+        {
+          "word": "case",
+          "start": 48.38,
+          "end": 48.58
+        },
+        {
+          "word": "AI",
+          "start": 48.74,
+          "end": 48.92
+        },
+        {
+          "word": "tiếp",
+          "start": 48.92,
+          "end": 49.2
+        },
+        {
+          "word": "theo.",
+          "start": 49.2,
+          "end": 49.46
+        }
+      ],
+      "highlights": [
+        "AI"
+      ]
+    }
+  ]
+}
