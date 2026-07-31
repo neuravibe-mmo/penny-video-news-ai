@@ -79,7 +79,7 @@ Lần đầu vào, bấm **⚙ Cài đặt** → dán **Kyma API Key** → (tu�
 
 Cả 3 AI (viết kịch bản, giọng đọc, phụ đề) đều chạy qua Kyma nên bạn chỉ cần **một key duy nhất**:
 
-1. Đăng ký tại 👉 **[kymaapi.com](https://kymaapi.com?aff=offer)** — tài khoản mới được **tặng $0.5** để test miễn phí
+1. Đăng ký tại 👉 **[kymaapi.com](https://kymaapi.com?aff=deal)** — tài khoản mới được **tặng $0.5** để test miễn phí
 2. Vào phần API Keys, tạo key mới (dạng `sk-kyma-...`)
 3. Dán vào phần **⚙ Cài đặt** của app
 
