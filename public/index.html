@@ -55,6 +55,11 @@
   .url-del:hover { background:var(--error-light); color:var(--error); }
   .btn-add { display:flex; align-items:center; gap:6px; background:none; border:1px dashed var(--border); border-radius:8px; padding:8px 12px; font-size:13px; color:var(--text2); cursor:pointer; width:100%; transition:all .15s; margin-top:2px; }
   .btn-add:hover { border-color:var(--primary); color:var(--primary); background:var(--primary-light); }
+  .voice-switch { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+  .voice-btn { border:1px solid var(--border); background:var(--surface2); color:var(--text2); border-radius:8px; padding:8px 10px; font-size:13px; font-weight:600; cursor:pointer; transition:all .15s; display:flex; align-items:center; justify-content:center; gap:5px; }
+  .voice-btn:hover { border-color:var(--primary); color:var(--primary); }
+  .voice-btn.active { background:var(--primary-light); border-color:var(--primary); color:var(--primary-dark); box-shadow:0 0 0 1px var(--primary) inset; }
+  .env-badge { display:inline-flex; align-items:center; gap:5px; background:#ecfdf5; color:#047857; border:1px solid #a7f3d0; border-radius:6px; padding:5px 9px; font-size:12px; font-weight:600; margin-top:6px; }
   .btn-create { background:var(--primary); color:#fff; border:none; border-radius:10px; padding:12px 16px; font-size:15px; font-weight:600; cursor:pointer; width:100%; display:flex; align-items:center; justify-content:center; gap:8px; transition:background .15s,transform .1s; box-shadow:0 2px 8px rgba(99,102,241,.35); }
   .btn-create:hover { background:var(--primary-dark); }
   .btn-create:active { transform:scale(.98); }
@@ -173,6 +178,13 @@
       <div class="url-list" id="urlList"></div>
       <button class="btn-add" onclick="addRow()">＋ Thêm bài báo</button>
     </div>
+    <div>
+      <div class="sec-label">Giọng đọc (Edge TTS)</div>
+      <div class="voice-switch">
+        <button type="button" class="voice-btn" id="voiceMale" onclick="setVoice('vi-VN-NamMinhNeural')">👨 Nam</button>
+        <button type="button" class="voice-btn" id="voiceFemale" onclick="setVoice('vi-VN-HoaiMyNeural')">👩 Nữ</button>
+      </div>
+    </div>
     <button class="btn-create" id="createBtn" onclick="createAll()">✦ Tạo video</button>
     <div>
       <div class="sec-label">Hàng đợi</div>
@@ -198,20 +210,14 @@
 
     <div style="margin-bottom:14px">
       <label class="flabel">API Key</label>
-      <label class="fsub">Gemini API Key <span style="color:var(--primary);font-weight:600">(Bước 2 — tạo kịch bản)</span></label>
+      <label class="fsub">Gemini API Key <span class="req" id="geminiReq">* bắt buộc</span></label>
       <div class="pw-wrap" style="margin-bottom:4px">
         <input type="password" class="finput" id="iGeminiKey" placeholder="AIza..." autocomplete="off">
-        <button class="pw-eye" onclick="toggleInput('iGeminiKey')">👁</button>
-      </div>
-      <div class="fhint" style="margin-bottom:12px">Lấy miễn phí tại <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio ↗</a>. Bỏ trống sẽ dùng <code>GEMINI_API_KEY</code> trong <code>.env</code> (hoặc fallback Kyma).</div>
-
-      <label class="fsub">Kyma API Key <span class="req">* bắt buộc (Bước 3 &amp; 4 — TTS &amp; Whisper)</span></label>
-      <div class="pw-wrap">
-        <input type="password" class="finput" id="iKey" placeholder="sk-kyma-..." autocomplete="off">
-        <button class="pw-eye" onclick="toggleInput('iKey')">👁</button>
+        <button type="button" class="pw-eye" onclick="toggleInput('iGeminiKey')">👁</button>
       </div>
       <div class="ferr" id="keyErr" style="display:none"></div>
-      <div class="fhint">Chưa có? <a href="https://kymaapi.com?aff=deal" target="_blank" rel="noopener">Đăng ký Kyma API ↗</a> — được tặng $0.5 để test miễn phí. Muốn dùng thêm thì nạp tiền.</div>
+      <div class="env-badge" id="envKeyBadge" style="display:none">✓ Đã cấu hình GEMINI_API_KEY trong .env (có thể bỏ trống)</div>
+      <div class="fhint">Lấy miễn phí tại <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio ↗</a>. Bước 3 (lồng giọng) và Bước 4 (phụ đề) chạy bằng <b>Edge TTS miễn phí</b> — không cần Kyma API Key.</div>
     </div>
 
     <div class="divider"></div>
@@ -242,11 +248,35 @@
 
 <script>
 let jobs = {}, activeId = null, rowN = 0;
+let serverConfig = { hasServerGeminiKey: false, defaultVoice: 'vi-VN-NamMinhNeural', defaultRate: '+0%' };
 
 /* ─── Storage ─── */
 const LS = k => localStorage.getItem(k)||'';
-function settings() { return { key:LS('nv_key'), geminiKey:LS('nv_gemini_key'), name:LS('nv_name'), handle:LS('nv_handle'), avatar:LS('nv_avatar') }; }
-function saveSettings(s) { localStorage.setItem('nv_key',s.key); localStorage.setItem('nv_gemini_key',s.geminiKey||''); localStorage.setItem('nv_name',s.name); localStorage.setItem('nv_handle',s.handle); localStorage.setItem('nv_avatar',s.avatar); }
+function settings() {
+  return {
+    geminiKey: LS('nv_gemini_key'),
+    voice: LS('nv_tts_voice') || serverConfig.defaultVoice || 'vi-VN-NamMinhNeural',
+    name: LS('nv_name'),
+    handle: LS('nv_handle'),
+    avatar: LS('nv_avatar'),
+  };
+}
+function saveSettings(s) {
+  localStorage.setItem('nv_gemini_key', s.geminiKey||'');
+  if (s.voice) localStorage.setItem('nv_tts_voice', s.voice);
+  localStorage.setItem('nv_name', s.name);
+  localStorage.setItem('nv_handle', s.handle);
+  localStorage.setItem('nv_avatar', s.avatar);
+}
+function setVoice(voice) {
+  localStorage.setItem('nv_tts_voice', voice);
+  refreshVoiceUI();
+}
+function refreshVoiceUI() {
+  const v = settings().voice;
+  document.getElementById('voiceMale')?.classList.toggle('active', v !== 'vi-VN-HoaiMyNeural');
+  document.getElementById('voiceFemale')?.classList.toggle('active', v === 'vi-VN-HoaiMyNeural');
+}
 
 /* ─── Topbar ─── */
 function refreshTopbar() {
@@ -285,10 +315,14 @@ function autoH(ta) { ta.style.height='auto'; ta.style.height=ta.scrollHeight+'px
 /* ─── Modal ─── */
 function openModal() {
   const s = settings();
-  document.getElementById('iKey').value=s.key;
   document.getElementById('iGeminiKey').value=s.geminiKey;
   document.getElementById('iName').value=s.name;
   document.getElementById('iHandle').value=s.handle;
+  document.getElementById('keyErr').style.display='none';
+  document.getElementById('iGeminiKey').classList.remove('err');
+  document.getElementById('envKeyBadge').style.display = serverConfig.hasServerGeminiKey ? 'inline-flex' : 'none';
+  document.getElementById('geminiReq').textContent = serverConfig.hasServerGeminiKey ? '(tuỳ chọn — ghi đè .env)' : '* bắt buộc';
+  document.getElementById('geminiReq').style.color = serverConfig.hasServerGeminiKey ? 'var(--text3)' : '';
   setAvPreview(s.avatar);
   document.getElementById('overlay').classList.remove('hidden');
 }
@@ -301,19 +335,18 @@ function setAvPreview(src) {
   else{img.style.display='none';ph.style.display='';}
 }
 function saveModal() {
-  const key=document.getElementById('iKey').value.trim();
   const geminiKey=document.getElementById('iGeminiKey').value.trim();
-  if(!key){
-    document.getElementById('keyErr').textContent='Vui lòng nhập Kyma API Key';
+  if(!geminiKey && !serverConfig.hasServerGeminiKey){
+    document.getElementById('keyErr').textContent='Vui lòng nhập Gemini API Key (hoặc cấu hình GEMINI_API_KEY trong .env)';
     document.getElementById('keyErr').style.display='';
-    document.getElementById('iKey').classList.add('err');
+    document.getElementById('iGeminiKey').classList.add('err');
     return;
   }
   document.getElementById('keyErr').style.display='none';
-  document.getElementById('iKey').classList.remove('err');
+  document.getElementById('iGeminiKey').classList.remove('err');
   const avImg=document.getElementById('avImg');
   const avatar=avImg.style.display!=='none'&&avImg.src?avImg.src:'';
-  saveSettings({key,geminiKey,name:document.getElementById('iName').value.trim(),handle:document.getElementById('iHandle').value.trim(),avatar});
+  saveSettings({geminiKey,voice:settings().voice,name:document.getElementById('iName').value.trim(),handle:document.getElementById('iHandle').value.trim(),avatar});
   closeModal(); refreshTopbar();
 }
 
@@ -337,12 +370,12 @@ function showJob(id){activeId=id;renderQueue();renderJobCard(jobs[id]);}
 
 /* ─── Steps config ─── */
 const STEPS=[
-  {name:'Đọc bài viết',        desc:'Fetch nội dung từ URL',             ico:'📄'},
-  {name:'Tạo kịch bản (AI)',   desc:'Gemini tạo lời bình & phân cảnh',   ico:'🧠'},
-  {name:'Tổng hợp giọng đọc', desc:'ElevenLabs đa ngôn ngữ (Kyma)',     ico:'🎤'},
-  {name:'Căn chỉnh phụ đề',   desc:'Whisper v3 Turbo (Kyma)',            ico:'📝'},
-  {name:'Build props',         desc:'Lắp ráp dữ liệu cảnh',              ico:'⚙️'},
-  {name:'Render video',        desc:'Remotion xuất MP4',                  ico:'🎬'},
+  {name:'Đọc bài viết',        desc:'Fetch nội dung từ URL',                 ico:'📄'},
+  {name:'Tạo kịch bản (AI)',   desc:'Gemini tạo lời bình & phân cảnh',       ico:'🧠'},
+  {name:'Tổng hợp giọng đọc', desc:'Edge TTS tiếng Việt (miễn phí)',        ico:'🎤'},
+  {name:'Căn chỉnh phụ đề',   desc:'Đồng bộ timestamp từng từ (Edge TTS)',  ico:'📝'},
+  {name:'Build props',         desc:'Lắp ráp dữ liệu cảnh',                  ico:'⚙️'},
+  {name:'Render video',        desc:'Remotion xuất MP4',                      ico:'🎬'},
 ];
 
 function renderJobCard(job) {
@@ -408,7 +441,7 @@ async function createAll(){
   const urls=getUrls();
   if(!urls.length){alert('Vui lòng nhập ít nhất 1 link bài báo.');return;}
   const s=settings();
-  if(!s.key){openModal();return;}
+  if(!s.geminiKey && !serverConfig.hasServerGeminiKey){openModal();return;}
   document.getElementById('createBtn').disabled=true;
 
   // Pre-register ALL jobs as pending so queue shows them immediately
@@ -444,7 +477,7 @@ async function runJob(id,s){
 
   try{
     const r=await fetch('/render',{method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({url:job.url,slug:id,kymaApiKey:s.key,geminiApiKey:s.geminiKey||'',creatorName:s.name,handle:s.handle,avatarBase64:s.avatar||''})});
+      body:JSON.stringify({url:job.url,slug:id,geminiApiKey:s.geminiKey||'',ttsVoice:s.voice||'vi-VN-NamMinhNeural',creatorName:s.name,handle:s.handle,avatarBase64:s.avatar||''})});
     clearInterval(tick);
     const d=await r.json();
     if(!r.ok||!d.success){
@@ -467,16 +500,20 @@ async function retryJob(id){
   const job=jobs[id];
   if(!job) return;
   const s=settings();
-  if(!s.key){openModal();return;}
+  if(!s.geminiKey && !serverConfig.hasServerGeminiKey){openModal();return;}
   job.status='pending'; job.step=0; job.error=null; job.videoUrl=null;
   renderQueue(); renderJobCard(job);
   await runJob(id,s);
 }
 
 /* ─── Init ─── */
-document.addEventListener('DOMContentLoaded',()=>{
-  refreshTopbar(); addRow();
-  if(!settings().key) openModal();
+document.addEventListener('DOMContentLoaded',async ()=>{
+  try{
+    const resp = await fetch('/api/config');
+    if (resp.ok) serverConfig = await resp.json();
+  }catch{}
+  refreshTopbar(); refreshVoiceUI(); addRow();
+  if(!settings().geminiKey && !serverConfig.hasServerGeminiKey) openModal();
 });
 </script>
 </body>

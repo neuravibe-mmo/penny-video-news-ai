@@ -23,6 +23,13 @@ const OUTPUT_DIR = path.join(ROOT, "output");
 fs.mkdirSync(OUTPUT_DIR, { recursive: true });
 app.use("/output", express.static(OUTPUT_DIR));
 app.get("/api/health", (req, res) => res.json({ status: "ok" }));
+app.get("/api/config", (req, res) => {
+  res.json({
+    hasServerGeminiKey: Boolean((process.env.GEMINI_API_KEY || "").trim()),
+    defaultVoice: (process.env.TTS_VOICE || "vi-VN-NamMinhNeural").trim(),
+    defaultRate: (process.env.TTS_RATE || "+0%").trim(),
+  });
+});
 
 // Extract article text from URL
 async function fetchArticle(url) {
@@ -121,18 +128,52 @@ function withRenderLock(fn) {
   return result;
 }
 
+const ALLOWED_VOICES = new Set(["vi-VN-NamMinhNeural", "vi-VN-HoaiMyNeural"]);
+
 // Main render endpoint
 app.post("/render", (req, res) => withRenderLock(async () => {
-  const { url, slug, kymaApiKey, geminiApiKey = "", creatorName = "", handle = "", avatarBase64 = "" } = req.body;
+  const {
+    url,
+    slug,
+    geminiApiKey = "",
+    kymaApiKey = "",
+    ttsVoice = "",
+    ttsRate = "",
+    creatorName = "",
+    handle = "",
+    avatarBase64 = "",
+  } = req.body;
   if (!url || !slug) return res.status(400).json({ error: "Thiếu url hoặc slug" });
-  if (!kymaApiKey) return res.status(400).json({ error: "Thiếu Kyma API key" });
+
+  const resolvedGeminiKey = (geminiApiKey || process.env.GEMINI_API_KEY || "").trim();
+  const resolvedKymaKey = (kymaApiKey || process.env.KYMA_API_KEY || "").trim();
+  const resolvedOpenRouterKey = (process.env.OPENROUTER_API_KEY || "").trim();
+  if (!resolvedGeminiKey && !resolvedKymaKey && !resolvedOpenRouterKey) {
+    return res.status(400).json({ error: "Thiếu Gemini API Key. Vui lòng nhập trong ⚙ Cài đặt hoặc file .env." });
+  }
+
+  const selectedVoice = ALLOWED_VOICES.has(ttsVoice)
+    ? ttsVoice
+    : (process.env.TTS_VOICE || "vi-VN-NamMinhNeural").trim();
+  const selectedRate = /^[+-]\d{1,2}%$/.test((ttsRate || "").trim())
+    ? ttsRate.trim()
+    : (process.env.TTS_RATE || "+0%").trim();
 
   const jobDir = path.join(OUTPUT_DIR, slug);
   fs.mkdirSync(path.join(jobDir, "audio"), { recursive: true });
   const videoOut = path.join(OUTPUT_DIR, `${slug}.mp4`);
-  const env = { ...process.env, KYMA_API_KEY: kymaApiKey, CREATOR_NAME: creatorName, CREATOR_HANDLE: handle };
+  const env = {
+    ...process.env,
+    CREATOR_NAME: creatorName,
+    CREATOR_HANDLE: handle,
+    TTS_VOICE: selectedVoice,
+    TTS_RATE: selectedRate,
+  };
   if (geminiApiKey && geminiApiKey.trim()) {
     env.GEMINI_API_KEY = geminiApiKey.trim();
+  }
+  if (kymaApiKey && kymaApiKey.trim()) {
+    env.KYMA_API_KEY = kymaApiKey.trim();
   }
 
   const remotionMediaDir = path.join(REMOTION_DIR, "public", "media");
@@ -150,7 +191,7 @@ app.post("/render", (req, res) => withRenderLock(async () => {
     const scriptPath = path.join(jobDir, "script.txt");
     fs.writeFileSync(scriptPath, articleText, "utf8");
 
-    // Step 2 — Generate scenes + Vietnamese voiceover via Kyma LLM
+    // Step 2 — Generate scenes + Vietnamese voiceover via Gemini LLM
     step = 2;
     console.log(`[${slug}] 2/6 Generating scenes + Vietnamese voiceover...`);
     await runPy([`${SCRIPTS_DIR}/generate_scenes.py`, scriptPath, jobDir, creatorName, ""], env, 300_000);
@@ -164,21 +205,26 @@ app.post("/render", (req, res) => withRenderLock(async () => {
     fs.writeFileSync(voiceoverViPath, voiceoverText, "utf8");
     console.log(`[${slug}] Vietnamese voiceover: ${voiceoverText.length} chars`);
 
-    // Step 3 — TTS: use Vietnamese voiceover (not raw article)
+    // Step 3 — TTS: Vietnamese voiceover via Edge TTS (free, captures exact word boundaries)
     step = 3;
-    console.log(`[${slug}] 3/6 TTS (Vietnamese voiceover)...`);
+    console.log(`[${slug}] 3/6 Edge TTS (${selectedVoice}, rate=${selectedRate})...`);
     const voiceoverOutPath = path.join(jobDir, "audio", "voiceover.mp3");
-    await runPy([`${SCRIPTS_DIR}/kyma_tts.py`, voiceoverViPath, voiceoverOutPath], env, 300_000);
+    const boundariesPath = path.join(jobDir, "audio", "boundaries.json");
+    await runPy(
+      [`${SCRIPTS_DIR}/edge_tts_gen.py`, voiceoverViPath, voiceoverOutPath, boundariesPath, selectedVoice, selectedRate],
+      env,
+      300_000
+    );
 
     // Copy audio to Remotion public/media
     const audioPublicPath = `media/${slug}.mp3`;
     fs.copyFileSync(voiceoverOutPath, path.join(remotionMediaDir, `${slug}.mp3`));
 
-    // Step 4 — Whisper captions on the Vietnamese audio
+    // Step 4 — Build word-level captions from Edge TTS boundaries (no Whisper/Kyma needed)
     step = 4;
-    console.log(`[${slug}] 4/6 Whisper captions...`);
+    console.log(`[${slug}] 4/6 Syncing word-level captions (Edge TTS)...`);
     const captionsPath = path.join(jobDir, "audio", "captions.json");
-    await runPy([`${SCRIPTS_DIR}/whisper_captions.py`, voiceoverOutPath, captionsPath], env, 300_000);
+    await runPy([`${SCRIPTS_DIR}/edge_captions.py`, boundariesPath, voiceoverViPath, captionsPath], env, 120_000);
     const audioDuration = getAudioDuration(captionsPath);
     console.log(`[${slug}] Audio duration: ${audioDuration.toFixed(1)}s`);
 
