@@ -86,8 +86,16 @@ function runRemotion(args, cwd, timeoutMs = 720_000) {
     proc.on("close", code => {
       clearTimeout(timer);
       if (code !== 0) {
-        const combined = (stderr + stdout).split("\n").filter(Boolean);
-        reject(new Error(combined.slice(-3).join(" | ") || "Remotion render failed"));
+        const errLines = stderr
+          .split("\n")
+          .map(l => l.trim())
+          .filter(l => l && !l.startsWith("at "));
+        const outLines = stdout
+          .split("\n")
+          .map(l => l.trim())
+          .filter(Boolean);
+        const picked = errLines.length ? errLines.slice(-3) : outLines.slice(-3);
+        reject(new Error(picked.join(" | ") || `Remotion render failed (exit code ${code})`));
       } else resolve();
     });
     proc.on("error", err => { clearTimeout(timer); reject(err); });
