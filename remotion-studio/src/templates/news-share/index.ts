@@ -10,3 +10,4 @@ export { MarketListingScene } from "./MarketListingScene";
 export { StepsScene } from "./StepsScene";
 export { CTAScene } from "./CTAScene";
 export { TickerBar } from "./TickerBar";
+export { SceneImageLayer } from "./SceneImageLayer";

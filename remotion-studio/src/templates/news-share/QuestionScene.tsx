@@ -7,7 +7,8 @@ export const QuestionScene: React.FC<{
   kicker?: string;
   accentColor?: string;
   durationFrames: number;
-}> = ({ question, kicker, accentColor, durationFrames }) => {
+  hasBgImage?: boolean;
+}> = ({ question, kicker, accentColor, durationFrames, hasBgImage }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const accent = accentColor ?? COLORS.yellow;
@@ -20,7 +21,7 @@ export const QuestionScene: React.FC<{
   return (
     <AbsoluteFill
       style={{
-        background: `radial-gradient(circle at 50% 40%, ${accent}18 0%, ${COLORS.bg} 65%)`,
+        background: hasBgImage ? "transparent" : `radial-gradient(circle at 50% 40%, ${accent}18 0%, ${COLORS.bg} 65%)`,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",

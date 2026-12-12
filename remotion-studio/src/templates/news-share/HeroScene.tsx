@@ -11,7 +11,8 @@ export const HeroScene: React.FC<{
   logo?: NewsShareLogo;
   accentColor?: string;
   durationFrames: number;
-}> = ({ headline, subheadline, accentColor, durationFrames }) => {
+  hasBgImage?: boolean;
+}> = ({ headline, subheadline, accentColor, durationFrames, hasBgImage }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const accent = accentColor ?? COLORS.accent;
@@ -25,7 +26,7 @@ export const HeroScene: React.FC<{
   return (
     <AbsoluteFill
       style={{
-        background: `radial-gradient(ellipse 80% 60% at 50% 30%, ${accent}28 0%, ${COLORS.bg} 65%)`,
+        background: hasBgImage ? "transparent" : `radial-gradient(ellipse 80% 60% at 50% 30%, ${accent}28 0%, ${COLORS.bg} 65%)`,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",

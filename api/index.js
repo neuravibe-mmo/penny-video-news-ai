@@ -192,7 +192,7 @@ function saveAvatar(avatarBase64, slug, remotionMediaDir, jobDir) {
 const jobStore = new Map();
 function createJobState(slug, url) {
   const steps = {};
-  for (let i = 1; i <= 6; i++) {
+  for (let i = 1; i <= 7; i++) {
     steps[i] = { status: "pending", summary: "", result: null };
   }
   const state = {
@@ -309,21 +309,22 @@ app.post("/render", (req, res) => {
       // Step 1 — Fetch article text & images
       step = 1;
       markRunning(1);
-      console.log(`[${slug}] 1/6 Fetching article...`);
+      console.log(`[${slug}] 1/7 Fetching article...`);
       const { text: articleText, images: articleImages } = await fetchArticle(url);
       const scriptPath = path.join(jobDir, "script.txt");
+      const articleImagesPath = path.join(jobDir, "images.json");
       fs.writeFileSync(scriptPath, articleText, "utf8");
-      fs.writeFileSync(path.join(jobDir, "images.json"), JSON.stringify(articleImages, null, 2), "utf8");
+      fs.writeFileSync(articleImagesPath, JSON.stringify(articleImages, null, 2), "utf8");
       markDone(
         1,
         `${articleText.length} ký tự${articleImages.length ? ` · ${articleImages.length} ảnh` : ""}`,
         { text: articleText, images: articleImages }
       );
 
-      // Step 2 — Generate scenes + Vietnamese voiceover via Gemini LLM
+      // Step 2 — Generate scenes + visual_style + image prompts + Vietnamese voiceover via Gemini LLM
       step = 2;
       markRunning(2);
-      console.log(`[${slug}] 2/6 Generating scenes + Vietnamese voiceover...`);
+      console.log(`[${slug}] 2/7 Generating scenes + visual style + Vietnamese voiceover...`);
       await runPy([`${SCRIPTS_DIR}/generate_scenes.py`, scriptPath, jobDir, creatorName, ""], env, 300_000);
 
       // Extract Vietnamese voiceover from scenes_plan.json
@@ -345,7 +346,7 @@ app.post("/render", (req, res) => {
       // Step 3 — TTS: Vietnamese voiceover via Edge TTS (free, captures exact word boundaries)
       step = 3;
       markRunning(3);
-      console.log(`[${slug}] 3/6 Edge TTS (${selectedVoice}, rate=${selectedRate})...`);
+      console.log(`[${slug}] 3/7 Edge TTS (${selectedVoice}, rate=${selectedRate})...`);
       const voiceoverOutPath = path.join(jobDir, "audio", "voiceover.mp3");
       const boundariesPath = path.join(jobDir, "audio", "boundaries.json");
       await runPy(
@@ -377,7 +378,7 @@ app.post("/render", (req, res) => {
       // Step 4 — Build word-level captions from Edge TTS boundaries (no Whisper/Kyma needed)
       step = 4;
       markRunning(4);
-      console.log(`[${slug}] 4/6 Syncing word-level captions (Edge TTS)...`);
+      console.log(`[${slug}] 4/7 Syncing word-level captions (Edge TTS)...`);
       const captionsPath = path.join(jobDir, "audio", "captions.json");
       await runPy([`${SCRIPTS_DIR}/edge_captions.py`, boundariesPath, voiceoverViPath, captionsPath], env, 120_000);
       const { duration: audioDuration, wordCount, lines: captionLines } = parseCaptionsInfo(captionsPath);
@@ -388,16 +389,63 @@ app.post("/render", (req, res) => {
         { captions: captionLines, duration: audioDuration, wordCount }
       );
 
-      // Step 5 — Build props (use Vietnamese voiceover as script for captions)
+      // Step 5 — Generate style-consistent images for each scene (AI + smart article photo fallback)
       step = 5;
       markRunning(5);
-      console.log(`[${slug}] 5/6 Build props...`);
+      console.log(`[${slug}] 5/7 Generating scene images...`);
+      const sceneImagesDir = path.join(jobDir, "images");
+      const sceneImagesManifestPath = path.join(jobDir, "scene_images.json");
+      await runPy([
+        `${SCRIPTS_DIR}/generate_scene_images.py`,
+        "--plan", scenesPlanPath,
+        "--out-dir", sceneImagesDir,
+        "--remotion-media-dir", remotionMediaDir,
+        "--slug", slug,
+        "--manifest", sceneImagesManifestPath,
+        "--article-images", articleImagesPath,
+      ], env, 300_000);
+
+      let sceneImgManifest = { items: [], warnings: [], visual_style: "", ai_count: 0, fallback_count: 0 };
+      if (fs.existsSync(sceneImagesManifestPath)) {
+        sceneImgManifest = JSON.parse(fs.readFileSync(sceneImagesManifestPath, "utf8"));
+      }
+      const genItems = sceneImgManifest.items || [];
+      const seenPubUrls = new Set();
+      const previewImgs = [];
+      for (const it of genItems) {
+        if (!it.public_url) continue;
+        // Show each scene image card cleanly (dedup only if exact same URL + caption)
+        const key = `${it.public_url}|${it.caption || ""}`;
+        if (seenPubUrls.has(key)) continue;
+        seenPubUrls.add(key);
+        previewImgs.push({ url: it.public_url, caption: `${it.caption || `Cảnh ${it.scene_index + 1}`} [${it.motion || "zoomIn"}]` });
+      }
+      const step5Summary = sceneImgManifest.ai_count > 0
+        ? `${sceneImgManifest.ai_count} ảnh AI${sceneImgManifest.fallback_count ? ` + ${sceneImgManifest.fallback_count} ảnh bài báo` : ""}`
+        : sceneImgManifest.fallback_count > 0
+          ? `${sceneImgManifest.fallback_count} cảnh dùng ảnh bài báo`
+          : "Không có ảnh (dùng nền mặc định)";
+      const styleLines = [];
+      if (sceneImgManifest.visual_style) styleLines.push(`Phong cách (Art Direction): ${sceneImgManifest.visual_style}`);
+      if (sceneImgManifest.warnings && sceneImgManifest.warnings.length) {
+        styleLines.push(`Lưu ý: ${sceneImgManifest.warnings.join(" | ")}`);
+      }
+      markDone(5, step5Summary, {
+        text: styleLines.join("\n\n"),
+        images: previewImgs,
+      });
+
+      // Step 6 — Build props (assemble scenes + images + captions)
+      step = 6;
+      markRunning(6);
+      console.log(`[${slug}] 6/7 Build props...`);
       const propsPath = path.join(jobDir, `${slug}.json`);
       await runPy([
         `${SCRIPTS_DIR}/build_props.py`,
         "--script", voiceoverViPath,
         "--segments", captionsPath,
         "--plan", scenesPlanPath,
+        "--scene-images", sceneImagesManifestPath,
         "--out", propsPath,
         "--audio-public-path", audioPublicPath,
         "--duration", String(audioDuration),
@@ -413,9 +461,10 @@ app.post("/render", (req, res) => {
         fs.writeFileSync(propsPath, JSON.stringify(builtProps, null, 2), "utf8");
       }
       const timedScenes = builtProps?.scenes || [];
+      const scenesWithImgCount = timedScenes.filter(sc => sc.imagePath).length;
       markDone(
-        5,
-        `${timedScenes.length} cảnh · ${audioDuration.toFixed(1)}s`,
+        6,
+        `${timedScenes.length} cảnh${scenesWithImgCount ? ` (${scenesWithImgCount} có ảnh)` : ""} · ${audioDuration.toFixed(1)}s`,
         {
           scenes: timedScenes,
           images: avatarOutputUrl ? [{ url: avatarOutputUrl, caption: creatorName || "Logo kênh" }] : [],
@@ -423,10 +472,10 @@ app.post("/render", (req, res) => {
         }
       );
 
-      // Step 6 — Remotion render (async, non-blocking)
-      step = 6;
-      markRunning(6);
-      console.log(`[${slug}] 6/6 Rendering video...`);
+      // Step 7 — Remotion render (async, non-blocking)
+      step = 7;
+      markRunning(7);
+      console.log(`[${slug}] 7/7 Rendering video...`);
       await runRemotion(
         [
           "render", "src/index.ts", "NewsShare", videoOut,
@@ -443,14 +492,17 @@ app.post("/render", (req, res) => {
       const sizeMb = parseFloat((stats.size / 1024 / 1024).toFixed(1));
       console.log(`[${slug}] Done — ${sizeMb}MB`);
 
-      // Cleanup per-render media files to keep public/media small
+      // Cleanup per-render media files in remotion-studio/public/media (originals remain in output/<slug>/)
       try {
         fs.rmSync(path.join(remotionMediaDir, `${slug}.mp3`), { force: true });
         if (avatarPath) fs.rmSync(path.join(REMOTION_DIR, "public", avatarPath), { force: true });
+        for (const it of genItems) {
+          if (it.remotion_path) fs.rmSync(path.join(REMOTION_DIR, "public", it.remotion_path), { force: true });
+        }
       } catch {}
 
       const videoUrl = `/output/${slug}.mp4`;
-      markDone(6, `${sizeMb} MB`, { videoUrl, sizeMb });
+      markDone(7, `${sizeMb} MB`, { videoUrl, sizeMb });
       jobState.status = "done";
       jobState.videoUrl = videoUrl;
       jobState.sizeMb = sizeMb;
@@ -468,7 +520,7 @@ app.post("/render", (req, res) => {
       jobState.status = "error";
       jobState.failedStep = step;
       jobState.error = err.message;
-      if (step >= 1 && step <= 6) {
+      if (step >= 1 && step <= 7) {
         jobState.steps[step].status = "error";
       }
       res.status(500).json({ error: err.message, slug, failedStep: step, steps: jobState.steps });

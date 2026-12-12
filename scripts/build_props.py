@@ -241,7 +241,12 @@ def normalize_scene(scene: dict) -> dict:
     return sc
 
 
-def build_scenes(scenes_plan: list[dict], caps: list[dict], total_duration: float) -> list[dict]:
+def build_scenes(
+    scenes_plan: list[dict],
+    caps: list[dict],
+    total_duration: float,
+    scene_images_by_idx: dict[int, dict] | None = None,
+) -> list[dict]:
     sent_texts = [c["text"] for c in caps]
     indices: list[int] = []
     cursor = 0
@@ -251,6 +256,7 @@ def build_scenes(scenes_plan: list[dict], caps: list[dict], total_duration: floa
         cursor = idx + 1  # next scene starts strictly after current anchor
 
     n_caps = len(caps)
+    img_map = scene_images_by_idx or {}
     scenes: list[dict] = []
     for i, sp in enumerate(scenes_plan):
         start_idx = min(indices[i], n_caps - 1)
@@ -264,7 +270,7 @@ def build_scenes(scenes_plan: list[dict], caps: list[dict], total_duration: floa
         if e <= s:
             e = s + 0.5
         # Support both {props: {...}} and flat {headline: ...} from LLM
-        RESERVED = {"type", "start_keyword", "startSec", "durationSec", "props"}
+        RESERVED = {"type", "start_keyword", "startSec", "durationSec", "props", "image_prompt", "image_motion"}
         scene_props = sp.get("props") or {k: v for k, v in sp.items() if k not in RESERVED}
         raw = {
             "type": sp["type"],
@@ -272,6 +278,13 @@ def build_scenes(scenes_plan: list[dict], caps: list[dict], total_duration: floa
             "durationSec": round(max(e - s, 0.5), 2),
             **scene_props,
         }
+        img_info = img_map.get(i)
+        if img_info and img_info.get("remotion_path"):
+            raw["imagePath"] = img_info["remotion_path"]
+            if img_info.get("motion"):
+                raw["imageMotion"] = img_info["motion"]
+            if img_info.get("layout"):
+                raw["imageLayout"] = img_info["layout"]
         scenes.append(normalize_scene(raw))
     return scenes
 
@@ -288,6 +301,7 @@ def main() -> None:
     )
     p.add_argument("--segments", required=True, type=Path)
     p.add_argument("--plan", required=True, type=Path)
+    p.add_argument("--scene-images", type=Path, default=None, help="Optional scene_images.json manifest")
     p.add_argument("--out", required=True, type=Path)
     p.add_argument("--audio-public-path", required=True, help="e.g. media/my-slug.mp3")
     p.add_argument("--duration", required=True, type=float, help="Total audio duration in seconds")
@@ -321,7 +335,16 @@ def main() -> None:
 
     print(f"Script captions: {len(script_caps)} sentences (used for scene timing only)")
 
-    scenes = build_scenes(scenes_plan, script_caps, args.duration)
+    scene_images_by_idx: dict[int, dict] = {}
+    if args.scene_images and args.scene_images.exists():
+        img_manifest = json.loads(args.scene_images.read_text(encoding="utf-8"))
+        for item in img_manifest.get("items", []):
+            idx = item.get("scene_index")
+            if isinstance(idx, int):
+                scene_images_by_idx[idx] = item
+        print(f"Scene images loaded: {len(scene_images_by_idx)} scene(s)")
+
+    scenes = build_scenes(scenes_plan, script_caps, args.duration, scene_images_by_idx)
 
     # Cap hero at 5s — hook must be short and punchy
     if scenes and scenes[0]["type"] == "hero" and scenes[0]["durationSec"] > 5.0:

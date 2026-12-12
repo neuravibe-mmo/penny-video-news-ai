@@ -253,7 +253,7 @@
       </div>
       <div class="ferr" id="keyErr" style="display:none"></div>
       <div class="env-badge" id="envKeyBadge" style="display:none">✓ Đã cấu hình GEMINI_API_KEY trong .env (có thể bỏ trống)</div>
-      <div class="fhint">Lấy miễn phí tại <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio ↗</a>. Bước 3 (lồng giọng) và Bước 4 (phụ đề) chạy bằng <b>Edge TTS miễn phí</b> — không cần Kyma API Key.</div>
+      <div class="fhint">Lấy miễn phí tại <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio ↗</a>. Bước 3 &amp; 4 chạy <b>Edge TTS miễn phí</b>, Bước 5 tự sinh ảnh qua Gemini Image API.</div>
     </div>
 
     <div class="divider"></div>
@@ -454,7 +454,7 @@ function renderStepResultHtml(n, res){
   }
 
   if(res.text){
-    const title = n===1 ? 'Nội dung bài viết đã đọc' : n===2 ? 'Lời bình tiếng Việt (Voiceover)' : 'Nội dung text';
+    const title = n===1 ? 'Nội dung bài viết đã đọc' : n===2 ? 'Lời bình tiếng Việt (Voiceover)' : n===5 ? 'Phong cách hình ảnh & trạng thái tạo ảnh' : 'Nội dung text';
     parts.push(`<div class="res-sec">
       <div class="res-label"><span>${title}</span></div>
       <div class="res-text">${escHtml(res.text)}</div>
@@ -491,9 +491,11 @@ function renderStepResultHtml(n, res){
     const rows = res.scenes.map((sc,idx)=>{
       const hasTime = typeof sc.startSec === 'number';
       const timeBadge = hasTime ? `<span class="res-time">${fmtSec(sc.startSec)} – ${fmtSec(sc.startSec + (sc.durationSec||0))}</span>` : `<span class="res-time">#${idx+1}</span>`;
+      const imgBadge = sc.imagePath ? `<span class="res-time" style="background:#ecfdf5;color:#047857">🖼 ${escHtml(sc.imageMotion||'zoomIn')}</span>` : '';
       return `<div class="res-row">
         ${timeBadge}
         <span class="res-tag">${escHtml(sc.type||'scene')}</span>
+        ${imgBadge}
         <span>${escHtml(describeScene(sc))}</span>
       </div>`;
     }).join('');
@@ -535,12 +537,13 @@ function toggleStep(jobId, stepNum){
 
 /* ─── Steps config ─── */
 const STEPS=[
-  {name:'Đọc bài viết',        desc:'Fetch nội dung từ URL',                 ico:'📄'},
-  {name:'Tạo kịch bản (AI)',   desc:'Gemini tạo lời bình & phân cảnh',       ico:'🧠'},
-  {name:'Tổng hợp giọng đọc', desc:'Edge TTS tiếng Việt (miễn phí)',        ico:'🎤'},
-  {name:'Căn chỉnh phụ đề',   desc:'Đồng bộ timestamp từng từ (Edge TTS)',  ico:'📝'},
-  {name:'Build props',         desc:'Lắp ráp dữ liệu cảnh',                  ico:'⚙️'},
-  {name:'Render video',        desc:'Remotion xuất MP4',                      ico:'🎬'},
+  {name:'Đọc bài viết',            desc:'Fetch nội dung & ảnh từ URL',                        ico:'📄'},
+  {name:'Tạo kịch bản (AI)',       desc:'Gemini tạo lời bình, phong cách & prompt ảnh',       ico:'🧠'},
+  {name:'Tổng hợp giọng đọc',     desc:'Edge TTS tiếng Việt (miễn phí)',                     ico:'🎤'},
+  {name:'Căn chỉnh phụ đề',       desc:'Đồng bộ timestamp từng từ (Edge TTS)',               ico:'📝'},
+  {name:'Tạo ảnh phân cảnh (AI)', desc:'Sinh ảnh đồng nhất phong cách cho từng cảnh',        ico:'🖼️'},
+  {name:'Build props',             desc:'Lắp ráp dữ liệu cảnh, ảnh & hiệu ứng',               ico:'⚙️'},
+  {name:'Render video',            desc:'Remotion xuất MP4',                                  ico:'🎬'},
 ];
 
 function getStepState(job, n){
@@ -737,7 +740,7 @@ async function runJob(id,s){
       jobs[id]={...jobs[id],status:'error',step:d.failedStep||jobs[id].step,steps:d.steps||jobs[id].steps,error:d.error||'Có lỗi xảy ra'};
     } else {
       const openSteps = jobs[id].openSteps || new Set();
-      openSteps.add(6); // Show final video inline right below Step 6 without switching screens
+      openSteps.add(STEPS.length); // Show final video inline right below last step without switching screens
       jobs[id]={...jobs[id],status:'done',step:STEPS.length,steps:d.steps||jobs[id].steps,openSteps,videoUrl:d.video_url,sizeMb:d.video_size_mb};
     }
   }catch(e){

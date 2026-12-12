@@ -9,7 +9,8 @@ export const QuoteScene: React.FC<{
   accent?: "red" | "yellow" | "green" | "blue";
   accentColor?: string;
   durationFrames: number;
-}> = ({ text, author, role, accent, accentColor: accentProp }) => {
+  hasBgImage?: boolean;
+}> = ({ text, author, role, accent, accentColor: accentProp, hasBgImage }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const accentColor = accentHex(accent, accentProp);
@@ -24,7 +25,7 @@ export const QuoteScene: React.FC<{
   return (
     <AbsoluteFill
       style={{
-        background: `radial-gradient(circle at 50% 40%, ${accentColor}1a 0%, ${COLORS.bg} 65%)`,
+        background: hasBgImage ? "transparent" : `radial-gradient(circle at 50% 40%, ${accentColor}1a 0%, ${COLORS.bg} 65%)`,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",

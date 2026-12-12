@@ -10,7 +10,8 @@ export const LeakListScene: React.FC<{
   items: LeakItem[];
   accentColor?: string;
   durationFrames: number;
-}> = ({ title, subtitle, items, accentColor, durationFrames }) => {
+  hasBgImage?: boolean;
+}> = ({ title, subtitle, items, accentColor, durationFrames, hasBgImage }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const accent = accentColor ?? COLORS.yellow;
@@ -21,7 +22,7 @@ export const LeakListScene: React.FC<{
   return (
     <AbsoluteFill
       style={{
-        background: `linear-gradient(180deg, ${COLORS.bg} 0%, ${COLORS.bgCard} 100%)`,
+        background: hasBgImage ? "transparent" : `linear-gradient(180deg, ${COLORS.bg} 0%, ${COLORS.bgCard} 100%)`,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",

@@ -9,7 +9,8 @@ export const AttackChainScene: React.FC<{
   nodes: NewsShareNode[];
   accentColor?: string;
   durationFrames: number;
-}> = ({ title, nodes, accentColor, durationFrames }) => {
+  hasBgImage?: boolean;
+}> = ({ title, nodes, accentColor, durationFrames, hasBgImage }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const accent = accentColor ?? COLORS.accent;
@@ -20,7 +21,7 @@ export const AttackChainScene: React.FC<{
   return (
     <AbsoluteFill
       style={{
-        background: `linear-gradient(180deg, ${COLORS.bg} 0%, ${COLORS.bgCard} 100%)`,
+        background: hasBgImage ? "transparent" : `linear-gradient(180deg, ${COLORS.bg} 0%, ${COLORS.bgCard} 100%)`,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",

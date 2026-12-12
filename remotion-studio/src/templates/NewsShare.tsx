@@ -15,6 +15,7 @@ import {
   StepsScene,
   CTAScene,
   TickerBar,
+  SceneImageLayer,
 } from "./news-share";
 import { CaptionRenderer } from "./heygen-short/CaptionRenderer";
 import { PaperScene } from "./news-explainer/PaperScene";
@@ -237,9 +238,12 @@ const SceneRenderer: React.FC<{
   accentColor: string;
   durationFrames: number;
 }> = ({ scene, accentColor, durationFrames }) => {
+  const hasBgImage = Boolean(scene.imagePath && scene.type !== "paper" && scene.type !== "cta");
+
+  let content: React.ReactNode;
   switch (scene.type) {
     case "hero":
-      return (
+      content = (
         <HeroScene
           headline={scene.headline ?? ""}
           subheadline={scene.subheadline}
@@ -248,10 +252,12 @@ const SceneRenderer: React.FC<{
           logo={scene.logo}
           accentColor={accentColor}
           durationFrames={durationFrames}
+          hasBgImage={hasBgImage}
         />
       );
+      break;
     case "stat":
-      return (
+      content = (
         <StatScene
           value={scene.value ?? ""}
           label={scene.label ?? ""}
@@ -259,39 +265,47 @@ const SceneRenderer: React.FC<{
           color={scene.color as "red" | "yellow" | "green" | "blue" | undefined}
           accentColor={accentColor}
           durationFrames={durationFrames}
+          hasBgImage={hasBgImage}
         />
       );
+      break;
     case "question":
-      return (
+      content = (
         <QuestionScene
           question={scene.question ?? ""}
           kicker={scene.kicker}
           accentColor={accentColor}
           durationFrames={durationFrames}
+          hasBgImage={hasBgImage}
         />
       );
+      break;
     case "attackChain":
-      return (
+      content = (
         <AttackChainScene
           title={scene.title ?? ""}
           nodes={scene.nodes ?? []}
           accentColor={accentColor}
           durationFrames={durationFrames}
+          hasBgImage={hasBgImage}
         />
       );
+      break;
     case "leakList":
-      return (
+      content = (
         <LeakListScene
           title={scene.title ?? ""}
           subtitle={scene.subtitle}
           items={scene.items ?? []}
           accentColor={accentColor}
           durationFrames={durationFrames}
+          hasBgImage={hasBgImage}
         />
       );
+      break;
     case "quote":
     case "quote-2":
-      return (
+      content = (
         <QuoteScene
           text={scene.text ?? ""}
           author={scene.author ?? ""}
@@ -299,10 +313,12 @@ const SceneRenderer: React.FC<{
           accent={scene.accent as "red" | "yellow" | "green" | "blue" | undefined}
           accentColor={accentColor}
           durationFrames={durationFrames}
+          hasBgImage={hasBgImage}
         />
       );
+      break;
     case "marketListing":
-      return (
+      content = (
         <MarketListingScene
           source={scene.source ?? ""}
           actor={scene.actor ?? ""}
@@ -310,19 +326,23 @@ const SceneRenderer: React.FC<{
           disclaimer={scene.disclaimer}
           accentColor={accentColor}
           durationFrames={durationFrames}
+          hasBgImage={hasBgImage}
         />
       );
+      break;
     case "steps":
-      return (
+      content = (
         <StepsScene
           title={scene.title ?? ""}
           steps={scene.steps ?? []}
           accentColor={accentColor}
           durationFrames={durationFrames}
+          hasBgImage={hasBgImage}
         />
       );
+      break;
     case "cta":
-      return (
+      content = (
         <CTAScene
           prompt={scene.prompt ?? ""}
           brand={scene.brand ?? ""}
@@ -331,8 +351,9 @@ const SceneRenderer: React.FC<{
           durationFrames={durationFrames}
         />
       );
+      break;
     case "paper":
-      return (
+      content = (
         <PaperScene
           imagePath={scene.imagePath ?? ""}
           animMode={scene.animMode ?? "zoom"}
@@ -344,9 +365,28 @@ const SceneRenderer: React.FC<{
           durationFrames={durationFrames}
         />
       );
+      break;
     default:
-      return <AbsoluteFill style={{ backgroundColor: COLORS.bg }} />;
+      content = <AbsoluteFill style={{ backgroundColor: COLORS.bg }} />;
   }
+
+  if (!hasBgImage) {
+    return <>{content}</>;
+  }
+
+  return (
+    <AbsoluteFill>
+      <SceneImageLayer
+        imagePath={scene.imagePath!}
+        motion={scene.imageMotion}
+        layout={scene.imageLayout}
+        sceneType={scene.type}
+        accentColor={accentColor}
+        durationFrames={durationFrames}
+      />
+      {content}
+    </AbsoluteFill>
+  );
 };
 
 /* ── Creator header (top-left): circular avatar + name ── */

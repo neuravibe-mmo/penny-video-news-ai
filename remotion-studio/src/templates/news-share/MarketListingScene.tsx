@@ -9,7 +9,8 @@ export const MarketListingScene: React.FC<{
   disclaimer?: string;
   accentColor?: string;
   durationFrames: number;
-}> = ({ source, actor, price, disclaimer, accentColor }) => {
+  hasBgImage?: boolean;
+}> = ({ source, actor, price, disclaimer, accentColor, hasBgImage }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const accent = accentColor ?? COLORS.green;
@@ -24,7 +25,7 @@ export const MarketListingScene: React.FC<{
   return (
     <AbsoluteFill
       style={{
-        background: `radial-gradient(circle at 50% 50%, ${accent}18 0%, ${COLORS.bg} 70%)`,
+        background: hasBgImage ? "transparent" : `radial-gradient(circle at 50% 50%, ${accent}18 0%, ${COLORS.bg} 70%)`,
         display: "flex",
         alignItems: "center",
         justifyContent: "center",

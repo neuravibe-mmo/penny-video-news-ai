@@ -249,6 +249,9 @@ export type NewsShareNode = {
   highlight?: boolean; // red glow
 };
 
+export type NewsShareImageMotion = "zoomIn" | "zoomOut" | "panLeft" | "panRight" | "cardPop";
+export type NewsShareImageLayout = "backdrop" | "card";
+
 export type NewsShareStep = {
   label: string;
   detail?: string;
@@ -316,8 +319,10 @@ export type NewsShareScene = {
   brand?: string;
   tagline?: string;
 
-  /* paper (for screenshots) */
+  /* paper / scene background image */
   imagePath?: string;
+  imageMotion?: NewsShareImageMotion;
+  imageLayout?: NewsShareImageLayout;
   animMode?: "scroll" | "zoom";
   zoomFrom?: number;
   zoomTo?: number;

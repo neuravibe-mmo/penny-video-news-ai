@@ -9,7 +9,8 @@ export const StatScene: React.FC<{
   color?: "yellow" | "red" | "green" | "blue";
   accentColor?: string;
   durationFrames: number;
-}> = ({ value, label, subLabel, color, accentColor }) => {
+  hasBgImage?: boolean;
+}> = ({ value, label, subLabel, color, accentColor, hasBgImage }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const accent = accentHex(color, accentColor);
@@ -21,7 +22,7 @@ export const StatScene: React.FC<{
   return (
     <AbsoluteFill
       style={{
-        background: `radial-gradient(circle at 50% 45%, ${accent}22 0%, ${COLORS.bg} 60%)`,
+        background: hasBgImage ? "transparent" : `radial-gradient(circle at 50% 45%, ${accent}22 0%, ${COLORS.bg} 60%)`,
         display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "flex-start",
         gap: 32, padding: 80, paddingTop: 220, paddingBottom: 520,
       }}

@@ -56,9 +56,10 @@ script_text = raw[:3500] + ("\n[...article continues]" if len(raw) > 3500 else "
 slug = output_dir.name
 today = datetime.now().strftime("%d.%m.%Y")
 
-SYSTEM_PROMPT = """You are a Vietnamese news video producer. Given a news article (in Vietnamese or English), create:
+SYSTEM_PROMPT = """You are a Vietnamese news video producer and visual art director. Given a news article (in Vietnamese or English), create:
 1. A complete Vietnamese voiceover narration (natural, engaging, conversational, suitable for TTS)
-2. A scene plan with 10-12 visual scenes matching the narration
+2. A cohesive "visual_style" bible tailored to the article's topic so every generated scene image looks consistent
+3. A scene plan with 10-12 visual scenes matching the narration, each with an English "image_prompt" depicting that exact scene
 
 Output ONLY valid JSON — no markdown, no explanation."""
 
@@ -72,7 +73,12 @@ Return a JSON object with these exact fields:
 
 1. "voiceover_vi": string — Vietnamese narration, 180-220 words, conversational tone suitable for TTS. Hook the audience in the first sentence. Cover key facts accurately. End with a call to follow {brand_name}.
 
-2. "scenes_plan": array of 10-12 scene objects. Structure MUST follow this pattern for maximum visual impact:
+2. "visual_style": string — ONE consistent English art-direction style matched to the article topic (20-35 words). Examples:
+   - Politics / society / policy news: "editorial documentary photography, realistic lighting, crisp cinematic depth of field, muted navy and warm gold palette, ultra clean, no text, no watermark"
+   - Tech / AI / cybersecurity: "cinematic dark editorial 3D tech illustration, dramatic indigo and violet lighting, sleek minimalist framing, 4k, no text, no watermark"
+   - Business / finance / economy: "modern financial magazine editorial photography, crisp architectural lighting, deep slate with emerald and gold highlights, no text, no watermark"
+
+3. "scenes_plan": array of 10-12 scene objects. Structure MUST follow this pattern for maximum visual impact:
    - Scene 1: "hero" — bold headline that hooks immediately
    - Scene 2: "stat" OR "leakList" — a striking number or reveal list
    - Scene 3: "question" — the core tension/mystery
@@ -84,6 +90,8 @@ Return a JSON object with these exact fields:
 Each scene object:
    - "type": one of hero/stat/question/attackChain/leakList/quote/steps/cta
    - "start_keyword": unique Vietnamese phrase copied verbatim from voiceover_vi (lowercase, 3-6 words)
+   - "image_prompt": (REQUIRED for all scenes EXCEPT "cta") concise English visual description (20-35 words) depicting the SPECIFIC subject, action, and setting of THIS scene so the image matches its content. Never ask for text, labels, numbers, logos, or watermarks inside the image.
+   - "image_motion": (for all scenes EXCEPT "cta") one of "zoomIn", "zoomOut", "panLeft", "panRight", "cardPop" — vary between consecutive scenes.
    - Type-specific props (ALL required):
 
 hero: {{"headline": "Bold Vietnamese headline, max 7 words", "subheadline": "Compelling Vietnamese subtitle"}}
@@ -320,6 +328,10 @@ scenes_plan.setdefault("date_label", today)
 scenes_plan.setdefault("brand_name", brand_name)
 scenes_plan.setdefault("brand_tagline", "")
 scenes_plan.setdefault("ticker_items", [])
+scenes_plan.setdefault(
+    "visual_style",
+    "editorial news photography, realistic cinematic lighting, clean composition, dark moody contrast, no text, no watermark",
+)
 
 out_path = output_dir / "scenes_plan.json"
 out_path.write_text(json.dumps(scenes_plan, ensure_ascii=False, indent=2), encoding="utf-8")
