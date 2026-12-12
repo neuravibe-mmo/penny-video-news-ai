@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-generate_scenes.py — Article text → scenes_plan.json via Kyma LLM
+generate_scenes.py — Article text → scenes_plan.json via Google Gemini (or Kyma / OpenRouter fallback)
 
 Usage:
   python3 generate_scenes.py <script_path> <output_dir> [brand_name] [brand_tagline]
@@ -21,21 +21,34 @@ except ImportError:
 
 load_dotenv()
 
-KYMA_API_KEY = os.getenv("KYMA_API_KEY")
-OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
-API_KEY = KYMA_API_KEY or OPENROUTER_API_KEY
-if not API_KEY:
-    raise SystemExit("ERROR: KYMA_API_KEY (or OPENROUTER_API_KEY) not set")
+GEMINI_API_KEY = (os.getenv("GEMINI_API_KEY") or "").strip()
+KYMA_API_KEY = (os.getenv("KYMA_API_KEY") or "").strip()
+OPENROUTER_API_KEY = (os.getenv("OPENROUTER_API_KEY") or "").strip()
+GEMINI_MODEL = (os.getenv("GEMINI_MODEL") or "").strip()
 
-API_BASE = "https://kymaapi.com/v1" if KYMA_API_KEY else "https://openrouter.ai/api/v1"
-
-# Model priority: deepseek-v3 (fast JSON), fallback gemini-2.5-flash
-MODELS = ["deepseek-v3", "gemini-2.5-flash"] if KYMA_API_KEY else ["anthropic/claude-3.5-sonnet"]
+if GEMINI_API_KEY:
+    PROVIDER = "gemini"
+    default_gemini_models = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"]
+    MODELS = list(dict.fromkeys(([GEMINI_MODEL] if GEMINI_MODEL else []) + default_gemini_models))
+    API_KEY = GEMINI_API_KEY
+    API_BASE = "https://generativelanguage.googleapis.com/v1beta"
+elif OPENROUTER_API_KEY:
+    PROVIDER = "openrouter"
+    MODELS = ["google/gemini-2.5-flash", "anthropic/claude-3.5-sonnet"]
+    API_KEY = OPENROUTER_API_KEY
+    API_BASE = "https://openrouter.ai/api/v1"
+elif KYMA_API_KEY:
+    PROVIDER = "kyma"
+    MODELS = ["deepseek-v3", "gemini-2.5-flash"]
+    API_KEY = KYMA_API_KEY
+    API_BASE = "https://kymaapi.com/v1"
+else:
+    raise SystemExit("ERROR: GEMINI_API_KEY (or KYMA_API_KEY / OPENROUTER_API_KEY) not set")
 
 script_path = Path(sys.argv[1])
 output_dir = Path(sys.argv[2])
-brand_name = sys.argv[3] if len(sys.argv) > 3 else "GENFUL"
-brand_tagline = sys.argv[4] if len(sys.argv) > 4 else "AI & Tech Watch"
+brand_name = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3].strip() else "GENFUL"
+brand_tagline = sys.argv[4] if len(sys.argv) > 4 and sys.argv[4].strip() else "Tin tức nổi bật"
 
 # Cap at 3500 chars — enough for 8-12 scenes, avoids slow LLM responses
 raw = script_path.read_text(encoding="utf-8").strip()
@@ -43,13 +56,13 @@ script_text = raw[:3500] + ("\n[...article continues]" if len(raw) > 3500 else "
 slug = output_dir.name
 today = datetime.now().strftime("%d.%m.%Y")
 
-SYSTEM_PROMPT = """You are a Vietnamese news video producer. Given an English article, create:
-1. A complete Vietnamese voiceover narration (natural, engaging, 2-3 minutes when spoken)
-2. Scene plan with 8-10 visual scenes matching the narration
+SYSTEM_PROMPT = """You are a Vietnamese news video producer. Given a news article (in Vietnamese or English), create:
+1. A complete Vietnamese voiceover narration (natural, engaging, conversational, suitable for TTS)
+2. A scene plan with 10-12 visual scenes matching the narration
 
 Output ONLY valid JSON — no markdown, no explanation."""
 
-USER_PROMPT = f"""Article (English):
+USER_PROMPT = f"""Article:
 {script_text}
 
 Brand: {brand_name}
@@ -57,7 +70,7 @@ Date: {today}
 
 Return a JSON object with these exact fields:
 
-1. "voiceover_vi": string — Vietnamese narration, 180-220 words, conversational tone suitable for TTS. Hook the audience in the first sentence. Cover key facts. End with a call to follow {brand_name}.
+1. "voiceover_vi": string — Vietnamese narration, 180-220 words, conversational tone suitable for TTS. Hook the audience in the first sentence. Cover key facts accurately. End with a call to follow {brand_name}.
 
 2. "scenes_plan": array of 10-12 scene objects. Structure MUST follow this pattern for maximum visual impact:
    - Scene 1: "hero" — bold headline that hooks immediately
@@ -70,7 +83,7 @@ Return a JSON object with these exact fields:
 
 Each scene object:
    - "type": one of hero/stat/question/attackChain/leakList/quote/steps/cta
-   - "start_keyword": unique Vietnamese phrase from voiceover_vi (lowercase, 3-6 words)
+   - "start_keyword": unique Vietnamese phrase copied verbatim from voiceover_vi (lowercase, 3-6 words)
    - Type-specific props (ALL required):
 
 hero: {{"headline": "Bold Vietnamese headline, max 7 words", "subheadline": "Compelling Vietnamese subtitle"}}
@@ -86,11 +99,76 @@ Valid icons for attackChain steps: warning, clock, lock, key, chart, database, c
 
 Last scene MUST be "cta".
 
-Also include: "slug": "{slug}", "breaking_label": "BREAKING", "date_label": "{today}", "brand_name": "{brand_name}", "brand_tagline": "Tin tức AI & Công nghệ", "ticker_items": []"""
+Also include: "slug": "{slug}", "breaking_label": "BREAKING", "date_label": "{today}", "brand_name": "{brand_name}", "brand_tagline": "{brand_tagline}", "ticker_items": []"""
 
 
-def call_llm(model: str, max_tokens: int = 5000) -> str:
-    print(f"  Trying model: {model} (max_tokens={max_tokens})...")
+def _extract_http_error(resp: requests.Response) -> str:
+    try:
+        body = resp.json()
+        if isinstance(body, dict):
+            err = body.get("error")
+            if isinstance(err, dict):
+                return err.get("message") or str(err)[:200]
+            if isinstance(err, str):
+                return err[:200]
+            return body.get("message") or resp.text[:200]
+    except Exception:
+        pass
+    return resp.text[:200].strip()
+
+
+def call_gemini(model: str, max_tokens: int = 8192) -> str:
+    print(f"  Trying Gemini ({model}, max_tokens={max_tokens})...")
+    resp = requests.post(
+        f"{API_BASE}/models/{model}:generateContent",
+        headers={
+            "x-goog-api-key": API_KEY,
+            "Content-Type": "application/json",
+        },
+        json={
+            "systemInstruction": {
+                "parts": [{"text": SYSTEM_PROMPT}],
+            },
+            "contents": [
+                {
+                    "role": "user",
+                    "parts": [{"text": USER_PROMPT}],
+                }
+            ],
+            "generationConfig": {
+                "temperature": 0.3,
+                "maxOutputTokens": max_tokens,
+                "responseMimeType": "application/json",
+            },
+        },
+        timeout=180,
+    )
+    if not resp.ok:
+        detail = _extract_http_error(resp)
+        raise requests.exceptions.HTTPError(
+            f"HTTP {resp.status_code} ({detail})",
+            response=resp,
+        )
+    data = resp.json()
+    candidates = data.get("candidates") or []
+    if not candidates:
+        block_reason = data.get("promptFeedback", {}).get("blockReason", "no candidates")
+        raise ValueError(f"Gemini returned no candidates ({block_reason})")
+    cand = candidates[0]
+    finish = cand.get("finishReason", "")
+    parts = cand.get("content", {}).get("parts", [])
+    text = "".join(
+        p.get("text", "") for p in parts if "text" in p and not p.get("thought")
+    ).strip()
+    if finish == "MAX_TOKENS":
+        print(f"  WARNING: {model} hit MAX_TOKENS — JSON may be truncated")
+    if not text:
+        raise ValueError(f"Gemini returned empty text (finishReason={finish})")
+    return text
+
+
+def call_openai_compat(model: str, max_tokens: int = 5000) -> str:
+    print(f"  Trying {PROVIDER} ({model}, max_tokens={max_tokens})...")
     resp = requests.post(
         f"{API_BASE}/chat/completions",
         headers={"Authorization": f"Bearer {API_KEY}", "Content-Type": "application/json"},
@@ -105,13 +183,24 @@ def call_llm(model: str, max_tokens: int = 5000) -> str:
         },
         timeout=180,
     )
-    resp.raise_for_status()
+    if not resp.ok:
+        detail = _extract_http_error(resp)
+        raise requests.exceptions.HTTPError(
+            f"HTTP {resp.status_code} ({detail})",
+            response=resp,
+        )
     data = resp.json()
     finish = data["choices"][0].get("finish_reason", "")
     text = data["choices"][0]["message"]["content"].strip()
     if finish == "length":
         print(f"  WARNING: {model} hit token limit — JSON may be truncated")
     return text
+
+
+def call_llm(model: str) -> str:
+    if PROVIDER == "gemini":
+        return call_gemini(model)
+    return call_openai_compat(model)
 
 
 def try_repair_json(raw: str) -> dict:
@@ -162,8 +251,9 @@ def try_repair_json(raw: str) -> dict:
     raise ValueError(f"Cannot parse JSON. First 300 chars:\n{raw[:300]}")
 
 
-# Try each model with retry on timeout
+# Try each model with retry on timeout / transient 429 & 503
 content = None
+errors = []
 for model in MODELS:
     for attempt in range(2):
         try:
@@ -175,14 +265,27 @@ for model in MODELS:
             print(f"  {model} timed out (attempt {attempt+1}), {wait}")
             if attempt == 0:
                 time.sleep(3)
+            else:
+                errors.append(f"{model}: timeout")
         except requests.exceptions.HTTPError as e:
+            status = getattr(e.response, "status_code", None)
             print(f"  {model} HTTP error: {e}")
+            if status in (429, 503) and attempt == 0:
+                print(f"  {model} transient HTTP {status}, retrying in 3s...")
+                time.sleep(3)
+                continue
+            errors.append(f"{model}: {e}")
+            break
+        except (requests.exceptions.RequestException, ValueError) as e:
+            print(f"  {model} error: {e}")
+            errors.append(f"{model}: {e}")
             break
     if content:
         break
 
 if not content:
-    raise SystemExit("All LLM models failed. Check API key and try again.")
+    detail = " | ".join(errors[-2:]) if errors else "Check API key and try again."
+    raise SystemExit(f"All {PROVIDER} LLM models failed: {detail}")
 
 try:
     scenes_plan = try_repair_json(content)

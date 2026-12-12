@@ -198,10 +198,17 @@
 
     <div style="margin-bottom:14px">
       <label class="flabel">API Key</label>
-      <label class="fsub">Kyma API Key <span class="req">* bắt buộc</span></label>
+      <label class="fsub">Gemini API Key <span style="color:var(--primary);font-weight:600">(Bước 2 — tạo kịch bản)</span></label>
+      <div class="pw-wrap" style="margin-bottom:4px">
+        <input type="password" class="finput" id="iGeminiKey" placeholder="AIza..." autocomplete="off">
+        <button class="pw-eye" onclick="toggleInput('iGeminiKey')">👁</button>
+      </div>
+      <div class="fhint" style="margin-bottom:12px">Lấy miễn phí tại <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio ↗</a>. Bỏ trống sẽ dùng <code>GEMINI_API_KEY</code> trong <code>.env</code> (hoặc fallback Kyma).</div>
+
+      <label class="fsub">Kyma API Key <span class="req">* bắt buộc (Bước 3 &amp; 4 — TTS &amp; Whisper)</span></label>
       <div class="pw-wrap">
         <input type="password" class="finput" id="iKey" placeholder="sk-kyma-..." autocomplete="off">
-        <button class="pw-eye" onclick="toggleKey()">👁</button>
+        <button class="pw-eye" onclick="toggleInput('iKey')">👁</button>
       </div>
       <div class="ferr" id="keyErr" style="display:none"></div>
       <div class="fhint">Chưa có? <a href="https://kymaapi.com?aff=deal" target="_blank" rel="noopener">Đăng ký Kyma API ↗</a> — được tặng $0.5 để test miễn phí. Muốn dùng thêm thì nạp tiền.</div>
@@ -238,8 +245,8 @@ let jobs = {}, activeId = null, rowN = 0;
 
 /* ─── Storage ─── */
 const LS = k => localStorage.getItem(k)||'';
-function settings() { return { key:LS('nv_key'), name:LS('nv_name'), handle:LS('nv_handle'), avatar:LS('nv_avatar') }; }
-function saveSettings(s) { localStorage.setItem('nv_key',s.key); localStorage.setItem('nv_name',s.name); localStorage.setItem('nv_handle',s.handle); localStorage.setItem('nv_avatar',s.avatar); }
+function settings() { return { key:LS('nv_key'), geminiKey:LS('nv_gemini_key'), name:LS('nv_name'), handle:LS('nv_handle'), avatar:LS('nv_avatar') }; }
+function saveSettings(s) { localStorage.setItem('nv_key',s.key); localStorage.setItem('nv_gemini_key',s.geminiKey||''); localStorage.setItem('nv_name',s.name); localStorage.setItem('nv_handle',s.handle); localStorage.setItem('nv_avatar',s.avatar); }
 
 /* ─── Topbar ─── */
 function refreshTopbar() {
@@ -279,13 +286,14 @@ function autoH(ta) { ta.style.height='auto'; ta.style.height=ta.scrollHeight+'px
 function openModal() {
   const s = settings();
   document.getElementById('iKey').value=s.key;
+  document.getElementById('iGeminiKey').value=s.geminiKey;
   document.getElementById('iName').value=s.name;
   document.getElementById('iHandle').value=s.handle;
   setAvPreview(s.avatar);
   document.getElementById('overlay').classList.remove('hidden');
 }
 function closeModal() { document.getElementById('overlay').classList.add('hidden'); }
-function toggleKey() { const e=document.getElementById('iKey'); e.type=e.type==='password'?'text':'password'; }
+function toggleInput(id) { const e=document.getElementById(id); e.type=e.type==='password'?'text':'password'; }
 function handleAv(ev) { const f=ev.target.files[0]; if(!f)return; const r=new FileReader(); r.onload=e=>setAvPreview(e.target.result); r.readAsDataURL(f); }
 function setAvPreview(src) {
   const img=document.getElementById('avImg'), ph=document.getElementById('avPh');
@@ -294,6 +302,7 @@ function setAvPreview(src) {
 }
 function saveModal() {
   const key=document.getElementById('iKey').value.trim();
+  const geminiKey=document.getElementById('iGeminiKey').value.trim();
   if(!key){
     document.getElementById('keyErr').textContent='Vui lòng nhập Kyma API Key';
     document.getElementById('keyErr').style.display='';
@@ -304,7 +313,7 @@ function saveModal() {
   document.getElementById('iKey').classList.remove('err');
   const avImg=document.getElementById('avImg');
   const avatar=avImg.style.display!=='none'&&avImg.src?avImg.src:'';
-  saveSettings({key,name:document.getElementById('iName').value.trim(),handle:document.getElementById('iHandle').value.trim(),avatar});
+  saveSettings({key,geminiKey,name:document.getElementById('iName').value.trim(),handle:document.getElementById('iHandle').value.trim(),avatar});
   closeModal(); refreshTopbar();
 }
 
@@ -328,12 +337,12 @@ function showJob(id){activeId=id;renderQueue();renderJobCard(jobs[id]);}
 
 /* ─── Steps config ─── */
 const STEPS=[
-  {name:'Đọc bài viết',        desc:'Fetch nội dung từ URL',           ico:'📄'},
-  {name:'Tạo kịch bản (AI)',   desc:'Gemini 2.5 Flash tạo cảnh quay',  ico:'🧠'},
-  {name:'Tổng hợp giọng đọc', desc:'ElevenLabs đa ngôn ngữ (Kyma)',   ico:'🎤'},
-  {name:'Căn chỉnh phụ đề',   desc:'Whisper v3 Turbo (Kyma)',          ico:'📝'},
-  {name:'Build props',         desc:'Lắp ráp dữ liệu cảnh',            ico:'⚙️'},
-  {name:'Render video',        desc:'Remotion xuất MP4',                ico:'🎬'},
+  {name:'Đọc bài viết',        desc:'Fetch nội dung từ URL',             ico:'📄'},
+  {name:'Tạo kịch bản (AI)',   desc:'Gemini tạo lời bình & phân cảnh',   ico:'🧠'},
+  {name:'Tổng hợp giọng đọc', desc:'ElevenLabs đa ngôn ngữ (Kyma)',     ico:'🎤'},
+  {name:'Căn chỉnh phụ đề',   desc:'Whisper v3 Turbo (Kyma)',            ico:'📝'},
+  {name:'Build props',         desc:'Lắp ráp dữ liệu cảnh',              ico:'⚙️'},
+  {name:'Render video',        desc:'Remotion xuất MP4',                  ico:'🎬'},
 ];
 
 function renderJobCard(job) {
@@ -435,7 +444,7 @@ async function runJob(id,s){
 
   try{
     const r=await fetch('/render',{method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({url:job.url,slug:id,kymaApiKey:s.key,creatorName:s.name,handle:s.handle,avatarBase64:s.avatar||''})});
+      body:JSON.stringify({url:job.url,slug:id,kymaApiKey:s.key,geminiApiKey:s.geminiKey||'',creatorName:s.name,handle:s.handle,avatarBase64:s.avatar||''})});
     clearInterval(tick);
     const d=await r.json();
     if(!r.ok||!d.success){

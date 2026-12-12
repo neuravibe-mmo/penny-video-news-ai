@@ -5,6 +5,12 @@ const { spawn, spawnSync } = require("child_process");
 const axios = require("axios");
 const { parse } = require("node-html-parser");
 
+// Auto-load .env if present (Node >= 20.12)
+const envPath = path.resolve(__dirname, "..", ".env");
+if (typeof process.loadEnvFile === "function" && fs.existsSync(envPath)) {
+  try { process.loadEnvFile(envPath); } catch {}
+}
+
 const app = express();
 app.use(express.json({ limit: "20mb" })); // 20mb for base64 avatar
 app.use(express.static(path.join(__dirname, "..", "public")));
@@ -117,7 +123,7 @@ function withRenderLock(fn) {
 
 // Main render endpoint
 app.post("/render", (req, res) => withRenderLock(async () => {
-  const { url, slug, kymaApiKey, creatorName = "", handle = "", avatarBase64 = "" } = req.body;
+  const { url, slug, kymaApiKey, geminiApiKey = "", creatorName = "", handle = "", avatarBase64 = "" } = req.body;
   if (!url || !slug) return res.status(400).json({ error: "Thiếu url hoặc slug" });
   if (!kymaApiKey) return res.status(400).json({ error: "Thiếu Kyma API key" });
 
@@ -125,6 +131,9 @@ app.post("/render", (req, res) => withRenderLock(async () => {
   fs.mkdirSync(path.join(jobDir, "audio"), { recursive: true });
   const videoOut = path.join(OUTPUT_DIR, `${slug}.mp4`);
   const env = { ...process.env, KYMA_API_KEY: kymaApiKey, CREATOR_NAME: creatorName, CREATOR_HANDLE: handle };
+  if (geminiApiKey && geminiApiKey.trim()) {
+    env.GEMINI_API_KEY = geminiApiKey.trim();
+  }
 
   const remotionMediaDir = path.join(REMOTION_DIR, "public", "media");
   fs.mkdirSync(remotionMediaDir, { recursive: true });
