@@ -31,7 +31,7 @@ app.get("/api/config", (req, res) => {
   });
 });
 
-// Extract article text from URL
+// Extract article text + images from URL
 async function fetchArticle(url) {
   const resp = await axios.get(url, {
     timeout: 15000,
@@ -39,14 +39,50 @@ async function fetchArticle(url) {
     maxRedirects: 5,
   });
   const root = parse(resp.data);
+  const ogImage = root.querySelector('meta[property="og:image"]')?.getAttribute("content") || "";
   for (const el of root.querySelectorAll("script,style,nav,header,footer,aside,.ads,.advertisement,.sidebar,.menu,.comments")) el.remove();
   const selectors = ["article","[class*='article-body']","[class*='post-content']","[class*='entry-content']","main",".content","#content"];
-  let text = "";
-  for (const sel of selectors) { const el = root.querySelector(sel); if (el) { text = el.structuredText; break; } }
-  if (!text) text = root.structuredText;
-  text = text.replace(/\n{3,}/g, "\n\n").trim();
+  let container = null;
+  for (const sel of selectors) { const el = root.querySelector(sel); if (el) { container = el; break; } }
+  const target = container || root;
+
+  let text = target.structuredText.replace(/\n{3,}/g, "\n\n").trim();
   if (text.length < 100) throw new Error("Không đọc được nội dung bài viết.");
-  return text.substring(0, 3500);
+  text = text.substring(0, 3500);
+
+  // Extract real image URLs (prefer lazy-load attrs like data-src used by VnExpress, etc.)
+  const seen = new Set();
+  const images = [];
+  const pushImg = (rawUrl, caption = "") => {
+    if (!rawUrl) return;
+    const trimmed = rawUrl.trim();
+    if (!trimmed || trimmed.startsWith("data:") || trimmed.startsWith("blob:")) return;
+    let abs = trimmed;
+    try { abs = new URL(trimmed, url).href; } catch { return; }
+    if (!/^https?:\/\//i.test(abs)) return;
+    if (/\.svg(\?|$)/i.test(abs) || /\/(icon|logo|avatar|pixel|blank|spacer)\b/i.test(abs)) return;
+    if (seen.has(abs)) return;
+    seen.add(abs);
+    images.push({ url: abs, caption: (caption || "").trim() });
+  };
+
+  for (const img of target.querySelectorAll("img")) {
+    const candidate =
+      img.getAttribute("data-src") ||
+      img.getAttribute("data-original") ||
+      img.getAttribute("data-lazy-src") ||
+      img.getAttribute("data-url") ||
+      img.getAttribute("src") ||
+      "";
+    const alt = img.getAttribute("alt") || img.getAttribute("title") || "";
+    pushImg(candidate, alt);
+    if (images.length >= 20) break;
+  }
+  if (!images.length && ogImage) {
+    pushImg(ogImage, "Ảnh đại diện bài viết");
+  }
+
+  return { text, images };
 }
 
 // Async python runner — does NOT block Node.js event loop
@@ -102,30 +138,87 @@ function runRemotion(args, cwd, timeoutMs = 720_000) {
   });
 }
 
-// Get audio duration from whisper captions JSON
-function getAudioDuration(captionsPath) {
+// Get audio duration + grouped caption preview lines from captions JSON
+function parseCaptionsInfo(captionsPath, chunkSize = 10) {
   const segs = JSON.parse(fs.readFileSync(captionsPath, "utf8"));
   let maxEnd = 0;
+  const words = [];
   for (const seg of segs) {
     if (seg.end) maxEnd = Math.max(maxEnd, seg.end);
-    for (const w of (seg.words || [])) { if (w.end) maxEnd = Math.max(maxEnd, w.end); }
+    for (const w of (seg.words || [])) {
+      if (w.end) maxEnd = Math.max(maxEnd, w.end);
+      const t = (w.word || "").trim();
+      if (t) words.push({ word: t, start: Number(w.start || 0), end: Number(w.end || 0) });
+    }
   }
-  return maxEnd > 0 ? maxEnd : 60;
+  const lines = [];
+  for (let i = 0; i < words.length; i += chunkSize) {
+    const chunk = words.slice(i, i + chunkSize);
+    if (!chunk.length) continue;
+    lines.push({
+      startSec: Number(chunk[0].start.toFixed(2)),
+      endSec: Number(chunk[chunk.length - 1].end.toFixed(2)),
+      text: chunk.map(w => w.word).join(" "),
+    });
+  }
+  return {
+    duration: maxEnd > 0 ? maxEnd : 60,
+    wordCount: words.length,
+    lines,
+  };
 }
 
-// Save base64 avatar to Remotion public dir, return relative path or null
-function saveAvatar(avatarBase64, slug, remotionMediaDir) {
-  if (!avatarBase64 || !avatarBase64.startsWith("data:image")) return null;
+// Save base64 avatar to Remotion public dir + persistent output dir
+function saveAvatar(avatarBase64, slug, remotionMediaDir, jobDir) {
+  if (!avatarBase64 || !avatarBase64.startsWith("data:image")) return { remotionPath: null, publicUrl: null };
   try {
     const matches = avatarBase64.match(/^data:image\/(\w+);base64,(.+)$/);
-    if (!matches) return null;
+    if (!matches) return { remotionPath: null, publicUrl: null };
     const ext = matches[1] === "jpeg" ? "jpg" : matches[1];
     const data = Buffer.from(matches[2], "base64");
     const filename = `avatar-${slug}.${ext}`;
     fs.writeFileSync(path.join(remotionMediaDir, filename), data);
-    return `media/${filename}`;
-  } catch { return null; }
+    let publicUrl = null;
+    if (jobDir) {
+      const outName = `avatar.${ext}`;
+      fs.writeFileSync(path.join(jobDir, outName), data);
+      publicUrl = `/output/${slug}/${outName}`;
+    }
+    return { remotionPath: `media/${filename}`, publicUrl };
+  } catch { return { remotionPath: null, publicUrl: null }; }
 }
+
+// Live job progress + per-step result store (kept in memory for active/recent jobs)
+const jobStore = new Map();
+function createJobState(slug, url) {
+  const steps = {};
+  for (let i = 1; i <= 6; i++) {
+    steps[i] = { status: "pending", summary: "", result: null };
+  }
+  const state = {
+    slug,
+    url,
+    status: "pending",
+    currentStep: 0,
+    failedStep: null,
+    error: null,
+    videoUrl: null,
+    sizeMb: null,
+    steps,
+  };
+  jobStore.set(slug, state);
+  if (jobStore.size > 50) {
+    const oldest = jobStore.keys().next().value;
+    jobStore.delete(oldest);
+  }
+  return state;
+}
+
+app.get("/api/jobs/:slug", (req, res) => {
+  const state = jobStore.get(req.params.slug);
+  if (!state) return res.status(404).json({ error: "Job not found" });
+  res.json(state);
+});
 
 // Serialize renders: only one pipeline runs at a time (prevents stacking/CPU thrash)
 let renderChain = Promise.resolve();
@@ -137,9 +230,13 @@ function withRenderLock(fn) {
 }
 
 const ALLOWED_VOICES = new Set(["vi-VN-NamMinhNeural", "vi-VN-HoaiMyNeural"]);
+const VOICE_LABELS = {
+  "vi-VN-NamMinhNeural": "Nam (Nam Minh)",
+  "vi-VN-HoaiMyNeural": "Nữ (Hoài Mỹ)",
+};
 
 // Main render endpoint
-app.post("/render", (req, res) => withRenderLock(async () => {
+app.post("/render", (req, res) => {
   const {
     url,
     slug,
@@ -160,136 +257,224 @@ app.post("/render", (req, res) => withRenderLock(async () => {
     return res.status(400).json({ error: "Thiếu Gemini API Key. Vui lòng nhập trong ⚙ Cài đặt hoặc file .env." });
   }
 
-  const selectedVoice = ALLOWED_VOICES.has(ttsVoice)
-    ? ttsVoice
-    : (process.env.TTS_VOICE || "vi-VN-NamMinhNeural").trim();
-  const selectedRate = /^[+-]\d{1,2}%$/.test((ttsRate || "").trim())
-    ? ttsRate.trim()
-    : (process.env.TTS_RATE || "+0%").trim();
+  const jobState = createJobState(slug, url);
 
-  const jobDir = path.join(OUTPUT_DIR, slug);
-  fs.mkdirSync(path.join(jobDir, "audio"), { recursive: true });
-  const videoOut = path.join(OUTPUT_DIR, `${slug}.mp4`);
-  const env = {
-    ...process.env,
-    CREATOR_NAME: creatorName,
-    CREATOR_HANDLE: handle,
-    TTS_VOICE: selectedVoice,
-    TTS_RATE: selectedRate,
-  };
-  if (geminiApiKey && geminiApiKey.trim()) {
-    env.GEMINI_API_KEY = geminiApiKey.trim();
-  }
-  if (kymaApiKey && kymaApiKey.trim()) {
-    env.KYMA_API_KEY = kymaApiKey.trim();
-  }
+  return withRenderLock(async () => {
+    const selectedVoice = ALLOWED_VOICES.has(ttsVoice)
+      ? ttsVoice
+      : (process.env.TTS_VOICE || "vi-VN-NamMinhNeural").trim();
+    const selectedRate = /^[+-]\d{1,2}%$/.test((ttsRate || "").trim())
+      ? ttsRate.trim()
+      : (process.env.TTS_RATE || "+0%").trim();
 
-  const remotionMediaDir = path.join(REMOTION_DIR, "public", "media");
-  fs.mkdirSync(remotionMediaDir, { recursive: true });
-
-  // Save avatar image for Remotion
-  const avatarPath = saveAvatar(avatarBase64, slug, remotionMediaDir);
-
-  let step = 0;
-  try {
-    // Step 1 — Fetch article
-    step = 1;
-    console.log(`[${slug}] 1/6 Fetching article...`);
-    const articleText = await fetchArticle(url);
-    const scriptPath = path.join(jobDir, "script.txt");
-    fs.writeFileSync(scriptPath, articleText, "utf8");
-
-    // Step 2 — Generate scenes + Vietnamese voiceover via Gemini LLM
-    step = 2;
-    console.log(`[${slug}] 2/6 Generating scenes + Vietnamese voiceover...`);
-    await runPy([`${SCRIPTS_DIR}/generate_scenes.py`, scriptPath, jobDir, creatorName, ""], env, 300_000);
-
-    // Extract Vietnamese voiceover from scenes_plan.json
-    const scenesPlanPath = path.join(jobDir, "scenes_plan.json");
-    const scenesPlan = JSON.parse(fs.readFileSync(scenesPlanPath, "utf8"));
-    const voiceoverViPath = path.join(jobDir, "voiceover_vi.txt");
-    const voiceoverText = scenesPlan.voiceover_vi || scenesPlan.voiceover || "";
-    if (!voiceoverText) throw new Error("LLM không tạo được kịch bản tiếng Việt (voiceover_vi field missing)");
-    fs.writeFileSync(voiceoverViPath, voiceoverText, "utf8");
-    console.log(`[${slug}] Vietnamese voiceover: ${voiceoverText.length} chars`);
-
-    // Step 3 — TTS: Vietnamese voiceover via Edge TTS (free, captures exact word boundaries)
-    step = 3;
-    console.log(`[${slug}] 3/6 Edge TTS (${selectedVoice}, rate=${selectedRate})...`);
-    const voiceoverOutPath = path.join(jobDir, "audio", "voiceover.mp3");
-    const boundariesPath = path.join(jobDir, "audio", "boundaries.json");
-    await runPy(
-      [`${SCRIPTS_DIR}/edge_tts_gen.py`, voiceoverViPath, voiceoverOutPath, boundariesPath, selectedVoice, selectedRate],
-      env,
-      300_000
-    );
-
-    // Copy audio to Remotion public/media
-    const audioPublicPath = `media/${slug}.mp3`;
-    fs.copyFileSync(voiceoverOutPath, path.join(remotionMediaDir, `${slug}.mp3`));
-
-    // Step 4 — Build word-level captions from Edge TTS boundaries (no Whisper/Kyma needed)
-    step = 4;
-    console.log(`[${slug}] 4/6 Syncing word-level captions (Edge TTS)...`);
-    const captionsPath = path.join(jobDir, "audio", "captions.json");
-    await runPy([`${SCRIPTS_DIR}/edge_captions.py`, boundariesPath, voiceoverViPath, captionsPath], env, 120_000);
-    const audioDuration = getAudioDuration(captionsPath);
-    console.log(`[${slug}] Audio duration: ${audioDuration.toFixed(1)}s`);
-
-    // Step 5 — Build props (use Vietnamese voiceover as script for captions)
-    step = 5;
-    console.log(`[${slug}] 5/6 Build props...`);
-    const propsPath = path.join(jobDir, `${slug}.json`);
-    await runPy([
-      `${SCRIPTS_DIR}/build_props.py`,
-      "--script", voiceoverViPath,
-      "--segments", captionsPath,
-      "--plan", scenesPlanPath,
-      "--out", propsPath,
-      "--audio-public-path", audioPublicPath,
-      "--duration", String(audioDuration),
-    ], env);
-
-    // Inject creator branding + avatar
-    if (fs.existsSync(propsPath)) {
-      const props = JSON.parse(fs.readFileSync(propsPath, "utf8"));
-      if (creatorName) props.creatorName = creatorName;
-      if (handle) props.handle = handle;
-      if (avatarPath) props.avatarPath = avatarPath;
-      fs.writeFileSync(propsPath, JSON.stringify(props, null, 2), "utf8");
+    const jobDir = path.join(OUTPUT_DIR, slug);
+    fs.mkdirSync(path.join(jobDir, "audio"), { recursive: true });
+    const videoOut = path.join(OUTPUT_DIR, `${slug}.mp4`);
+    const env = {
+      ...process.env,
+      CREATOR_NAME: creatorName,
+      CREATOR_HANDLE: handle,
+      TTS_VOICE: selectedVoice,
+      TTS_RATE: selectedRate,
+    };
+    if (geminiApiKey && geminiApiKey.trim()) {
+      env.GEMINI_API_KEY = geminiApiKey.trim();
+    }
+    if (kymaApiKey && kymaApiKey.trim()) {
+      env.KYMA_API_KEY = kymaApiKey.trim();
     }
 
-    // Step 6 — Remotion render (async, non-blocking)
-    step = 6;
-    console.log(`[${slug}] 6/6 Rendering video...`);
-    await runRemotion(
-      [
-        "render", "src/index.ts", "NewsShare", videoOut,
-        `--props=${propsPath}`,
-        `--concurrency=${process.env.RENDER_CONCURRENCY || "3"}`,
-        "--x264-preset=faster",
-        "--jpeg-quality=80",
-        "--timeout=120000",
-      ],
-      REMOTION_DIR
+    const remotionMediaDir = path.join(REMOTION_DIR, "public", "media");
+    fs.mkdirSync(remotionMediaDir, { recursive: true });
+
+    // Save avatar image for Remotion + persistent preview
+    const { remotionPath: avatarPath, publicUrl: avatarOutputUrl } = saveAvatar(
+      avatarBase64,
+      slug,
+      remotionMediaDir,
+      jobDir
     );
 
-    const stats = fs.statSync(videoOut);
-    console.log(`[${slug}] Done — ${(stats.size / 1024 / 1024).toFixed(1)}MB`);
+    const markRunning = (n) => {
+      jobState.status = "running";
+      jobState.currentStep = n;
+      jobState.steps[n].status = "running";
+    };
+    const markDone = (n, summary, result) => {
+      jobState.steps[n] = { status: "done", summary, result };
+    };
 
-    // Cleanup per-render media files to keep public/media small
+    let step = 0;
     try {
-      fs.rmSync(path.join(remotionMediaDir, `${slug}.mp3`), { force: true });
-      if (avatarPath) fs.rmSync(path.join(REMOTION_DIR, "public", avatarPath), { force: true });
-    } catch {}
+      // Step 1 — Fetch article text & images
+      step = 1;
+      markRunning(1);
+      console.log(`[${slug}] 1/6 Fetching article...`);
+      const { text: articleText, images: articleImages } = await fetchArticle(url);
+      const scriptPath = path.join(jobDir, "script.txt");
+      fs.writeFileSync(scriptPath, articleText, "utf8");
+      fs.writeFileSync(path.join(jobDir, "images.json"), JSON.stringify(articleImages, null, 2), "utf8");
+      markDone(
+        1,
+        `${articleText.length} ký tự${articleImages.length ? ` · ${articleImages.length} ảnh` : ""}`,
+        { text: articleText, images: articleImages }
+      );
 
-    res.json({ success: true, slug, video_url: `/output/${slug}.mp4`, video_size_mb: parseFloat((stats.size / 1024 / 1024).toFixed(1)) });
+      // Step 2 — Generate scenes + Vietnamese voiceover via Gemini LLM
+      step = 2;
+      markRunning(2);
+      console.log(`[${slug}] 2/6 Generating scenes + Vietnamese voiceover...`);
+      await runPy([`${SCRIPTS_DIR}/generate_scenes.py`, scriptPath, jobDir, creatorName, ""], env, 300_000);
 
-  } catch (err) {
-    console.error(`[${slug}] Step ${step} error:`, err.message);
-    res.status(500).json({ error: err.message, slug, failedStep: step });
-  }
-}));
+      // Extract Vietnamese voiceover from scenes_plan.json
+      const scenesPlanPath = path.join(jobDir, "scenes_plan.json");
+      const scenesPlan = JSON.parse(fs.readFileSync(scenesPlanPath, "utf8"));
+      const voiceoverViPath = path.join(jobDir, "voiceover_vi.txt");
+      const voiceoverText = scenesPlan.voiceover_vi || scenesPlan.voiceover || "";
+      if (!voiceoverText) throw new Error("LLM không tạo được kịch bản tiếng Việt (voiceover_vi field missing)");
+      fs.writeFileSync(voiceoverViPath, voiceoverText, "utf8");
+      console.log(`[${slug}] Vietnamese voiceover: ${voiceoverText.length} chars`);
+      const voWords = voiceoverText.trim().split(/\s+/).filter(Boolean).length;
+      const planScenes = Array.isArray(scenesPlan.scenes_plan) ? scenesPlan.scenes_plan : [];
+      markDone(
+        2,
+        `${voWords} từ · ${planScenes.length} phân cảnh`,
+        { text: voiceoverText, scenes: planScenes }
+      );
+
+      // Step 3 — TTS: Vietnamese voiceover via Edge TTS (free, captures exact word boundaries)
+      step = 3;
+      markRunning(3);
+      console.log(`[${slug}] 3/6 Edge TTS (${selectedVoice}, rate=${selectedRate})...`);
+      const voiceoverOutPath = path.join(jobDir, "audio", "voiceover.mp3");
+      const boundariesPath = path.join(jobDir, "audio", "boundaries.json");
+      await runPy(
+        [`${SCRIPTS_DIR}/edge_tts_gen.py`, voiceoverViPath, voiceoverOutPath, boundariesPath, selectedVoice, selectedRate],
+        env,
+        300_000
+      );
+
+      // Copy audio to Remotion public/media
+      const audioPublicPath = `media/${slug}.mp3`;
+      fs.copyFileSync(voiceoverOutPath, path.join(remotionMediaDir, `${slug}.mp3`));
+      const audioStats = fs.statSync(voiceoverOutPath);
+      const audioSizeKb = Math.round(audioStats.size / 1024);
+      let ttsDuration = 0;
+      try { ttsDuration = Number(JSON.parse(fs.readFileSync(boundariesPath, "utf8")).duration || 0); } catch {}
+      const voiceLabel = VOICE_LABELS[selectedVoice] || selectedVoice;
+      markDone(
+        3,
+        `${voiceLabel}${ttsDuration ? ` · ${ttsDuration.toFixed(1)}s` : ""} · ${audioSizeKb} KB`,
+        {
+          audioUrl: `/output/${slug}/audio/voiceover.mp3`,
+          voice: voiceLabel,
+          rate: selectedRate,
+          duration: ttsDuration,
+          sizeKb: audioSizeKb,
+        }
+      );
+
+      // Step 4 — Build word-level captions from Edge TTS boundaries (no Whisper/Kyma needed)
+      step = 4;
+      markRunning(4);
+      console.log(`[${slug}] 4/6 Syncing word-level captions (Edge TTS)...`);
+      const captionsPath = path.join(jobDir, "audio", "captions.json");
+      await runPy([`${SCRIPTS_DIR}/edge_captions.py`, boundariesPath, voiceoverViPath, captionsPath], env, 120_000);
+      const { duration: audioDuration, wordCount, lines: captionLines } = parseCaptionsInfo(captionsPath);
+      console.log(`[${slug}] Audio duration: ${audioDuration.toFixed(1)}s`);
+      markDone(
+        4,
+        `${wordCount} từ · ${captionLines.length} dòng phụ đề`,
+        { captions: captionLines, duration: audioDuration, wordCount }
+      );
+
+      // Step 5 — Build props (use Vietnamese voiceover as script for captions)
+      step = 5;
+      markRunning(5);
+      console.log(`[${slug}] 5/6 Build props...`);
+      const propsPath = path.join(jobDir, `${slug}.json`);
+      await runPy([
+        `${SCRIPTS_DIR}/build_props.py`,
+        "--script", voiceoverViPath,
+        "--segments", captionsPath,
+        "--plan", scenesPlanPath,
+        "--out", propsPath,
+        "--audio-public-path", audioPublicPath,
+        "--duration", String(audioDuration),
+      ], env);
+
+      // Inject creator branding + avatar
+      let builtProps = null;
+      if (fs.existsSync(propsPath)) {
+        builtProps = JSON.parse(fs.readFileSync(propsPath, "utf8"));
+        if (creatorName) builtProps.creatorName = creatorName;
+        if (handle) builtProps.handle = handle;
+        if (avatarPath) builtProps.avatarPath = avatarPath;
+        fs.writeFileSync(propsPath, JSON.stringify(builtProps, null, 2), "utf8");
+      }
+      const timedScenes = builtProps?.scenes || [];
+      markDone(
+        5,
+        `${timedScenes.length} cảnh · ${audioDuration.toFixed(1)}s`,
+        {
+          scenes: timedScenes,
+          images: avatarOutputUrl ? [{ url: avatarOutputUrl, caption: creatorName || "Logo kênh" }] : [],
+          propsUrl: `/output/${slug}/${slug}.json`,
+        }
+      );
+
+      // Step 6 — Remotion render (async, non-blocking)
+      step = 6;
+      markRunning(6);
+      console.log(`[${slug}] 6/6 Rendering video...`);
+      await runRemotion(
+        [
+          "render", "src/index.ts", "NewsShare", videoOut,
+          `--props=${propsPath}`,
+          `--concurrency=${process.env.RENDER_CONCURRENCY || "3"}`,
+          "--x264-preset=faster",
+          "--jpeg-quality=80",
+          "--timeout=120000",
+        ],
+        REMOTION_DIR
+      );
+
+      const stats = fs.statSync(videoOut);
+      const sizeMb = parseFloat((stats.size / 1024 / 1024).toFixed(1));
+      console.log(`[${slug}] Done — ${sizeMb}MB`);
+
+      // Cleanup per-render media files to keep public/media small
+      try {
+        fs.rmSync(path.join(remotionMediaDir, `${slug}.mp3`), { force: true });
+        if (avatarPath) fs.rmSync(path.join(REMOTION_DIR, "public", avatarPath), { force: true });
+      } catch {}
+
+      const videoUrl = `/output/${slug}.mp4`;
+      markDone(6, `${sizeMb} MB`, { videoUrl, sizeMb });
+      jobState.status = "done";
+      jobState.videoUrl = videoUrl;
+      jobState.sizeMb = sizeMb;
+
+      res.json({
+        success: true,
+        slug,
+        video_url: videoUrl,
+        video_size_mb: sizeMb,
+        steps: jobState.steps,
+      });
+
+    } catch (err) {
+      console.error(`[${slug}] Step ${step} error:`, err.message);
+      jobState.status = "error";
+      jobState.failedStep = step;
+      jobState.error = err.message;
+      if (step >= 1 && step <= 6) {
+        jobState.steps[step].status = "error";
+      }
+      res.status(500).json({ error: err.message, slug, failedStep: step, steps: jobState.steps });
+    }
+  });
+});
 
 app.get("*", (req, res) => res.sendFile(path.join(__dirname, "..", "public", "index.html")));
 
