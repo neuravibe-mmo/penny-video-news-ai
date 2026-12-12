@@ -17,8 +17,8 @@ export const COLORS = {
 };
 
 export const FONTS = {
-  display: "Inter, 'Noto Sans Display', Arial, sans-serif",
-  body: "Inter, 'Noto Sans', Arial, sans-serif",
+  display: "'Be Vietnam Pro', Inter, 'Noto Sans Display', Arial, sans-serif",
+  body: "'Be Vietnam Pro', Inter, 'Noto Sans', Arial, sans-serif",
   mono: "'JetBrains Mono', 'Fira Code', monospace",
 };
 

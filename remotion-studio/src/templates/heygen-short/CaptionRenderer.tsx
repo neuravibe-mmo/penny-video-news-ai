@@ -282,7 +282,7 @@ export const CaptionRenderer: React.FC<{
               color: "#fff",
               fontSize: isHook ? 38 : 34,
               fontWeight: isHook ? 900 : 700,
-              fontFamily: "Inter, system-ui, sans-serif",
+              fontFamily: "'Be Vietnam Pro', Inter, system-ui, sans-serif",
               textAlign: "center",
               lineHeight: 1.35,
               display: "block",

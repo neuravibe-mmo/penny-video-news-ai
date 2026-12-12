@@ -18,6 +18,9 @@ import {
 } from "./news-share";
 import { CaptionRenderer } from "./heygen-short/CaptionRenderer";
 import { PaperScene } from "./news-explainer/PaperScene";
+import { loadFonts } from "../fonts";
+
+loadFonts();
 
 /* ── Background music with fade in/out ── */
 const BGMusic: React.FC<{
