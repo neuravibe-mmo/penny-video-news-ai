@@ -425,7 +425,11 @@ app.post("/render", (req, res) => {
         : sceneImgManifest.fallback_count > 0
           ? `${sceneImgManifest.fallback_count} cảnh dùng ảnh bài báo`
           : "Không có ảnh (dùng nền mặc định)";
+      const regionLabels = { vietnam: "Việt Nam (100% nhân vật & bối cảnh Việt Nam)", international: "Quốc tế", mixed: "Việt Nam & Quốc tế" };
       const styleLines = [];
+      if (sceneImgManifest.region_context) {
+        styleLines.push(`Bối cảnh bài báo: ${regionLabels[sceneImgManifest.region_context] || sceneImgManifest.region_context}`);
+      }
       if (sceneImgManifest.visual_style) styleLines.push(`Phong cách (Art Direction): ${sceneImgManifest.visual_style}`);
       if (sceneImgManifest.warnings && sceneImgManifest.warnings.length) {
         styleLines.push(`Lưu ý: ${sceneImgManifest.warnings.join(" | ")}`);

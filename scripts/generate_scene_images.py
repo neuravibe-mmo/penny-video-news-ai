@@ -78,8 +78,8 @@ def is_api_disabled() -> bool:
         return _disabled_reason is not None
 
 
-def build_prompt(visual_style: str, scene: dict) -> str:
-    """Compose a cohesive, text-free English image prompt for one scene."""
+def build_prompt(visual_style: str, scene: dict, region_context: str = "", setting_rule: str = "") -> str:
+    """Compose a subject-first, region-consistent, realistic, text-free English image prompt."""
     raw_prompt = (scene.get("image_prompt") or "").strip()
     if not raw_prompt:
         pieces = []
@@ -87,14 +87,39 @@ def build_prompt(visual_style: str, scene: dict) -> str:
             v = scene.get(k)
             if isinstance(v, str) and v.strip():
                 pieces.append(v.strip())
-        topic = "; ".join(pieces[:2]) or "modern news editorial scene"
-        raw_prompt = f"Editorial visual illustration representing: {topic}"
+        topic = "; ".join(pieces[:2]) or "modern newsroom editorial scene"
+        raw_prompt = f"Realistic documentary news photograph illustrating: {topic}"
 
-    style = visual_style.strip() or "editorial news photography, realistic cinematic lighting, clean framing"
-    return (
-        f"{style}. {raw_prompt}. "
-        f"Clean {IMAGE_ASPECT_RATIO} editorial framing, clear focal subject, absolutely no text, no letters, no numbers, no logos, no watermark."
+    rc = (region_context or "").strip().lower()
+    rule = (setting_rule or "").strip()
+    if rc == "vietnam":
+        region_clause = (
+            rule
+            or "All people MUST be authentic Vietnamese people (Southeast Asian/Vietnamese appearance, dark hair); "
+               "authentic modern Vietnam setting (Hanoi/Ho Chi Minh City). Strictly NO Western or Caucasian people."
+        )
+        # Double-reinforce anti-Caucasian constraint for domestic Vietnam stories
+        if "caucasian" not in region_clause.lower() and "western" not in region_clause.lower():
+            region_clause += " Strictly NO Western or Caucasian people."
+    elif rule:
+        region_clause = rule
+    else:
+        region_clause = ""
+
+    style = (
+        visual_style.strip()
+        or "candid editorial photojournalism, natural realistic lighting, 35mm documentary lens, clean color grading"
     )
+    # Put the concrete scene subject FIRST, followed immediately by region/casting lock, then photography style
+    parts = [raw_prompt]
+    if region_clause:
+        parts.append(f"Region & people constraint: {region_clause}")
+    parts.append(f"Photography style: {style}")
+    parts.append(
+        f"Clean {IMAGE_ASPECT_RATIO} editorial framing, natural real-world details, "
+        f"no glowing sci-fi orbs, absolutely no text, no letters, no numbers, no logos, no watermark."
+    )
+    return ". ".join(p.rstrip(".") for p in parts if p) + "."
 
 
 def _detect_image_ext(raw: bytes, content_type: str = "") -> str:
@@ -249,6 +274,8 @@ def main() -> None:
 
     plan = json.loads(args.plan.read_text(encoding="utf-8"))
     visual_style = (plan.get("visual_style") or "").strip()
+    region_context = (plan.get("region_context") or "").strip().lower()
+    setting_rule = (plan.get("setting_ethnicity_rule") or "").strip()
     scenes_plan = plan.get("scenes_plan") or []
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
@@ -260,14 +287,14 @@ def main() -> None:
 
     use_api = IMAGE_PROVIDER not in ("off", "none", "article") and bool(IMAGE_API_URL)
     print(
-        f"Scene images: {len(targets)} target scene(s), model={IMAGE_API_MODEL}, "
+        f"Scene images: {len(targets)} target scene(s), region={region_context or 'auto'}, model={IMAGE_API_MODEL}, "
         f"ratio={IMAGE_ASPECT_RATIO}, size={IMAGE_SIZE}, concurrency={IMAGE_CONCURRENCY}"
     )
 
     results_by_idx: dict[int, dict] = {}
 
     def worker(idx: int, sc: dict) -> tuple[int, dict | None]:
-        prompt = build_prompt(visual_style, sc)
+        prompt = build_prompt(visual_style, sc, region_context, setting_rule)
         motion = sc.get("image_motion") if sc.get("image_motion") in MOTIONS else MOTIONS[idx % len(MOTIONS)]
         res = generate_via_api(prompt)
         if not res:
@@ -320,7 +347,7 @@ def main() -> None:
                 results_by_idx[idx] = {
                     "scene_index": idx,
                     "scene_type": st,
-                    "prompt": build_prompt(visual_style, sc),
+                    "prompt": build_prompt(visual_style, sc, region_context, setting_rule),
                     "motion": motion,
                     "layout": layout,
                     "source": "article",
@@ -335,6 +362,8 @@ def main() -> None:
     provider_used = items[0]["source"] if items else "none"
 
     manifest = {
+        "region_context": region_context,
+        "setting_ethnicity_rule": setting_rule,
         "visual_style": visual_style,
         "provider_used": provider_used,
         "ai_count": ai_count,
